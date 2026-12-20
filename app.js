@@ -3,9 +3,13 @@
 const $ = s => document.querySelector(s);
 const view = $('#view');
 const scenarios = window.LINGUA_SITUATIONS || [];
-const starter = window.LINGUA_STARTER_WORDS || [];
 const lessonTopics = window.LINGUA_LESSONS || [];
 const KEY = 'lingua-master-v2';
+
+// Чистое копирование дефолтных слов без мутации оригинала
+function getFreshStarter() {
+  return JSON.parse(JSON.stringify(window.LINGUA_STARTER_WORDS || []));
+}
 
 /* ================= 1. ЗВУКОВЫЕ ЭФФЕКТЫ ================= */
 let audioCtx = null;
@@ -18,8 +22,8 @@ function playFx(type) {
     const gain = audioCtx.createGain();
     osc.connect(gain);
     gain.connect(audioCtx.destination);
-
     const now = audioCtx.currentTime;
+
     if (type === 'correct') {
       osc.type = 'triangle';
       osc.frequency.setValueAtTime(523.25, now);
@@ -53,10 +57,10 @@ let db;
 try { db = JSON.parse(localStorage.getItem(KEY)); } catch {}
 
 if (!db || !Array.isArray(db.words) || db.words.length === 0) {
-  db = { words: starter };
+  db = { words: getFreshStarter() };
 } else {
   const existing = new Set(db.words.map(w => (w.en || '').toLowerCase()));
-  starter.forEach(w => {
+  getFreshStarter().forEach(w => {
     if (!existing.has((w.en || '').toLowerCase())) db.words.push(w);
   });
 }
@@ -73,8 +77,18 @@ let quizState = { current: null, options: [], score: 0, total: 0, answered: fals
 const safe = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
 
 const normalize = s => String(s).toLocaleLowerCase()
-  .replace(/o['‘ʼ`]/g, 'ö').replace(/g['‘ʼ`]/g, 'ğ').replace(/sh/g, 'ş').replace(/ch/g, 'ç')
+  .replace(/o['‘ʼ`ʻ’]/g, 'ö').replace(/g['‘ʼ`ʻ’]/g, 'ğ').replace(/sh/g, 'ş').replace(/ch/g, 'ç')
   .replace(/[.,!?ʼ'’]/g, '').replace(/\s+/g, ' ').trim();
+
+// Проверка совпадения ответа с учётом вариантов через слэш (например, sen/siz)
+function matchAnswer(userInput, target) {
+  let u = normalize(userInput);
+  let t = normalize(target);
+  if (!u) return false;
+  if (u === t) return true;
+  let parts = String(target).split(/[/;,]/).map(p => normalize(p)).filter(Boolean);
+  return parts.includes(u);
+}
 
 function save() {
   try { localStorage.setItem(KEY, JSON.stringify(db)); }
@@ -109,12 +123,12 @@ function dueWords() {
 function exportToCSV() {
   let header = 'en,ru,uz,level,category\n';
   let rows = db.words.map(w => 
-    `"${(w.en||'').replace(/"/g,'""')}","${(w.ru||'').replace(/"/g,'""')}","${(w.uz||'').replace(/"/g,'""')}","${w.level||'B1'}","${w.category||'Общее'}"`
+    `"${(w.en||'').replace(/"/g,'""')}","${(w.ru||'').replace(/"/g,'""')}","${(w.uz||'').replace(/"/g,'""')}","${w.level||'A1'}","${w.category||'Общее'}"`
   ).join('\n');
   let blob = new Blob(['\uFEFF' + header + rows], { type: 'text/csv;charset=utf-8;' });
   let a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `lingua-words-c2.csv`;
+  a.download = `lingua-words.csv`;
   a.click();
 }
 
@@ -122,7 +136,6 @@ function importCSV(text) {
   let lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
   if (lines.length < 2) return alert('Файл пуст или поврежден.');
 
-  // Карта существующих слов для быстрого поиска
   const wordMap = new Map();
   db.words.forEach(w => wordMap.set(normalize(w.en), w));
 
@@ -136,7 +149,6 @@ function importCSV(text) {
       let norm = normalize(en);
 
       if (wordMap.has(norm)) {
-        // Если слово уже есть — обновляем его перевод и категорию на исправленные
         let existing = wordMap.get(norm);
         existing.ru = ru;
         existing.uz = uz;
@@ -144,7 +156,6 @@ function importCSV(text) {
         if (category) existing.category = category;
         updated++;
       } else {
-        // Если новое — добавляем
         let newWord = {
           id: 'csv-' + Date.now() + '-' + Math.random().toString(36).slice(2),
           en, ru, uz,
@@ -165,7 +176,6 @@ function importCSV(text) {
 }
 
 /* ================= 4. СТРАНИЦЫ ИНТЕРФЕЙСА ================= */
-
 function home() {
   let c2Count = db.words.filter(w => w.level === 'C2').length;
   let doneLessons = Object.values(db.courseProgress[lang]).filter(Boolean).length;
@@ -183,10 +193,8 @@ function home() {
   `;
 }
 
-// КУРС: Подсказка спрятана в спойлер, ответ не видно перед глазами
 function course() {
   let doneCount = Object.values(db.courseProgress[lang]).filter(Boolean).length;
-
   if (activeLesson === null) {
     return `
       <section>
@@ -215,25 +223,21 @@ function course() {
       </section>
     `;
   }
-
   let t = lessonTopics[activeLesson];
   let grammarFocus = lang === 'en' ? t[2] : t[3];
   let targetPhrase = lang === 'en' ? t[4] : t[5];
   let ruPrompt = t[6];
   let words = targetPhrase.replace(/[.,!?]/g, '').split(/\s+/).sort(() => Math.random() - 0.5);
-
   return `
     <section>
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
         <button id="backToCourseList">← К списку тем</button>
         <span style="background:var(--accent);color:#fff;padding:4px 10px;border-radius:6px;font-weight:bold">${t[0]}</span>
       </div>
-
       <article class="card">
         <h2 style="margin:4px 0 8px 0">${safe(t[1])}</h2>
         <p><b>Грамматика:</b> ${safe(grammarFocus)}</p>
         
-        <!-- Спойлер-подсказка: скрыт по умолчанию -->
         <details class="hint-spoiler">
           <summary>👁️ Показать подсказку и образец речи</summary>
           <div class="hint-content">
@@ -246,18 +250,15 @@ function course() {
 
         <h3>✍️ Переведите фразу:</h3>
         <div class="lesson-prompt-box">${safe(ruPrompt)}</div>
-
         <input id="lessonInput" placeholder="Введите перевод или соберите словами..." style="width:100%;font-size:1.05rem;padding:10px;margin-bottom:12px">
         
         <div id="wordChips" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px">
           ${words.map(w => `<button type="button" class="chip-word">${safe(w)}</button>`).join('')}
           <button type="button" id="clearLessonInput" class="chip-clear">⌫ Очистить</button>
         </div>
-
         <button id="checkLesson" style="background:var(--success,#16a34a);color:#fff;padding:12px 20px;font-size:1.1rem;width:100%">
           Проверить ответ
         </button>
-
         <div id="lessonFeedback" style="margin-top:15px;font-weight:bold;font-size:1.1rem"></div>
         <div id="lessonNextNav" style="margin-top:15px"></div>
       </article>
@@ -265,12 +266,10 @@ function course() {
   `;
 }
 
-// ДИАЛОГИ: Ответ пользователя скрыт, чтобы нельзя было просто списать
 function situations() {
   let s = list()[situationIndex];
   if (!s) return '<section>Нет доступных диалогов.</section>';
   let isDone = !!db.scenarioProgress[lang][s.id];
-
   return `
     <section>
       <h2>🎭 ${safe(s.title)} · ${s.level}</h2>
@@ -279,8 +278,6 @@ function situations() {
           ${list().map((x, i) => `<option value="${i}" ${i === situationIndex ? 'selected' : ''}>${safe(x.title)} (${x.level})</option>`).join('')}
         </select>
       </label>
-
-      <!-- Диалог: показываем только реплику собеседника! -->
       <div style="margin:14px 0">
         ${s.lines.filter(x => x.speaker !== 'You').map(x => `
           <div class="card" style="border-left:4px solid var(--accent)">
@@ -288,21 +285,17 @@ function situations() {
             <p class="muted" style="margin-top:4px">${safe(x.ru)}</p>
           </div>
         `).join('')}
-
-        <!-- Реплика "You" появится здесь только после верного ответа -->
         <div id="dialogueUserReply" class="${isDone ? '' : 'hidden'}">
           <div class="card" style="border-left:4px solid var(--success,#16a34a);background:rgba(22,163,74,0.1)">
             <b>You:</b> ${safe(s.answer)} ${voiceBtn(s.answer, lang)}
           </div>
         </div>
       </div>
-
       <div class="card">
         <h3>✍️ Ваша реплика:</h3>
         <p style="font-size:1.05rem;font-weight:bold;margin:8px 0">${safe(s.prompt)}</p>
         <input id="situationInput" placeholder="Введите ответ на ${lang === 'en' ? 'английском' : 'узбекском'}..." style="width:100%">
         <p id="feedback" role="status" style="margin-top:10px;font-weight:bold"></p>
-
         <div class="btn-row">
           <button id="checkSituation">Проверить</button>
           <button id="nextSituation" class="btn-secondary">Следующая →</button>
@@ -312,7 +305,6 @@ function situations() {
   `;
 }
 
-// РЕЧЬ: Кнопки выстроены в аккуратный ряд
 function pronunciation() {
   let s = list()[pronIndex];
   if (!s) return '<section>Нет фраз для произношения.</section>';
@@ -331,7 +323,6 @@ function pronunciation() {
       
       <input id="speechInput" placeholder="Текст появится здесь или введите вручную..." style="width:100%">
       <p id="feedback" role="status" style="margin-top:10px;font-weight:bold"></p>
-
       <div class="btn-row">
         <button id="checkSpeech">Сравнить речь</button>
         <button id="nextPron" class="btn-secondary">Следующая фраза →</button>
@@ -340,17 +331,15 @@ function pronunciation() {
   `;
 }
 
-// ПОВТОРЕНИЕ (SRS): С полем для ввода и проверкой орфографии
 function review() {
   let due = dueWords(), w = due[0];
   return `
     <section>
       <h2>🔁 Интервальное повторение (${lang.toUpperCase()})</h2>
       <p class="muted">Осталось повторить сегодня: <b>${due.length}</b></p>
-
       ${w ? `
         <article class="card" style="text-align:center;padding:24px 16px;margin-top:12px">
-          <span style="border:1px solid var(--border);padding:2px 8px;border-radius:10px;font-size:0.8rem">${w.level || 'B1'}</span>
+          <span style="border:1px solid var(--border);padding:2px 8px;border-radius:10px;font-size:0.8rem">${w.level || 'A1'}</span>
           <h2 style="font-size:2.2rem;margin:16px 0 20px 0">${safe(w.ru)}</h2>
           
           <input id="srsInput" placeholder="Введите перевод..." style="width:100%;max-width:360px;margin:0 auto 12px auto;text-align:center;font-size:1.1rem;display:block">
@@ -359,7 +348,6 @@ function review() {
             <button id="checkSrs">Проверить</button>
             <button id="reveal" class="btn-secondary">Не помню</button>
           </div>
-
           <div id="reviewAnswer" class="hidden" style="margin-top:20px;border-top:1px solid var(--border);padding-top:16px">
             <div id="srsFeedback" style="font-weight:bold;font-size:1.1rem;margin-bottom:10px"></div>
             <h2 style="color:var(--accent);margin-bottom:10px">${safe(w[lang])}</h2>
@@ -408,13 +396,12 @@ function results() {
     if (!q) return true;
     return [w.en, w.ru, w.uz].some(t => normalize(t).includes(q));
   });
-
   $('#resultsSummary').textContent = `Найдено записей: ${listWords.length}`;
   $('#results').innerHTML = listWords.map(w => `
     <div class="card">
       <div style="display:flex;justify-content:space-between">
         <div>
-          <span style="font-size:0.75rem;background:var(--panel-subtle);padding:2px 6px;border-radius:4px;font-weight:bold">${w.level || 'B1'}</span>
+          <span style="font-size:0.75rem;background:var(--panel-subtle);padding:2px 6px;border-radius:4px;font-weight:bold">${w.level || 'A1'}</span>
           <span style="font-size:0.8rem;color:var(--text-muted);margin-left:5px">[${safe(w.category || 'Общее')}]</span>
           <h3 style="margin:6px 0">${safe(w.en)} — ${safe(w.uz)}</h3>
           <p class="muted" style="margin:0">${safe(w.ru)}</p>
@@ -431,19 +418,20 @@ function quiz() {
     if (db.words.length < 4) return '<section>Нужно минимум 4 слова в словаре для квиза.</section>';
     let target = db.words[Math.floor(Math.random() * db.words.length)];
     let opts = [target];
-    while (opts.length < 4) {
+    let attempts = 0;
+    while (opts.length < 4 && attempts < 100) {
+      attempts++;
       let r = db.words[Math.floor(Math.random() * db.words.length)];
-      if (!opts.includes(r)) opts.push(r);
+      if (!opts.some(o => o.id === r.id)) opts.push(r);
     }
     quizState.current = target;
     quizState.options = opts.sort(() => Math.random() - 0.5);
     quizState.answered = false;
   }
-
   let w = quizState.current;
   return `
     <section>
-      <h2>🎯 Квиз (${w.level || 'C1'})</h2>
+      <h2>🎯 Квиз (${w.level || 'A1'})</h2>
       <p>Счёт: <b>${quizState.score}</b> из <b>${quizState.total}</b></p>
       <div class="card" style="text-align:center">
         <p class="muted">[${safe(w.category || 'Общее')}] Выберите верный перевод:</p>
@@ -469,7 +457,7 @@ function editor() {
         <p><label>Русский:<br><input name="ru" required maxlength="120"></label></p>
         <p><label>O‘zbek (2026):<br><input name="uz" required maxlength="120"></label></p>
         <p><label>Уровень:
-          <select name="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option selected>C2</option></select>
+          <select name="level"><option selected>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select>
         </label></p>
         <p><label>Категория:<br><input name="category" value="Общее"></label></p>
         <button type="submit" style="width:100%;margin-top:8px">Сохранить слово</button>
@@ -484,7 +472,7 @@ function data() {
       <h2>💾 Управление базой и CSV</h2>
       <div class="card">
         <h3>Экспорт и Импорт CSV (Excel)</h3>
-        <p class="muted" style="margin-bottom:12px">Массовая загрузка словарей уровня C2 из таблиц Excel.</p>
+        <p class="muted" style="margin-bottom:12px">Массовая загрузка и выгрузка словарей.</p>
         <div class="btn-row">
           <button id="exportCSV">📥 Экспорт CSV</button>
           <button id="importCSVBtn" class="btn-secondary">📤 Импорт CSV</button>
@@ -492,10 +480,12 @@ function data() {
         <input type="file" id="csvFileInput" accept=".csv" class="hidden">
       </div>
       <div class="card" style="margin-top:15px">
-        <h3>Резервное копирование</h3>
+        <h3>Резервное копирование и сброс</h3>
+        <p class="muted" style="margin-bottom:12px">Управление целостностью базы данных приложения.</p>
         <div class="btn-row">
           <button id="exportJSON">Бэкап (JSON)</button>
-          <button id="resetDefaults" class="btn-secondary">Сброс к A1-C2</button>
+          <button id="resetDefaults" class="btn-secondary">Сброс словаря к A1-C2</button>
+          <button id="hardReset" style="background:#dc2626;color:#fff">⚠️ Очистить всё (Hard Reset)</button>
         </div>
       </div>
     </section>
@@ -503,7 +493,6 @@ function data() {
 }
 
 /* ================= 5. ДИСПЕТЧЕР СОБЫТИЙ ================= */
-
 function render() {
   const routes = { home, course, situations, pronunciation, dictionary, review, quiz, editor, data };
   view.innerHTML = (routes[page] || routes.home)();
@@ -511,7 +500,6 @@ function render() {
   // Логика активного урока в Курсе
   if (page === 'course' && activeLesson !== null) {
     $('#backToCourseList').onclick = () => { activeLesson = null; render(); };
-
     document.querySelectorAll('.chip-word').forEach(chip => {
       chip.onclick = () => {
         let inp = $('#lessonInput');
@@ -519,22 +507,18 @@ function render() {
         inp.focus();
       };
     });
-
     $('#clearLessonInput').onclick = () => {
       $('#lessonInput').value = '';
       $('#lessonInput').focus();
     };
-
-    $('#checkLesson').onclick = () => {
+    const doCheckLesson = () => {
       let t = lessonTopics[activeLesson];
       let target = lang === 'en' ? t[4] : t[5];
       let userText = $('#lessonInput').value.trim();
-
       if (!userText) {
         $('#lessonFeedback').textContent = '⚠️ Пожалуйста, соберите или введите фразу.';
         return;
       }
-
       if (normalize(userText) === normalize(target)) {
         db.courseProgress[lang][activeLesson] = true;
         save();
@@ -553,14 +537,16 @@ function render() {
         $('#lessonFeedback').innerHTML = `❌ <span style="color:#ef4444">Не совсем так.</span><br><small class="muted">Образец: ${safe(target)}</small>`;
       }
     };
+    $('#checkLesson').onclick = doCheckLesson;
+    $('#lessonInput').onkeydown = e => { if (e.key === 'Enter') doCheckLesson(); };
   }
 
   // Логика Диалогов
   if (page === 'situations') {
     $('#scenarioSelect').onchange = e => { situationIndex = +e.target.value; render(); };
-    $('#checkSituation').onclick = () => {
+    const doCheckSituation = () => {
       let s = list()[situationIndex];
-      let ok = normalize($('#situationInput').value) === normalize(s.answer);
+      let ok = matchAnswer($('#situationInput').value, s.answer);
       if (ok) {
         playFx('correct');
         db.scenarioProgress[lang][s.id] = true;
@@ -572,6 +558,8 @@ function render() {
         $('#feedback').innerHTML = '<span style="color:#ef4444">❌ Не совпало.</span> Образец: ' + safe(s.answer);
       }
     };
+    $('#checkSituation').onclick = doCheckSituation;
+    $('#situationInput').onkeydown = e => { if (e.key === 'Enter') doCheckSituation(); };
     $('#nextSituation').onclick = () => {
       situationIndex = (situationIndex + 1) % Math.max(1, list().length);
       render();
@@ -586,7 +574,7 @@ function render() {
     };
     $('#checkSpeech').onclick = () => {
       let text = $('#speechInput').value.trim();
-      let ok = normalize(text) === normalize(list()[pronIndex].answer);
+      let ok = matchAnswer(text, list()[pronIndex].answer);
       if (ok) {
         playFx('correct');
         $('#feedback').innerHTML = '<span style="color:var(--success,#16a34a)">✅ Отлично! Фраза совпала.</span>';
@@ -600,8 +588,15 @@ function render() {
     $('#startSpeech').onclick = () => {
       let SR = window.SpeechRecognition || window.webkitSpeechRecognition;
       if (!SR) return $('#speechStatus').textContent = 'Распознавание недоступно в этом браузере.';
-      let r = new SR(); r.lang = lang === 'en' ? 'en-US' : 'uz-UZ';
-      r.onresult = e => { $('#speechInput').value = e.results[0][0].transcript; $('#speechStatus').textContent = 'Речь распознана!'; };
+      let r = new SR();
+      r.lang = lang === 'en' ? 'en-US' : 'uz-UZ';
+      r.onresult = e => { 
+        $('#speechInput').value = e.results[0][0].transcript; 
+        $('#speechStatus').textContent = 'Речь распознана!'; 
+      };
+      r.onerror = () => {
+        $('#speechStatus').textContent = 'Ошибка распознавания или микрофон недоступен.';
+      };
       try { r.start(); $('#speechStatus').textContent = 'Слушаю... говорите'; } catch {}
     };
   }
@@ -618,13 +613,12 @@ function render() {
           playFx(isCorrect ? 'correct' : 'wrong');
         }
       };
-
-      $('#checkSrs').onclick = () => {
-        let typed = normalize($('#srsInput').value);
-        let target = normalize(w[lang]);
-        showAnswer(typed === target);
+      const doCheckSrs = () => {
+        let typed = $('#srsInput').value;
+        showAnswer(matchAnswer(typed, w[lang]));
       };
-
+      $('#checkSrs').onclick = doCheckSrs;
+      $('#srsInput').onkeydown = e => { if (e.key === 'Enter') doCheckSrs(); };
       $('#reveal').onclick = () => showAnswer();
     }
   }
@@ -642,14 +636,11 @@ function render() {
       e.preventDefault();
       let f = new FormData(e.target);
       let enWord = f.get('en').trim();
-
-      // Проверка на повтор при ручном вводе
       let exists = db.words.some(w => normalize(w.en) === normalize(enWord));
       if (exists) {
         alert(`Слово "${enWord}" уже есть в вашем словаре!`);
         return;
       }
-
       db.words.push({
         id: 'usr-' + Date.now(),
         en: enWord, 
@@ -680,9 +671,21 @@ function render() {
       let u = URL.createObjectURL(new Blob([JSON.stringify(db, null, 2)], { type: 'application/json' }));
       let a = document.createElement('a'); a.href = u; a.download = 'lingua-backup.json'; a.click();
     };
+    // Сброс только слов к исходному словарю
     $('#resetDefaults').onclick = () => {
-      if (confirm('Сбросить словарный запас к базовому набору A1-C2?')) {
-        db.words = starter; save(); render();
+      if (confirm('Сбросить словарный запас к базовому набору A1-C2?\nВсе добавленные через CSV и вручную слова будут удалены.')) {
+        db.words = getFreshStarter();
+        save();
+        playFx('correct');
+        alert('✅ Словарь успешно сброшен к исходному набору!');
+        render();
+      }
+    };
+    // Полное удаление всех данных приложения
+    $('#hardReset').onclick = () => {
+      if (confirm('⚠️ ВНИМАНИЕ: Это полностью удалит все пользовательские слова, статистику и сбросит прогресс всех курсов и диалогов!\n\nПродолжить?')) {
+        localStorage.removeItem(KEY);
+        location.reload();
       }
     };
   }
@@ -692,7 +695,6 @@ function render() {
 document.addEventListener('click', e => {
   let b = e.target.closest('button');
   if (!b) return;
-
   playFx('click');
 
   if (b.dataset.page) {
@@ -701,9 +703,7 @@ document.addEventListener('click', e => {
     render();
     updateNavActive();
   }
-
   if (b.dataset.speak) speak(b.dataset.speak, b.dataset.voice);
-
   if (b.dataset.startLesson !== undefined) {
     activeLesson = +b.dataset.startLesson;
     render();
@@ -736,7 +736,6 @@ document.addEventListener('click', e => {
       b.style.background = '#ef4444'; b.style.color = '#fff';
       $('#quizFeedback').textContent = `❌ Ошибка! Правильно: ${quizState.current[lang]}`;
     }
-
     let next = document.createElement('button');
     next.textContent = 'Следующее слово →';
     next.style.marginTop = '15px';
