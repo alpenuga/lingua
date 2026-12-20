@@ -503,4 +503,174 @@ function render() {
     $('#search').oninput = results;
     $('#levelFilter').onchange = e => { filterLevel = e.target.value; results(); };
     $('#catFilter').onchange = e => { filterCategory = e.target.value; results(); };
-    $('#toggleFav').onclick = 
+    $('#toggleFav').onclick = () => { filterFav = !filterFav; render(); };
+    results();
+  }
+
+  if (page === 'situations') {
+    $('#scenarioSelect').onchange = e => { situationIndex = +e.target.value; render(); };
+    $('#checkSituation').onclick = () => {
+      let s = list()[situationIndex];
+      let ok = normalize($('#situationInput').value) === normalize(s.answer);
+      $('#feedback').textContent = ok ? '✅ Верно!' : 'Образец: ' + s.answer;
+      if (ok) { playFx('correct'); db.scenarioProgress[lang][s.id] = true; save(); }
+      else playFx('wrong');
+    };
+    $('#nextSituation').onclick = () => { situationIndex = (situationIndex + 1) % list().length; render(); };
+  }
+
+  if (page === 'pronunciation') {
+    $('#nextPron').onclick = () => { pronIndex = (pronIndex + 1) % list().length; render(); };
+    $('#checkSpeech').onclick = () => {
+      let text = $('#speechInput').value.trim();
+      let ok = normalize(text) === normalize(list()[pronIndex].answer);
+      $('#feedback').textContent = ok ? '✅ Совпало!' : 'Распознано: ' + text + '. Образец: ' + list()[pronIndex].answer;
+      if (ok) playFx('correct'); else playFx('wrong');
+      db.pronProgress[lang]++; save();
+    };
+    $('#startSpeech').onclick = () => {
+      let SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) return $('#speechStatus').textContent = 'Распознавание недоступно в этом браузере.';
+      let r = new SR(); r.lang = lang === 'en' ? 'en-US' : 'uz-UZ';
+      r.onresult = e => { $('#speechInput').value = e.results[0][0].transcript; $('#speechStatus').textContent = 'Готово!'; };
+      try { r.start(); $('#speechStatus').textContent = 'Слушаю...'; } catch {}
+    };
+  }
+
+  if (page === 'review' && $('#reveal')) {
+    $('#reveal').onclick = () => $('#reviewAnswer').classList.remove('hidden');
+  }
+
+  if (page === 'editor') {
+    $('#wordForm').onsubmit = e => {
+      e.preventDefault();
+      let f = new FormData(e.target);
+      db.words.push({
+        id: 'usr-' + Date.now(),
+        en: f.get('en').trim(), ru: f.get('ru').trim(), uz: f.get('uz').trim(),
+        level: f.get('level'), category: f.get('category').trim(),
+        favorite: false
+      });
+      save(); alert('Слово добавлено!'); render();
+    };
+  }
+
+  if (page === 'data') {
+    $('#exportCSV').onclick = exportToCSV;
+    $('#importCSVBtn').onclick = () => $('#csvFileInput').click();
+    $('#csvFileInput').onchange = e => {
+      let f = e.target.files[0];
+      if (f) {
+        let r = new FileReader();
+        r.onload = ev => importCSV(ev.target.result);
+        r.readAsText(f, 'UTF-8');
+      }
+    };
+    $('#exportJSON').onclick = () => {
+      let u = URL.createObjectURL(new Blob([JSON.stringify(db, null, 2)], { type: 'application/json' }));
+      let a = document.createElement('a'); a.href = u; a.download = 'lingua-backup.json'; a.click();
+    };
+    $('#resetDefaults').onclick = () => {
+      if (confirm('Сбросить словарный запас к стандартному A1-C2?')) {
+        db.words = starter; save(); render();
+      }
+    };
+  }
+}
+
+document.addEventListener('click', e => {
+  let b = e.target.closest('button');
+  if (!b) return;
+
+  playFx('click');
+
+  if (b.dataset.page) {
+    page = b.dataset.page;
+    activeLesson = null;
+    render();
+  }
+
+  if (b.dataset.speak) speak(b.dataset.speak, b.dataset.voice);
+
+  if (b.dataset.startLesson !== undefined) {
+    activeLesson = +b.dataset.startLesson;
+    render();
+  }
+
+  if (b.dataset.grade) {
+    let w = dueWords()[0];
+    if (w) {
+      let old = db.srs[lang][w.id] || { box: 0 };
+      let box = b.dataset.grade === 'again' ? 0 : Math.min(5, old.box + (b.dataset.grade === 'easy' ? 2 : 1));
+      let days = [0, 1, 3, 7, 14, 30][box];
+      db.srs[lang][w.id] = { box, due: Date.now() + (box === 0 ? 600000 : days * 86400000) };
+      playFx('correct');
+      save(); render();
+    }
+  }
+
+  if (b.dataset.qid) {
+    quizState.answered = true;
+    quizState.total++;
+    let correct = b.dataset.qid === quizState.current.id;
+    if (correct) {
+      quizState.score++;
+      playFx('correct');
+      b.style.background = '#2eb85c'; b.style.color = '#fff';
+      $('#quizFeedback').textContent = '🎉 Верно!';
+    } else {
+      playFx('wrong');
+      b.style.background = '#ff4d4d'; b.style.color = '#fff';
+      $('#quizFeedback').textContent = `❌ Ошибка! Правильно: ${quizState.current[lang]}`;
+    }
+
+    let next = document.createElement('button');
+    next.textContent = 'Следующее слово →';
+    next.style.marginTop = '15px';
+    next.onclick = () => { quizState.current = null; render(); };
+    $('#quizFeedback').after(next);
+  }
+
+  if (b.dataset.fav) {
+    let w = db.words.find(x => x.id === b.dataset.fav);
+    if (w) { w.favorite = !w.favorite; save(); results(); }
+  }
+});
+
+/* ================= 6. ИНИЦИАЛИЗАЦИЯ, ТЕМА И СЕРВИС-ВОРКЕР ================= */
+
+// Добавляем выбор языка в интерфейс
+const selector = document.createElement('select');
+selector.id = 'language';
+selector.innerHTML = '<option value="en">🇬🇧 English (A1-C2)</option><option value="uz">🇺🇿 O‘zbek (A1-C2)</option>';
+if ($('#nav')) $('#nav').after(selector);
+selector.onchange = e => {
+  lang = e.target.value;
+  activeLesson = null;
+  quizState.current = null;
+  render();
+};
+
+// Восстановление темы оформления (Auto / Light / Dark)
+let theme = 'auto';
+try {
+  theme = localStorage.getItem('lingua-theme') || 'auto';
+} catch {}
+
+const themeSelect = $('#theme');
+if (themeSelect) {
+  themeSelect.value = theme;
+  themeSelect.onchange = e => {
+    const val = e.target.value;
+    document.documentElement.dataset.theme = val;
+    try { localStorage.setItem('lingua-theme', val); } catch {}
+  };
+}
+document.documentElement.dataset.theme = theme;
+
+// Регистрация Service Worker для PWA
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+}
+
+render();
