@@ -122,11 +122,12 @@ function importCSV(text) {
   let lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
   if (lines.length < 2) return alert('Файл пуст или поврежден.');
 
-  // Собираем существующие слова в быстрый реестр для проверки
-  const existingEn = new Set(db.words.map(w => normalize(w.en)));
+  // Карта существующих слов для быстрого поиска
+  const wordMap = new Map();
+  db.words.forEach(w => wordMap.set(normalize(w.en), w));
 
   let added = 0;
-  let skipped = 0;
+  let updated = 0;
 
   for (let i = 1; i < lines.length; i++) {
     let cells = lines[i].split(',').map(c => c.trim().replace(/^"|"$/g, '').replace(/""/g, '"'));
@@ -134,27 +135,32 @@ function importCSV(text) {
       let [en, ru, uz, level, category] = cells;
       let norm = normalize(en);
 
-      // 🛡️ ПРЕДОХРАНИТЕЛЬ: если слово уже существует — пропускаем!
-      if (existingEn.has(norm)) {
-        skipped++;
-        continue;
+      if (wordMap.has(norm)) {
+        // Если слово уже есть — обновляем его перевод и категорию на исправленные
+        let existing = wordMap.get(norm);
+        existing.ru = ru;
+        existing.uz = uz;
+        if (level) existing.level = level;
+        if (category) existing.category = category;
+        updated++;
+      } else {
+        // Если новое — добавляем
+        let newWord = {
+          id: 'csv-' + Date.now() + '-' + Math.random().toString(36).slice(2),
+          en, ru, uz,
+          level: level || 'A1',
+          category: category || 'Пользовательские',
+          favorite: false
+        };
+        db.words.push(newWord);
+        wordMap.set(norm, newWord);
+        added++;
       }
-
-      db.words.push({
-        id: 'csv-' + Date.now() + '-' + Math.random().toString(36).slice(2),
-        en, ru, uz,
-        level: level || 'B1',
-        category: category || 'Пользовательские',
-        favorite: false
-      });
-
-      existingEn.add(norm);
-      added++;
     }
   }
 
   save();
-  alert(`Результат импорта:\n✅ Добавлено новых: ${added}\n🛡️ Пропущено повторов: ${skipped}`);
+  alert(`Результат импорта:\n✅ Добавлено новых слов: ${added}\n🔄 Исправлено/обновлено существующих: ${updated}`);
   render();
 }
 
