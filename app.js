@@ -48,7 +48,7 @@ function playFx(type) {
   } catch (e) {}
 }
 
-/* ================= 2. БАЗА ДАННЫХ ================= */
+/* ================= 2. БАЗА ДАННЫХ И СОСТОЯНИЕ ================= */
 let db;
 try { db = JSON.parse(localStorage.getItem(KEY)); } catch {}
 
@@ -66,7 +66,7 @@ db.srs ||= { en: {}, uz: {} };
 db.scenarioProgress ||= { en: {}, uz: {} };
 db.pronProgress ||= { en: 0, uz: 0 };
 
-let page = 'home', lang = 'en', situationIndex = 0, pronIndex = 0;
+let page = 'home', lang = 'en', situationIndex = 0, pronIndex = 0, activeLesson = null;
 let filterLevel = 'ALL', filterCategory = 'ALL', filterFav = false;
 let quizState = { current: null, options: [], score: 0, total: 0, answered: false };
 
@@ -151,12 +151,12 @@ function home() {
   return `
     <section>
       <h2>Lingua Master: Платформа A1 – C2</h2>
-      <p>Освоение английского и узбекского языков до уровня свободного владения и дипломатии.</p>
+      <p>Освоение английского и узбекского языков от бытовой базы до уровня дипломатии и носителя языка.</p>
       <div class="card">
         <h3>Выбран язык: <b>${lang === 'en' ? '🇬🇧 English (A1-C2)' : '🇺🇿 O‘zbek tili (A1-C2)'}</b></h3>
-        <p>📚 Всего слов: <b>${db.words.length}</b> (Продвинутых C2: <b>${c2Count}</b>)</p>
+        <p>📚 Всего слов: <b>${db.words.length}</b> (Уровень C2: <b>${c2Count}</b>)</p>
         <p>🎓 Пройдено тем курса: <b>${doneLessons} / ${lessonTopics.length}</b></p>
-        <p>🔁 Ожидают повторения: <b>${dueWords().length}</b></p>
+        <p>🔁 Слов к повторению: <b>${dueWords().length}</b></p>
       </div>
       <p class="muted">Узбекский алфавит реформы 2026 года: Ö, Ğ, Ş, Ç.</p>
     </section>
@@ -164,23 +164,83 @@ function home() {
 }
 
 function course() {
-  let done = Object.values(db.courseProgress[lang]).filter(Boolean).length;
+  let doneCount = Object.values(db.courseProgress[lang]).filter(Boolean).length;
+
+  if (activeLesson === null) {
+    return `
+      <section>
+        <h2>📚 Интерактивный курс (${lang === 'en' ? 'English' : 'O‘zbek'})</h2>
+        <p>Сдано тем: <b>${doneCount}</b> из <b>${lessonTopics.length}</b></p>
+        <div class="progress"><span style="width:${(doneCount / lessonTopics.length) * 100}%"></span></div>
+        
+        <div style="display:grid;gap:12px;margin-top:15px">
+          ${lessonTopics.map((t, i) => {
+            let isPassed = !!db.courseProgress[lang][i];
+            return `
+              <article class="card" style="border-left: 5px solid ${isPassed ? '#2eb85c' : '#ccc'}">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                  <span style="font-weight:bold;background:var(--bg-subtle,#eee);padding:2px 8px;border-radius:4px">${t[0]}</span>
+                  <span style="font-size:0.9rem">${isPassed ? '✅ Сдано' : '⏳ Не пройден'}</span>
+                </div>
+                <h3 style="margin:8px 0">${i + 1}. ${safe(t[1])}</h3>
+                <p class="muted" style="margin:0 0 10px 0">${safe(t[2])}</p>
+                <button data-start-lesson="${i}" style="background:${isPassed ? 'var(--bg-subtle,#eee)' : 'var(--accent,#0066cc)'};color:${isPassed ? 'inherit' : '#fff'}">
+                  ${isPassed ? 'Пройти повторно 🔄' : 'Начать урок ▶'}
+                </button>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  let t = lessonTopics[activeLesson];
+  let targetPhrase = lang === 'en' ? t[3] : t[4];
+  let ruPrompt = t[5];
+  let words = targetPhrase.replace(/[.,!?]/g, '').split(/\s+/).sort(() => Math.random() - 0.5);
+
   return `
     <section>
-      <h2>📚 Учебная программа A1 – C2 (${lang === 'en' ? 'Английский' : 'Узбекский'})</h2>
-      <p>Пройдено уровней: ${done} из ${lessonTopics.length}</p>
-      <div class="progress"><span style="width:${(done / lessonTopics.length) * 100}%"></span></div>
-      ${lessonTopics.map((t, i) => `
-        <article class="card">
-          <div style="display:flex;justify-content:space-between;align-items:center">
-            <span style="background:#0066cc;color:#fff;padding:2px 8px;border-radius:4px;font-weight:bold">${t[0]}</span>
-            <h3>${safe(t[1])} ${db.courseProgress[lang][i] ? '✅' : ''}</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <button id="backToCourseList">← К списку тем</button>
+        <span style="background:var(--accent,#0066cc);color:#fff;padding:3px 10px;border-radius:4px;font-weight:bold">${t[0]}</span>
+      </div>
+
+      <article class="card">
+        <p class="muted" style="margin:0">Тема урока:</p>
+        <h2 style="margin:5px 0 10px 0">${safe(t[1])}</h2>
+        <p><b>Фокус грамматики:</b> ${safe(t[2])}</p>
+        
+        <div style="background:var(--bg-subtle,#f4f6f8);padding:15px;border-radius:8px;margin:15px 0">
+          <p class="muted" style="margin:0 0 5px 0">Образец носителя языка:</p>
+          <div style="font-size:1.2rem;font-weight:bold;color:var(--accent,#0066cc);margin-bottom:5px">
+            ${safe(targetPhrase)}
           </div>
-          <p><b>Фокус:</b> ${safe(t[2])}</p>
-          <p><b>Грамматика / Паттерн:</b> <i>${safe(t[lang === 'en' ? 3 : 4])}</i> ${voiceBtn(t[lang === 'en' ? 3 : 4], lang)}</p>
-          <button data-toggle-course="${i}">${db.courseProgress[lang][i] ? 'Снять отметку' : 'Отметить пройденным'}</button>
-        </article>
-      `).join('')}
+          <p class="muted" style="margin:0 0 10px 0">${safe(ruPrompt)}</p>
+          ${voiceBtn(targetPhrase, lang)}
+        </div>
+
+        <hr style="border:none;border-top:1px solid #ddd;margin:20px 0">
+
+        <h3>✍️ Проверка знаний: переведите фразу</h3>
+        <p>Переведите на <b>${lang === 'en' ? 'английский' : 'узбекский'}</b>:</p>
+        <p style="font-size:1.1rem;font-weight:bold;padding:10px;background:var(--bg-subtle,#f9f9f9);border-left:4px solid var(--accent,#0066cc);border-radius:4px">${safe(ruPrompt)}</p>
+
+        <input id="lessonInput" placeholder="Введите фразу или нажимайте на слова ниже..." style="width:100%;font-size:1.05rem;padding:10px;margin-bottom:10px">
+        
+        <div id="wordChips" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:15px">
+          ${words.map(w => `<button type="button" class="chip-word" style="background:var(--bg-subtle,#eef);border:1px solid #ccd;border-radius:15px;padding:5px 12px;cursor:pointer">${safe(w)}</button>`).join('')}
+          <button type="button" id="clearLessonInput" style="background:#ffecec;border:1px solid #fcc;border-radius:15px;padding:5px 12px;color:#c00;cursor:pointer">⌫ Очистить</button>
+        </div>
+
+        <button id="checkLesson" style="background:#2eb85c;color:#fff;padding:12px 20px;font-size:1.1rem;width:100%">
+          Проверить и зафиксировать
+        </button>
+
+        <div id="lessonFeedback" style="margin-top:15px;font-weight:bold;font-size:1.1rem"></div>
+        <div id="lessonNextNav" style="margin-top:15px"></div>
+      </article>
     </section>
   `;
 }
@@ -258,7 +318,7 @@ function dictionary() {
 
 function results() {
   let q = normalize($('#search').value);
-  let list = db.words.filter(w => {
+  let listWords = db.words.filter(w => {
     if (filterFav && !w.favorite) return false;
     if (filterLevel !== 'ALL' && w.level !== filterLevel) return false;
     if (filterCategory !== 'ALL' && w.category !== filterCategory) return false;
@@ -266,13 +326,13 @@ function results() {
     return [w.en, w.ru, w.uz].some(t => normalize(t).includes(q));
   });
 
-  $('#resultsSummary').textContent = `Найдено записей: ${list.length}`;
-  $('#results').innerHTML = list.map(w => `
+  $('#resultsSummary').textContent = `Найдено записей: ${listWords.length}`;
+  $('#results').innerHTML = listWords.map(w => `
     <div class="card">
       <div style="display:flex;justify-content:space-between">
         <div>
-          <span style="font-size:0.75rem;background:#eee;padding:2px 6px;border-radius:4px;font-weight:bold">${w.level || 'B1'}</span>
-          <span style="font-size:0.8rem;color:#666;margin-left:5px">[${safe(w.category || 'Общее')}]</span>
+          <span style="font-size:0.75rem;background:var(--bg-subtle,#eee);padding:2px 6px;border-radius:4px;font-weight:bold">${w.level || 'B1'}</span>
+          <span style="font-size:0.8rem;color:#888;margin-left:5px">[${safe(w.category || 'Общее')}]</span>
           <h3 style="margin:6px 0">${safe(w.en)} — ${safe(w.uz)}</h3>
           <p class="muted" style="margin:0">${safe(w.ru)}</p>
         </div>
@@ -295,7 +355,7 @@ function review() {
           <h2 style="font-size:2rem;margin:15px 0">${safe(w.ru)}</h2>
           <button id="reveal">Показать ответ</button>
           <div id="reviewAnswer" class="hidden" style="margin-top:20px;border-top:1px solid #eee;padding-top:15px">
-            <h2 style="color:#0066cc">${safe(w[lang])}</h2>
+            <h2 style="color:var(--accent,#0066cc)">${safe(w[lang])}</h2>
             ${voiceBtn(w[lang], lang)}
             <p style="margin-top:15px">Оцените запоминание:</p>
             <div style="display:flex;justify-content:center;gap:10px">
@@ -368,7 +428,7 @@ function data() {
       <h2>💾 Управление базой и CSV</h2>
       <div class="card">
         <h3>Экспорт и Импорт CSV (Excel)</h3>
-        <p>Массовая загрузка любых словарей уровня C2 из электронных таблиц.</p>
+        <p>Массовая загрузка словарей уровня C2 из электронных таблиц.</p>
         <button id="exportCSV">📥 Экспорт в CSV</button>
         <button id="importCSVBtn">📤 Импорт из CSV</button>
         <input type="file" id="csvFileInput" accept=".csv" class="hidden">
@@ -382,173 +442,65 @@ function data() {
   `;
 }
 
-/* ================= 5. ДИСПЕТЧЕР СОБЫТИЙ ================= */
+/* ================= 5. ДИСПЕТЧЕР СОБЫТИЙ И РЕНДЕР ================= */
 
 function render() {
   const routes = { home, course, situations, pronunciation, dictionary, review, quiz, editor, data };
   view.innerHTML = (routes[page] || routes.home)();
 
+  // Логика активного урока
+  if (page === 'course' && activeLesson !== null) {
+    $('#backToCourseList').onclick = () => { activeLesson = null; render(); };
+
+    document.querySelectorAll('.chip-word').forEach(chip => {
+      chip.onclick = () => {
+        let inp = $('#lessonInput');
+        inp.value = (inp.value ? inp.value.trim() + ' ' : '') + chip.textContent.trim();
+        inp.focus();
+      };
+    });
+
+    $('#clearLessonInput').onclick = () => {
+      $('#lessonInput').value = '';
+      $('#lessonInput').focus();
+    };
+
+    $('#checkLesson').onclick = () => {
+      let t = lessonTopics[activeLesson];
+      let target = lang === 'en' ? t[3] : t[4];
+      let userText = $('#lessonInput').value.trim();
+
+      if (!userText) {
+        $('#lessonFeedback').textContent = '⚠️ Пожалуйста, соберите или введите фразу.';
+        return;
+      }
+
+      if (normalize(userText) === normalize(target)) {
+        db.courseProgress[lang][activeLesson] = true;
+        save();
+        playFx('correct');
+
+        $('#lessonFeedback').innerHTML = '🎉 <span style="color:#2eb85c">Отлично! Урок сдан и сохранен в прогресс.</span>';
+        
+        let nextIdx = activeLesson + 1;
+        if (nextIdx < lessonTopics.length) {
+          $('#lessonNextNav').innerHTML = `<button id="goNextLesson" style="background:var(--accent,#0066cc);color:#fff;width:100%;padding:10px">Следующий урок (${lessonTopics[nextIdx][0]}) →</button>`;
+          $('#goNextLesson').onclick = () => {
+            activeLesson = nextIdx;
+            render();
+          };
+        } else {
+          $('#lessonNextNav').innerHTML = `<p style="color:#2eb85c">🏆 Поздравляем! Вы завершили все уроки до уровня C2!</p>`;
+        }
+      } else {
+        playFx('wrong');
+        $('#lessonFeedback').innerHTML = `❌ <span style="color:#c00">Не совсем совпало.</span><br><small class="muted">Образец: ${safe(target)}</small>`;
+      }
+    };
+  }
+
   if (page === 'dictionary') {
     $('#search').oninput = results;
     $('#levelFilter').onchange = e => { filterLevel = e.target.value; results(); };
     $('#catFilter').onchange = e => { filterCategory = e.target.value; results(); };
-    $('#toggleFav').onclick = () => { filterFav = !filterFav; render(); };
-    results();
-  }
-
-  if (page === 'situations') {
-    $('#scenarioSelect').onchange = e => { situationIndex = +e.target.value; render(); };
-    $('#checkSituation').onclick = () => {
-      let s = list()[situationIndex];
-      let ok = normalize($('#situationInput').value) === normalize(s.answer);
-      $('#feedback').textContent = ok ? '✅ Верно!' : 'Образец: ' + s.answer;
-      if (ok) { playFx('correct'); db.scenarioProgress[lang][s.id] = true; save(); }
-      else playFx('wrong');
-    };
-    $('#nextSituation').onclick = () => { situationIndex = (situationIndex + 1) % list().length; render(); };
-  }
-
-  if (page === 'pronunciation') {
-    $('#nextPron').onclick = () => { pronIndex = (pronIndex + 1) % list().length; render(); };
-    $('#checkSpeech').onclick = () => {
-      let text = $('#speechInput').value.trim();
-      let ok = normalize(text) === normalize(list()[pronIndex].answer);
-      $('#feedback').textContent = ok ? '✅ Совпало!' : 'Распознано: ' + text + '. Образец: ' + list()[pronIndex].answer;
-      if (ok) playFx('correct'); else playFx('wrong');
-      db.pronProgress[lang]++; save();
-    };
-    $('#startSpeech').onclick = () => {
-      let SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) return $('#speechStatus').textContent = 'Распознавание недоступно в этом браузере.';
-      let r = new SR(); r.lang = lang === 'en' ? 'en-US' : 'uz-UZ';
-      r.onresult = e => { $('#speechInput').value = e.results[0][0].transcript; $('#speechStatus').textContent = 'Готово!'; };
-      try { r.start(); $('#speechStatus').textContent = 'Слушаю...'; } catch {}
-    };
-  }
-
-  if (page === 'review' && $('#reveal')) {
-    $('#reveal').onclick = () => $('#reviewAnswer').classList.remove('hidden');
-  }
-
-  if (page === 'editor') {
-    $('#wordForm').onsubmit = e => {
-      e.preventDefault();
-      let f = new FormData(e.target);
-      db.words.push({
-        id: 'usr-' + Date.now(),
-        en: f.get('en').trim(), ru: f.get('ru').trim(), uz: f.get('uz').trim(),
-        level: f.get('level'), category: f.get('category').trim(),
-        favorite: false
-      });
-      save(); alert('Слово добавлено!'); render();
-    };
-  }
-
-  if (page === 'data') {
-    $('#exportCSV').onclick = exportToCSV;
-    $('#importCSVBtn').onclick = () => $('#csvFileInput').click();
-    $('#csvFileInput').onchange = e => {
-      let f = e.target.files[0];
-      if (f) {
-        let r = new FileReader();
-        r.onload = ev => importCSV(ev.target.result);
-        r.readAsText(f, 'UTF-8');
-      }
-    };
-    $('#exportJSON').onclick = () => {
-      let u = URL.createObjectURL(new Blob([JSON.stringify(db, null, 2)], { type: 'application/json' }));
-      let a = document.createElement('a'); a.href = u; a.download = 'lingua-backup.json'; a.click();
-    };
-    $('#resetDefaults').onclick = () => {
-      if (confirm('Сбросить словарный запас к стандартному A1-C2?')) {
-        db.words = starter; save(); render();
-      }
-    };
-  }
-}
-
-document.addEventListener('click', e => {
-  let b = e.target.closest('button');
-  if (!b) return;
-
-  playFx('click');
-
-  if (b.dataset.page) { page = b.dataset.page; render(); }
-  if (b.dataset.speak) speak(b.dataset.speak, b.dataset.voice);
-
-  if (b.dataset.toggleCourse !== undefined) {
-    let id = b.dataset.toggleCourse;
-    db.courseProgress[lang][id] = !db.courseProgress[lang][id];
-    save(); render();
-  }
-
-  if (b.dataset.grade) {
-    let w = dueWords()[0];
-    if (w) {
-      let old = db.srs[lang][w.id] || { box: 0 };
-      let box = b.dataset.grade === 'again' ? 0 : Math.min(5, old.box + (b.dataset.grade === 'easy' ? 2 : 1));
-      let days = [0, 1, 3, 7, 14, 30][box];
-      db.srs[lang][w.id] = { box, due: Date.now() + (box === 0 ? 600000 : days * 86400000) };
-      playFx('correct');
-      save(); render();
-    }
-  }
-
-  if (b.dataset.qid) {
-    quizState.answered = true;
-    quizState.total++;
-    let correct = b.dataset.qid === quizState.current.id;
-    if (correct) {
-      quizState.score++;
-      playFx('correct');
-      b.style.background = '#2eb85c'; b.style.color = '#fff';
-      $('#quizFeedback').textContent = '🎉 Верно!';
-    } else {
-      playFx('wrong');
-      b.style.background = '#ff4d4d'; b.style.color = '#fff';
-      $('#quizFeedback').textContent = `❌ Ошибка! Правильно: ${quizState.current[lang]}`;
-    }
-
-    let next = document.createElement('button');
-    next.textContent = 'Следующее слово →';
-    next.style.marginTop = '15px';
-    next.onclick = () => { quizState.current = null; render(); };
-    $('#quizFeedback').after(next);
-  }
-
-  if (b.dataset.fav) {
-    let w = db.words.find(x => x.id === b.dataset.fav);
-    if (w) { w.favorite = !w.favorite; save(); results(); }
-  }
-});
-
-// Переключатель языка
-const selector = document.createElement('select');
-selector.id = 'language';
-selector.innerHTML = '<option value="en">🇬🇧 English (A1-C2)</option><option value="uz">🇺🇿 O‘zbek (A1-C2)</option>';
-if ($('#nav')) $('#nav').after(selector);
-selector.onchange = e => { lang = e.target.value; quizState.current = null; render(); };
-
-// Переключение темы (Светлая / Тёмная / Авто)
-let theme = 'auto';
-try { 
-  theme = localStorage.getItem('lingua-theme') || 'auto'; 
-} catch {}
-
-const themeSelect = $('#theme');
-if (themeSelect) {
-  themeSelect.value = theme;
-  themeSelect.onchange = e => {
-    const val = e.target.value;
-    document.documentElement.dataset.theme = val;
-    try { localStorage.setItem('lingua-theme', val); } catch {}
-  };
-}
-document.documentElement.dataset.theme = theme;
-
-// Регистрация PWA Service Worker
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
-}
-
-render();
+    $('#toggleFav').onclick = 
