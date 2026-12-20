@@ -394,3 +394,46 @@ label {
   font-weight: 600;
   cursor: pointer;
 }
+
+/* Ряд кнопок действий */
+.btn-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.btn-row button {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+}
+
+/* Второстепенная кнопка */
+.btn-secondary {
+  background: var(--panel-subtle) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+}
+
+/* Скрываемый спойлер-подсказка в курсе */
+.hint-spoiler {
+  background: var(--panel-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin: 12px 0 16px 0;
+  cursor: pointer;
+}
+
+.hint-spoiler summary {
+  font-weight: 700;
+  color: var(--accent);
+  outline: none;
+  user-select: none;
+}
+
+.hint-content {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
