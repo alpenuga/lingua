@@ -522,12 +522,31 @@ document.addEventListener('click', e => {
   }
 });
 
+// Переключатель языка
 const selector = document.createElement('select');
 selector.id = 'language';
 selector.innerHTML = '<option value="en">🇬🇧 English (A1-C2)</option><option value="uz">🇺🇿 O‘zbek (A1-C2)</option>';
 if ($('#nav')) $('#nav').after(selector);
 selector.onchange = e => { lang = e.target.value; quizState.current = null; render(); };
 
+// Переключение темы (Светлая / Тёмная / Авто)
+let theme = 'auto';
+try { 
+  theme = localStorage.getItem('lingua-theme') || 'auto'; 
+} catch {}
+
+const themeSelect = $('#theme');
+if (themeSelect) {
+  themeSelect.value = theme;
+  themeSelect.onchange = e => {
+    const val = e.target.value;
+    document.documentElement.dataset.theme = val;
+    try { localStorage.setItem('lingua-theme', val); } catch {}
+  };
+}
+document.documentElement.dataset.theme = theme;
+
+// Регистрация PWA Service Worker
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
 }
