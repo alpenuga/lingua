@@ -1,12 +1,66 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3049aa"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>Lingua Master</title></head><body><header><h1>🌍 Lingua Master</h1><p>Английский и узбекский с русского</p></header><main>
-<nav id="nav"><button data-page="home">Главная</button>
-<button data-page="course">Курсы</button>
-<button data-page="quiz">🎯 Квиз</button>
-<button data-page="situations">Ситуации</button>
-<button data-page="pronunciation">Произношение</button><button data-page="dictionary">Словарь</button><button data-page="review">Повторение</button><button data-page="editor">Редактор</button><button data-page="data">Данные</button></nav><label class="theme">Тема <select id="theme"><option value="auto">Системная</option><option value="light">Светлая</option><option value="dark">Тёмная</option></select></label><p id="status" role="status" aria-live="polite"></p><div id="view"></div></main>
-<script src="situations-data.js" defer></script>
-<script src="data-lessons.js" defer></script>
-<script src="data-words.js" defer></script>
-<script src="app.js" defer></script>
- </body>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Lingua Master</title>
+</head>
+<body>
+
+  <!-- ВЕРХНЯЯ ПАНЕЛЬ И НАВИГАЦИЯ -->
+  <header class="app-header">
+    <div class="top-bar">
+      <div class="brand">
+        <span class="brand-icon">🌍</span>
+        <div class="brand-text">
+          <h1 class="brand-title">Lingua Master</h1>
+          <span class="brand-sub">EN · UZ · RU</span>
+        </div>
+      </div>
+      
+      <div class="controls-group">
+        <!-- Выбор изучаемого языка -->
+        <select id="language" class="header-select" aria-label="Язык">
+          <option value="en">🇬🇧 EN (C2)</option>
+          <option value="uz">🇺🇿 UZ (C2)</option>
+        </select>
+
+        <!-- Переключатель темы -->
+        <select id="theme" class="header-select" aria-label="Тема">
+          <option value="auto">🌓 Авто</option>
+          <option value="light">☀️ Светлая</option>
+          <option value="dark">🌙 Тёмная</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Горизонтальная свайп-лента кнопок в едином стиле -->
+    <nav id="nav" class="nav-pills">
+      <button data-page="home" class="pill active">🏠 Главная</button>
+      <button data-page="course" class="pill">📚 Курсы</button>
+      <button data-page="quiz" class="pill">🎯 Квиз</button>
+      <button data-page="situations" class="pill">🎭 Диалоги</button>
+      <button data-page="pronunciation" class="pill">🎙️ Речь</button>
+      <button data-page="dictionary" class="pill">📖 Словарь</button>
+      <button data-page="review" class="pill">🔁 Повтор</button>
+      <button data-page="editor" class="pill">✏️ Редактор</button>
+      <button data-page="data" class="pill">💾 Данные</button>
+    </nav>
+  </header>
+
+  <!-- ОСНОВНАЯ ОБЛАСТЬ КОНТЕНТА -->
+  <main>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="view"></div>
+  </main>
+
+  <!-- СКРИПТЫ (строго в таком порядке с defer) -->
+  <script src="situations-data.js" defer></script>
+  <script src="data-lessons.js" defer></script>
+  <script src="data-words.js" defer></script>
+  <script src="app.js" defer></script>
+
+</body>
 </html>
