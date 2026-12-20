@@ -121,11 +121,25 @@ function exportToCSV() {
 function importCSV(text) {
   let lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
   if (lines.length < 2) return alert('Файл пуст или поврежден.');
+
+  // Собираем существующие слова в быстрый реестр для проверки
+  const existingEn = new Set(db.words.map(w => normalize(w.en)));
+
   let added = 0;
+  let skipped = 0;
+
   for (let i = 1; i < lines.length; i++) {
     let cells = lines[i].split(',').map(c => c.trim().replace(/^"|"$/g, '').replace(/""/g, '"'));
     if (cells.length >= 3) {
       let [en, ru, uz, level, category] = cells;
+      let norm = normalize(en);
+
+      // 🛡️ ПРЕДОХРАНИТЕЛЬ: если слово уже существует — пропускаем!
+      if (existingEn.has(norm)) {
+        skipped++;
+        continue;
+      }
+
       db.words.push({
         id: 'csv-' + Date.now() + '-' + Math.random().toString(36).slice(2),
         en, ru, uz,
@@ -133,11 +147,14 @@ function importCSV(text) {
         category: category || 'Пользовательские',
         favorite: false
       });
+
+      existingEn.add(norm);
       added++;
     }
   }
+
   save();
-  alert(`Импортировано слов: ${added}`);
+  alert(`Результат импорта:\n✅ Добавлено новых: ${added}\n🛡️ Пропущено повторов: ${skipped}`);
   render();
 }
 
@@ -618,13 +635,27 @@ function render() {
     $('#wordForm').onsubmit = e => {
       e.preventDefault();
       let f = new FormData(e.target);
+      let enWord = f.get('en').trim();
+
+      // Проверка на повтор при ручном вводе
+      let exists = db.words.some(w => normalize(w.en) === normalize(enWord));
+      if (exists) {
+        alert(`Слово "${enWord}" уже есть в вашем словаре!`);
+        return;
+      }
+
       db.words.push({
         id: 'usr-' + Date.now(),
-        en: f.get('en').trim(), ru: f.get('ru').trim(), uz: f.get('uz').trim(),
-        level: f.get('level'), category: f.get('category').trim(),
+        en: enWord, 
+        ru: f.get('ru').trim(), 
+        uz: f.get('uz').trim(),
+        level: f.get('level'), 
+        category: f.get('category').trim(),
         favorite: false
       });
-      save(); alert('Слово успешно сохранено!'); render();
+      save(); 
+      alert('Слово успешно сохранено!'); 
+      render();
     };
   }
 
