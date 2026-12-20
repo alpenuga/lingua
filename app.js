@@ -7,7 +7,7 @@ const starter = window.LINGUA_STARTER_WORDS || [];
 const lessonTopics = window.LINGUA_LESSONS || [];
 const KEY = 'lingua-master-v2';
 
-/* ================= 1. ЗВУКОВЫЕ ЭФФЕКТЫ (WEB AUDIO API) ================= */
+/* ================= 1. ЗВУКОВЫЕ ЭФФЕКТЫ ================= */
 let audioCtx = null;
 function playFx(type) {
   try {
@@ -48,7 +48,7 @@ function playFx(type) {
   } catch (e) {}
 }
 
-/* ================= 2. БАЗА ДАННЫХ И СОСТОЯНИЕ ================= */
+/* ================= 2. БАЗА ДАННЫХ ================= */
 let db;
 try { db = JSON.parse(localStorage.getItem(KEY)); } catch {}
 
@@ -105,13 +105,12 @@ function dueWords() {
   return db.words.filter(w => !db.srs[lang][w.id] || db.srs[lang][w.id].due <= Date.now());
 }
 
-/* ================= 3. CSV ИМПОРТ / ЭКСПОРТ ================= */
+/* ================= 3. CSV ЭКСПОРТ/ИМПОРТ ================= */
 function exportToCSV() {
   let header = 'en,ru,uz,level,category\n';
   let rows = db.words.map(w => 
     `"${(w.en||'').replace(/"/g,'""')}","${(w.ru||'').replace(/"/g,'""')}","${(w.uz||'').replace(/"/g,'""')}","${w.level||'B1'}","${w.category||'Общее'}"`
   ).join('\n');
-  
   let blob = new Blob(['\uFEFF' + header + rows], { type: 'text/csv;charset=utf-8;' });
   let a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
@@ -122,7 +121,6 @@ function exportToCSV() {
 function importCSV(text) {
   let lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
   if (lines.length < 2) return alert('Файл пуст или поврежден.');
-
   let added = 0;
   for (let i = 1; i < lines.length; i++) {
     let cells = lines[i].split(',').map(c => c.trim().replace(/^"|"$/g, '').replace(/""/g, '"'));
@@ -151,35 +149,33 @@ function home() {
   return `
     <section>
       <h2>Lingua Master: Платформа A1 – C2</h2>
-      <p>Освоение английского и узбекского языков от бытовой базы до уровня дипломатии и носителя языка.</p>
+      <p>Освоение английского и узбекского языков с самопроверкой и интервальным повторением.</p>
       <div class="card">
         <h3>Выбран язык: <b>${lang === 'en' ? '🇬🇧 English (A1-C2)' : '🇺🇿 O‘zbek tili (A1-C2)'}</b></h3>
         <p>📚 Всего слов: <b>${db.words.length}</b> (Уровень C2: <b>${c2Count}</b>)</p>
         <p>🎓 Пройдено тем курса: <b>${doneLessons} / ${lessonTopics.length}</b></p>
         <p>🔁 Слов к повторению: <b>${dueWords().length}</b></p>
       </div>
-      <p class="muted">Узбекский алфавит реформы 2026 года: Ö, Ğ, Ş, Ç.</p>
     </section>
   `;
 }
 
+// КУРС: Подсказка спрятана в спойлер, ответ не видно перед глазами
 function course() {
   let doneCount = Object.values(db.courseProgress[lang]).filter(Boolean).length;
 
-  // 1. СПИСОК УРОКОВ
   if (activeLesson === null) {
     return `
       <section>
         <h2>📚 Интерактивный курс (${lang === 'en' ? 'English' : 'O‘zbek'})</h2>
         <p>Сдано тем: <b>${doneCount}</b> из <b>${lessonTopics.length}</b></p>
         <div class="progress"><span style="width:${(doneCount / lessonTopics.length) * 100}%"></span></div>
-        
         <div style="display:grid;gap:12px;margin-top:15px">
           ${lessonTopics.map((t, i) => {
             let isPassed = !!db.courseProgress[lang][i];
             let focusText = lang === 'en' ? t[2] : t[3];
             return `
-              <article class="card" style="border-left: 5px solid ${isPassed ? 'var(--success,#2eb85c)' : 'var(--border)'}">
+              <article class="card" style="border-left: 5px solid ${isPassed ? 'var(--success,#16a34a)' : 'var(--border)'}">
                 <div style="display:flex;justify-content:space-between;align-items:center">
                   <span style="font-weight:bold;background:var(--panel-subtle);padding:2px 8px;border-radius:4px">${t[0]}</span>
                   <span style="font-size:0.9rem">${isPassed ? '✅ Сдано' : '⏳ Не пройден'}</span>
@@ -197,7 +193,6 @@ function course() {
     `;
   }
 
-  // 2. ЭКРАН ПРОХОЖДЕНИЯ УРОКА
   let t = lessonTopics[activeLesson];
   let grammarFocus = lang === 'en' ? t[2] : t[3];
   let targetPhrase = lang === 'en' ? t[4] : t[5];
@@ -212,26 +207,24 @@ function course() {
       </div>
 
       <article class="card">
-        <p class="muted" style="margin:0">Тема урока:</p>
         <h2 style="margin:4px 0 8px 0">${safe(t[1])}</h2>
-        <p><b>Фокус грамматики:</b> ${safe(grammarFocus)}</p>
+        <p><b>Грамматика:</b> ${safe(grammarFocus)}</p>
         
-        <div class="lesson-sample-card">
-          <p class="muted" style="margin:0 0 4px 0">Образец носителя языка:</p>
-          <div style="font-size:1.25rem;font-weight:bold;color:var(--accent);margin-bottom:6px">
-            ${safe(targetPhrase)}
+        <!-- Спойлер-подсказка: скрыт по умолчанию -->
+        <details class="hint-spoiler">
+          <summary>👁️ Показать подсказку и образец речи</summary>
+          <div class="hint-content">
+            <div style="font-size:1.15rem;font-weight:bold;color:var(--accent);margin-bottom:6px">
+              ${safe(targetPhrase)}
+            </div>
+            ${voiceBtn(targetPhrase, lang)}
           </div>
-          <p class="muted" style="margin:0 0 10px 0">${safe(ruPrompt)}</p>
-          ${voiceBtn(targetPhrase, lang)}
-        </div>
+        </details>
 
-        <hr style="border:none;border-top:1px solid var(--border);margin:18px 0">
-
-        <h3>✍️ Проверка знаний: переведите фразу</h3>
-        <p style="margin-bottom:8px">Переведите на <b>${lang === 'en' ? 'английский' : 'узбекский'}</b>:</p>
+        <h3>✍️ Переведите фразу:</h3>
         <div class="lesson-prompt-box">${safe(ruPrompt)}</div>
 
-        <input id="lessonInput" placeholder="Введите фразу или нажимайте на слова ниже..." style="width:100%;font-size:1.05rem;padding:10px;margin-bottom:12px">
+        <input id="lessonInput" placeholder="Введите перевод или соберите словами..." style="width:100%;font-size:1.05rem;padding:10px;margin-bottom:12px">
         
         <div id="wordChips" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px">
           ${words.map(w => `<button type="button" class="chip-word">${safe(w)}</button>`).join('')}
@@ -239,7 +232,7 @@ function course() {
         </div>
 
         <button id="checkLesson" style="background:var(--success,#16a34a);color:#fff;padding:12px 20px;font-size:1.1rem;width:100%">
-          Проверить и зафиксировать
+          Проверить ответ
         </button>
 
         <div id="lessonFeedback" style="margin-top:15px;font-weight:bold;font-size:1.1rem"></div>
@@ -249,50 +242,114 @@ function course() {
   `;
 }
 
+// ДИАЛОГИ: Ответ пользователя скрыт, чтобы нельзя было просто списать
 function situations() {
   let s = list()[situationIndex];
   if (!s) return '<section>Нет доступных диалогов.</section>';
+  let isDone = !!db.scenarioProgress[lang][s.id];
+
   return `
     <section>
       <h2>🎭 ${safe(s.title)} · ${s.level}</h2>
-      <label>Ситуация: 
-        <select id="scenarioSelect">
-          ${list().map((x, i) => `<option value="${i}" ${i === situationIndex ? 'selected' : ''}>${safe(x.title)}</option>`).join('')}
+      <label>Выберите ситуацию:
+        <select id="scenarioSelect" style="margin-top:4px">
+          ${list().map((x, i) => `<option value="${i}" ${i === situationIndex ? 'selected' : ''}>${safe(x.title)} (${x.level})</option>`).join('')}
         </select>
       </label>
-      ${s.lines.map(x => `
-        <div class="card">
-          <b>${x.speaker}:</b> ${safe(x.text)} ${voiceBtn(x.text, lang)}
-          <p class="muted">${safe(x.ru)}</p>
+
+      <!-- Диалог: показываем только реплику собеседника! -->
+      <div style="margin:14px 0">
+        ${s.lines.filter(x => x.speaker !== 'You').map(x => `
+          <div class="card" style="border-left:4px solid var(--accent)">
+            <b>${safe(x.speaker)}:</b> ${safe(x.text)} ${voiceBtn(x.text, lang)}
+            <p class="muted" style="margin-top:4px">${safe(x.ru)}</p>
+          </div>
+        `).join('')}
+
+        <!-- Реплика "You" появится здесь только после верного ответа -->
+        <div id="dialogueUserReply" class="${isDone ? '' : 'hidden'}">
+          <div class="card" style="border-left:4px solid var(--success,#16a34a);background:rgba(22,163,74,0.1)">
+            <b>You:</b> ${safe(s.answer)} ${voiceBtn(s.answer, lang)}
+          </div>
         </div>
-      `).join('')}
-      <h3>✍️ Ваш ответ</h3>
-      <p>${safe(s.prompt)}</p>
-      <input id="situationInput" style="width:100%;max-width:400px"><br><br>
-      <button id="checkSituation">Проверить</button>
-      <p id="feedback" role="status"></p>
-      <button id="nextSituation">Следующая →</button>
+      </div>
+
+      <div class="card">
+        <h3>✍️ Ваша реплика:</h3>
+        <p style="font-size:1.05rem;font-weight:bold;margin:8px 0">${safe(s.prompt)}</p>
+        <input id="situationInput" placeholder="Введите ответ на ${lang === 'en' ? 'английском' : 'узбекском'}..." style="width:100%">
+        <p id="feedback" role="status" style="margin-top:10px;font-weight:bold"></p>
+
+        <div class="btn-row">
+          <button id="checkSituation">Проверить</button>
+          <button id="nextSituation" class="btn-secondary">Следующая →</button>
+        </div>
+      </div>
     </section>
   `;
 }
 
+// РЕЧЬ: Кнопки выстроены в аккуратный ряд
 function pronunciation() {
   let s = list()[pronIndex];
   if (!s) return '<section>Нет фраз для произношения.</section>';
   return `
     <section>
-      <h2>🎙️ Произношение</h2>
+      <h2>🎙️ Тренировка произношения</h2>
       <div class="card">
-        <h3>${safe(s.answer)}</h3>
+        <h3 style="font-size:1.3rem;color:var(--accent);margin-bottom:6px">${safe(s.answer)}</h3>
         <p class="muted">${safe(s.prompt)}</p>
-        ${voiceBtn(s.answer, lang)} 
-        <button id="startSpeech">🎤 Начать говорить</button>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          ${voiceBtn(s.answer, lang)} 
+          <button id="startSpeech" style="flex:1">🎤 Сказать в микрофон</button>
+        </div>
       </div>
-      <p id="speechStatus" role="status"></p>
-      <input id="speechInput" placeholder="Распознанный текст..." style="width:100%;max-width:400px"><br><br>
-      <button id="checkSpeech">Сравнить</button>
-      <p id="feedback" role="status"></p>
-      <button id="nextPron">Следующая фраза →</button>
+      <p id="speechStatus" role="status" class="muted" style="margin-bottom:8px"></p>
+      
+      <input id="speechInput" placeholder="Текст появится здесь или введите вручную..." style="width:100%">
+      <p id="feedback" role="status" style="margin-top:10px;font-weight:bold"></p>
+
+      <div class="btn-row">
+        <button id="checkSpeech">Сравнить речь</button>
+        <button id="nextPron" class="btn-secondary">Следующая фраза →</button>
+      </div>
+    </section>
+  `;
+}
+
+// ПОВТОРЕНИЕ (SRS): С полем для ввода и проверкой орфографии
+function review() {
+  let due = dueWords(), w = due[0];
+  return `
+    <section>
+      <h2>🔁 Интервальное повторение (${lang.toUpperCase()})</h2>
+      <p class="muted">Осталось повторить сегодня: <b>${due.length}</b></p>
+
+      ${w ? `
+        <article class="card" style="text-align:center;padding:24px 16px;margin-top:12px">
+          <span style="border:1px solid var(--border);padding:2px 8px;border-radius:10px;font-size:0.8rem">${w.level || 'B1'}</span>
+          <h2 style="font-size:2.2rem;margin:16px 0 20px 0">${safe(w.ru)}</h2>
+          
+          <input id="srsInput" placeholder="Введите перевод..." style="width:100%;max-width:360px;margin:0 auto 12px auto;text-align:center;font-size:1.1rem;display:block">
+          
+          <div id="srsActionBtns" class="btn-row" style="max-width:360px;margin:0 auto">
+            <button id="checkSrs">Проверить</button>
+            <button id="reveal" class="btn-secondary">Не помню</button>
+          </div>
+
+          <div id="reviewAnswer" class="hidden" style="margin-top:20px;border-top:1px solid var(--border);padding-top:16px">
+            <div id="srsFeedback" style="font-weight:bold;font-size:1.1rem;margin-bottom:10px"></div>
+            <h2 style="color:var(--accent);margin-bottom:10px">${safe(w[lang])}</h2>
+            ${voiceBtn(w[lang], lang)}
+            <p style="margin:16px 0 10px 0" class="muted">Как легко вам далось это слово?</p>
+            <div class="btn-row" style="max-width:360px;margin:0 auto">
+              <button data-grade="again" style="background:#dc2626;color:#fff">Забыл (10 мин)</button>
+              <button data-grade="good" style="background:#d97706;color:#fff">Помню</button>
+              <button data-grade="easy" style="background:#16a34a;color:#fff">Легко</button>
+            </div>
+          </div>
+        </article>
+      ` : '<div class="card" style="text-align:center;padding:30px"><h3>🎉 Все слова повторены!</h3><p class="muted">Отличная работа на сегодня.</p></div>'}
     </section>
   `;
 }
@@ -300,7 +357,6 @@ function pronunciation() {
 function dictionary() {
   const categories = ['ALL', ...new Set(db.words.map(w => w.category || 'Общее'))];
   const levels = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-
   return `
     <section>
       <h2>📚 Словарь (${db.words.length})</h2>
@@ -335,8 +391,8 @@ function results() {
     <div class="card">
       <div style="display:flex;justify-content:space-between">
         <div>
-          <span style="font-size:0.75rem;background:var(--bg-subtle,#eee);padding:2px 6px;border-radius:4px;font-weight:bold">${w.level || 'B1'}</span>
-          <span style="font-size:0.8rem;color:#888;margin-left:5px">[${safe(w.category || 'Общее')}]</span>
+          <span style="font-size:0.75rem;background:var(--panel-subtle);padding:2px 6px;border-radius:4px;font-weight:bold">${w.level || 'B1'}</span>
+          <span style="font-size:0.8rem;color:var(--text-muted);margin-left:5px">[${safe(w.category || 'Общее')}]</span>
           <h3 style="margin:6px 0">${safe(w.en)} — ${safe(w.uz)}</h3>
           <p class="muted" style="margin:0">${safe(w.ru)}</p>
         </div>
@@ -345,33 +401,6 @@ function results() {
       <p style="margin:8px 0 0 0">${voiceBtn(w.en, 'en')} ${voiceBtn(w.uz, 'uz')}</p>
     </div>
   `).join('') || '<p>Ничего не найдено.</p>';
-}
-
-function review() {
-  let due = dueWords(), w = due[0];
-  return `
-    <section>
-      <h2>🔁 Интервальное повторение (${lang.toUpperCase()})</h2>
-      <p>Осталось повторить: <b>${due.length}</b></p>
-      ${w ? `
-        <article class="card" style="text-align:center;padding:25px">
-          <span style="border:1px solid #ccc;padding:2px 8px;border-radius:10px;font-size:0.8rem">${w.level || 'B1'}</span>
-          <h2 style="font-size:2rem;margin:15px 0">${safe(w.ru)}</h2>
-          <button id="reveal">Показать ответ</button>
-          <div id="reviewAnswer" class="hidden" style="margin-top:20px;border-top:1px solid #eee;padding-top:15px">
-            <h2 style="color:var(--accent,#0066cc)">${safe(w[lang])}</h2>
-            ${voiceBtn(w[lang], lang)}
-            <p style="margin-top:15px">Оцените запоминание:</p>
-            <div style="display:flex;justify-content:center;gap:10px">
-              <button data-grade="again" style="background:#ff4d4d;color:#fff">Забыл (10 мин)</button>
-              <button data-grade="good" style="background:#ffa64d;color:#fff">Помню</button>
-              <button data-grade="easy" style="background:#2eb85c;color:#fff">Легко</button>
-            </div>
-          </div>
-        </article>
-      ` : '<div class="card">🎉 Все запланированные слова повторены!</div>'}
-    </section>
-  `;
 }
 
 function quiz() {
@@ -413,14 +442,14 @@ function editor() {
       <h2>✏️ Добавить или изменить слово</h2>
       <form id="wordForm" class="card">
         <input name="id" type="hidden">
-        <p><label>English:<br><input name="en" required maxlength="120" style="width:100%"></label></p>
-        <p><label>Русский:<br><input name="ru" required maxlength="120" style="width:100%"></label></p>
-        <p><label>O‘zbek (2026):<br><input name="uz" required maxlength="120" style="width:100%"></label></p>
+        <p><label>English:<br><input name="en" required maxlength="120"></label></p>
+        <p><label>Русский:<br><input name="ru" required maxlength="120"></label></p>
+        <p><label>O‘zbek (2026):<br><input name="uz" required maxlength="120"></label></p>
         <p><label>Уровень:
           <select name="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option selected>C2</option></select>
         </label></p>
-        <p><label>Категория:<br><input name="category" value="Общее" style="width:100%"></label></p>
-        <button type="submit">Сохранить</button>
+        <p><label>Категория:<br><input name="category" value="Общее"></label></p>
+        <button type="submit" style="width:100%;margin-top:8px">Сохранить слово</button>
       </form>
     </section>
   `;
@@ -432,27 +461,31 @@ function data() {
       <h2>💾 Управление базой и CSV</h2>
       <div class="card">
         <h3>Экспорт и Импорт CSV (Excel)</h3>
-        <p>Массовая загрузка словарей уровня C2 из электронных таблиц.</p>
-        <button id="exportCSV">📥 Экспорт в CSV</button>
-        <button id="importCSVBtn">📤 Импорт из CSV</button>
+        <p class="muted" style="margin-bottom:12px">Массовая загрузка словарей уровня C2 из таблиц Excel.</p>
+        <div class="btn-row">
+          <button id="exportCSV">📥 Экспорт CSV</button>
+          <button id="importCSVBtn" class="btn-secondary">📤 Импорт CSV</button>
+        </div>
         <input type="file" id="csvFileInput" accept=".csv" class="hidden">
       </div>
       <div class="card" style="margin-top:15px">
         <h3>Резервное копирование</h3>
-        <button id="exportJSON">Резервная копия (JSON)</button>
-        <button id="resetDefaults">Сбросить до стандартных A1-C2</button>
+        <div class="btn-row">
+          <button id="exportJSON">Бэкап (JSON)</button>
+          <button id="resetDefaults" class="btn-secondary">Сброс к A1-C2</button>
+        </div>
       </div>
     </section>
   `;
 }
 
-/* ================= 5. ДИСПЕТЧЕР СОБЫТИЙ И РЕНДЕР ================= */
+/* ================= 5. ДИСПЕТЧЕР СОБЫТИЙ ================= */
 
 function render() {
   const routes = { home, course, situations, pronunciation, dictionary, review, quiz, editor, data };
   view.innerHTML = (routes[page] || routes.home)();
 
-  // Логика активного урока
+  // Логика активного урока в Курсе
   if (page === 'course' && activeLesson !== null) {
     $('#backToCourseList').onclick = () => { activeLesson = null; render(); };
 
@@ -483,24 +516,94 @@ function render() {
         db.courseProgress[lang][activeLesson] = true;
         save();
         playFx('correct');
-
-        $('#lessonFeedback').innerHTML = '🎉 <span style="color:#2eb85c">Отлично! Урок сдан и сохранен в прогресс.</span>';
+        $('#lessonFeedback').innerHTML = '🎉 <span style="color:var(--success,#16a34a)">Верно! Урок успешно сдан!</span>';
         
         let nextIdx = activeLesson + 1;
         if (nextIdx < lessonTopics.length) {
-          $('#lessonNextNav').innerHTML = `<button id="goNextLesson" style="background:var(--accent,#0066cc);color:#fff;width:100%;padding:10px">Следующий урок (${lessonTopics[nextIdx][0]}) →</button>`;
-          $('#goNextLesson').onclick = () => {
-            activeLesson = nextIdx;
-            render();
-          };
+          $('#lessonNextNav').innerHTML = `<button id="goNextLesson" style="width:100%">Следующий урок (${lessonTopics[nextIdx][0]}) →</button>`;
+          $('#goNextLesson').onclick = () => { activeLesson = nextIdx; render(); };
         } else {
-          $('#lessonNextNav').innerHTML = `<p style="color:#2eb85c">🏆 Поздравляем! Вы завершили все уроки до уровня C2!</p>`;
+          $('#lessonNextNav').innerHTML = `<p style="color:var(--success,#16a34a)">🏆 Поздравляем! Весь курс пройден до уровня C2!</p>`;
         }
       } else {
         playFx('wrong');
-        $('#lessonFeedback').innerHTML = `❌ <span style="color:#c00">Не совсем совпало.</span><br><small class="muted">Образец: ${safe(target)}</small>`;
+        $('#lessonFeedback').innerHTML = `❌ <span style="color:#ef4444">Не совсем так.</span><br><small class="muted">Образец: ${safe(target)}</small>`;
       }
     };
+  }
+
+  // Логика Диалогов
+  if (page === 'situations') {
+    $('#scenarioSelect').onchange = e => { situationIndex = +e.target.value; render(); };
+    $('#checkSituation').onclick = () => {
+      let s = list()[situationIndex];
+      let ok = normalize($('#situationInput').value) === normalize(s.answer);
+      if (ok) {
+        playFx('correct');
+        db.scenarioProgress[lang][s.id] = true;
+        save();
+        $('#feedback').innerHTML = '<span style="color:var(--success,#16a34a)">✅ Превосходно! Ответ совпал.</span>';
+        $('#dialogueUserReply').classList.remove('hidden');
+      } else {
+        playFx('wrong');
+        $('#feedback').innerHTML = '<span style="color:#ef4444">❌ Не совпало.</span> Образец: ' + safe(s.answer);
+      }
+    };
+    $('#nextSituation').onclick = () => {
+      situationIndex = (situationIndex + 1) % Math.max(1, list().length);
+      render();
+    };
+  }
+
+  // Логика Речи
+  if (page === 'pronunciation') {
+    $('#nextPron').onclick = () => {
+      pronIndex = (pronIndex + 1) % Math.max(1, list().length);
+      render();
+    };
+    $('#checkSpeech').onclick = () => {
+      let text = $('#speechInput').value.trim();
+      let ok = normalize(text) === normalize(list()[pronIndex].answer);
+      if (ok) {
+        playFx('correct');
+        $('#feedback').innerHTML = '<span style="color:var(--success,#16a34a)">✅ Отлично! Фраза совпала.</span>';
+      } else {
+        playFx('wrong');
+        $('#feedback').innerHTML = `Распознано: "${safe(text)}".<br>Образец: ${safe(list()[pronIndex].answer)}`;
+      }
+      db.pronProgress[lang]++;
+      save();
+    };
+    $('#startSpeech').onclick = () => {
+      let SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) return $('#speechStatus').textContent = 'Распознавание недоступно в этом браузере.';
+      let r = new SR(); r.lang = lang === 'en' ? 'en-US' : 'uz-UZ';
+      r.onresult = e => { $('#speechInput').value = e.results[0][0].transcript; $('#speechStatus').textContent = 'Речь распознана!'; };
+      try { r.start(); $('#speechStatus').textContent = 'Слушаю... говорите'; } catch {}
+    };
+  }
+
+  // Логика Повторения (SRS)
+  if (page === 'review') {
+    let due = dueWords(), w = due[0];
+    if (w) {
+      const showAnswer = (isCorrect) => {
+        $('#reviewAnswer').classList.remove('hidden');
+        $('#srsActionBtns').classList.add('hidden');
+        if (isCorrect !== undefined) {
+          $('#srsFeedback').innerHTML = isCorrect ? '<span style="color:var(--success,#16a34a)">✅ Верно!</span>' : '<span style="color:#ef4444">❌ Ошибка в написании</span>';
+          playFx(isCorrect ? 'correct' : 'wrong');
+        }
+      };
+
+      $('#checkSrs').onclick = () => {
+        let typed = normalize($('#srsInput').value);
+        let target = normalize(w[lang]);
+        showAnswer(typed === target);
+      };
+
+      $('#reveal').onclick = () => showAnswer();
+    }
   }
 
   if (page === 'dictionary') {
@@ -509,40 +612,6 @@ function render() {
     $('#catFilter').onchange = e => { filterCategory = e.target.value; results(); };
     $('#toggleFav').onclick = () => { filterFav = !filterFav; render(); };
     results();
-  }
-
-  if (page === 'situations') {
-    $('#scenarioSelect').onchange = e => { situationIndex = +e.target.value; render(); };
-    $('#checkSituation').onclick = () => {
-      let s = list()[situationIndex];
-      let ok = normalize($('#situationInput').value) === normalize(s.answer);
-      $('#feedback').textContent = ok ? '✅ Верно!' : 'Образец: ' + s.answer;
-      if (ok) { playFx('correct'); db.scenarioProgress[lang][s.id] = true; save(); }
-      else playFx('wrong');
-    };
-    $('#nextSituation').onclick = () => { situationIndex = (situationIndex + 1) % list().length; render(); };
-  }
-
-  if (page === 'pronunciation') {
-    $('#nextPron').onclick = () => { pronIndex = (pronIndex + 1) % list().length; render(); };
-    $('#checkSpeech').onclick = () => {
-      let text = $('#speechInput').value.trim();
-      let ok = normalize(text) === normalize(list()[pronIndex].answer);
-      $('#feedback').textContent = ok ? '✅ Совпало!' : 'Распознано: ' + text + '. Образец: ' + list()[pronIndex].answer;
-      if (ok) playFx('correct'); else playFx('wrong');
-      db.pronProgress[lang]++; save();
-    };
-    $('#startSpeech').onclick = () => {
-      let SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) return $('#speechStatus').textContent = 'Распознавание недоступно в этом браузере.';
-      let r = new SR(); r.lang = lang === 'en' ? 'en-US' : 'uz-UZ';
-      r.onresult = e => { $('#speechInput').value = e.results[0][0].transcript; $('#speechStatus').textContent = 'Готово!'; };
-      try { r.start(); $('#speechStatus').textContent = 'Слушаю...'; } catch {}
-    };
-  }
-
-  if (page === 'review' && $('#reveal')) {
-    $('#reveal').onclick = () => $('#reviewAnswer').classList.remove('hidden');
   }
 
   if (page === 'editor') {
@@ -555,7 +624,7 @@ function render() {
         level: f.get('level'), category: f.get('category').trim(),
         favorite: false
       });
-      save(); alert('Слово добавлено!'); render();
+      save(); alert('Слово успешно сохранено!'); render();
     };
   }
 
@@ -575,13 +644,14 @@ function render() {
       let a = document.createElement('a'); a.href = u; a.download = 'lingua-backup.json'; a.click();
     };
     $('#resetDefaults').onclick = () => {
-      if (confirm('Сбросить словарный запас к стандартному A1-C2?')) {
+      if (confirm('Сбросить словарный запас к базовому набору A1-C2?')) {
         db.words = starter; save(); render();
       }
     };
   }
 }
 
+/* ================= 6. ГЛОБАЛЬНЫЕ КЛИКИ ================= */
 document.addEventListener('click', e => {
   let b = e.target.closest('button');
   if (!b) return;
@@ -592,6 +662,7 @@ document.addEventListener('click', e => {
     page = b.dataset.page;
     activeLesson = null;
     render();
+    updateNavActive();
   }
 
   if (b.dataset.speak) speak(b.dataset.speak, b.dataset.voice);
@@ -601,6 +672,7 @@ document.addEventListener('click', e => {
     render();
   }
 
+  // Оценки интервального повторения
   if (b.dataset.grade) {
     let w = dueWords()[0];
     if (w) {
@@ -608,11 +680,11 @@ document.addEventListener('click', e => {
       let box = b.dataset.grade === 'again' ? 0 : Math.min(5, old.box + (b.dataset.grade === 'easy' ? 2 : 1));
       let days = [0, 1, 3, 7, 14, 30][box];
       db.srs[lang][w.id] = { box, due: Date.now() + (box === 0 ? 600000 : days * 86400000) };
-      playFx('correct');
       save(); render();
     }
   }
 
+  // Ответы в Квизе
   if (b.dataset.qid) {
     quizState.answered = true;
     quizState.total++;
@@ -620,17 +692,18 @@ document.addEventListener('click', e => {
     if (correct) {
       quizState.score++;
       playFx('correct');
-      b.style.background = '#2eb85c'; b.style.color = '#fff';
+      b.style.background = 'var(--success,#16a34a)'; b.style.color = '#fff';
       $('#quizFeedback').textContent = '🎉 Верно!';
     } else {
       playFx('wrong');
-      b.style.background = '#ff4d4d'; b.style.color = '#fff';
+      b.style.background = '#ef4444'; b.style.color = '#fff';
       $('#quizFeedback').textContent = `❌ Ошибка! Правильно: ${quizState.current[lang]}`;
     }
 
     let next = document.createElement('button');
     next.textContent = 'Следующее слово →';
     next.style.marginTop = '15px';
+    next.style.width = '100%';
     next.onclick = () => { quizState.current = null; render(); };
     $('#quizFeedback').after(next);
   }
@@ -641,9 +714,7 @@ document.addEventListener('click', e => {
   }
 });
 
-/* == 6. ИНИЦИАЛИЗАЦИЯ, ТЕМА И СЕРВИС-ВОРКЕР ================= */
-
-// Добавляем выбор языка в интерфейс
+/* ================= 7. ИНИЦИАЛИЗАЦИЯ И ТЕМА ================= */
 const langSelector = $('#language');
 if (langSelector) {
   langSelector.value = lang;
@@ -655,12 +726,8 @@ if (langSelector) {
   };
 }
 
-// Восстановление темы оформления (Auto / Light / Dark)
 let theme = 'auto';
-try {
-  theme = localStorage.getItem('lingua-theme') || 'auto';
-} catch {}
-
+try { theme = localStorage.getItem('lingua-theme') || 'auto'; } catch {}
 const themeSelect = $('#theme');
 if (themeSelect) {
   themeSelect.value = theme;
@@ -672,9 +739,15 @@ if (themeSelect) {
 }
 document.documentElement.dataset.theme = theme;
 
-// Регистрация Service Worker для PWA
+function updateNavActive() {
+  document.querySelectorAll('#nav .pill').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.page === page);
+  });
+}
+
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
 }
 
 render();
+updateNavActive();
