@@ -637,19 +637,19 @@ document.addEventListener('click', e => {
   }
 });
 
-/* ================= 6. ИНИЦИАЛИЗАЦИЯ, ТЕМА И СЕРВИС-ВОРКЕР ================= */
+/* == 6. ИНИЦИАЛИЗАЦИЯ, ТЕМА И СЕРВИС-ВОРКЕР ================= */
 
 // Добавляем выбор языка в интерфейс
-const selector = document.createElement('select');
-selector.id = 'language';
-selector.innerHTML = '<option value="en">🇬🇧 English (A1-C2)</option><option value="uz">🇺🇿 O‘zbek (A1-C2)</option>';
-if ($('#nav')) $('#nav').after(selector);
-selector.onchange = e => {
-  lang = e.target.value;
-  activeLesson = null;
-  quizState.current = null;
-  render();
-};
+const langSelector = $('#language');
+if (langSelector) {
+  langSelector.value = lang;
+  langSelector.onchange = e => {
+    lang = e.target.value;
+    activeLesson = null;
+    quizState.current = null;
+    render();
+  };
+}
 
 // Восстановление темы оформления (Auto / Light / Dark)
 let theme = 'auto';
