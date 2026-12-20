@@ -1,1 +1,350 @@
-:root{color-scheme:light;--bg:#f1f4fd;--panel:#fff;--text:#1c2954;--soft:#e2e9ff;--border:#b7c5e6;--accent:#3049aa} :root[data-theme=dark]{color-scheme:dark;--bg:#101827;--panel:#202e47;--text:#eef3ff;--soft:#354765;--border:#63718a;--accent:#9ab2ff}@media(prefers-color-scheme:dark){:root[data-theme=auto]{color-scheme:dark;--bg:#101827;--panel:#202e47;--text:#eef3ff;--soft:#354765;--border:#63718a;--accent:#9ab2ff}}*{box-sizing:border-box}body{font:16px system-ui;margin:0;background:var(--bg);color:var(--text)}header{background:#3049aa;color:white;padding:20px}main{max-width:900px;margin:auto;padding:16px}nav,.row{display:flex;flex-wrap:wrap;gap:8px}button{font:inherit;cursor:pointer;border:1px solid var(--border);border-radius:10px;padding:10px;background:var(--soft);color:var(--text)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid orange}button:disabled{opacity:.5;cursor:default}section{background:var(--panel);border-radius:15px;padding:18px;margin:14px 0;box-shadow:0 3px 12px #0001}.card{border:1px solid var(--border);border-radius:10px;padding:12px;margin:10px 0}input,select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--border);padding:10px;border-radius:9px;max-width:100%}input:not([type=checkbox]){width:100%}label{display:block;margin:12px 0}.theme{text-align:right}.muted{opacity:.78}.hidden{display:none}.primary{background:var(--accent);color:var(--bg)}.progress{height:10px;border-radius:10px;background:var(--soft);overflow:hidden}.progress span{display:block;height:100%;background:var(--accent)}.row button{flex:1}.choice{display:block;width:100%;text-align:left;margin:8px 0}a{color:var(--accent)}
+/* ========================================================
+   1. СИСТЕМА ЦВЕТОВ И ПЕРЕМЕННЫХ (LIGHT / DARK / AUTO)
+======================================================== */
+:root {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --panel: #ffffff;
+  --panel-subtle: #f1f5f9;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-text: #ffffff;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-pill: 24px;
+  --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b132b;
+  --panel: #1c2541;
+  --panel-subtle: #243054;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: #2d3c63;
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-text: #ffffff;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+    color-scheme: dark;
+    --bg: #0b132b;
+    --panel: #1c2541;
+    --panel-subtle: #243054;
+    --text: #f8fafc;
+    --text-muted: #94a3b8;
+    --border: #2d3c63;
+    --accent: #3b82f6;
+    --accent-hover: #60a5fa;
+    --accent-text: #ffffff;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  }
+}
+
+/* ========================================================
+   2. БАЗОВЫЕ СТИЛИ
+======================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  background-color: var(--bg);
+  color: var(--text);
+  padding-bottom: 50px;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 680px;
+  margin: 16px auto;
+  padding: 0 16px;
+}
+
+/* ========================================================
+   3. ВЕРХНЯЯ ШАПКА (APP BAR)
+======================================================== */
+.app-header {
+  background-color: var(--panel);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 10px 16px 8px 16px;
+  box-shadow: var(--shadow);
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 680px;
+  margin: 0 auto 10px auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.brand-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  color: var(--text);
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  display: block;
+}
+
+.controls-group {
+  display: flex;
+  gap: 6px;
+}
+
+.header-select {
+  background: var(--panel-subtle);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 5px 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+/* ========================================================
+   4. ГОРИЗОНТАЛЬНОЕ МЕНЮ (СВАЙП-ЛЕНТА)
+======================================================== */
+.nav-pills {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-bottom: 4px;
+  max-width: 680px;
+  margin: 0 auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.nav-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.pill {
+  background: var(--panel-subtle);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 6px 14px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.pill:hover {
+  border-color: var(--accent);
+}
+
+.pill.active {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+/* ========================================================
+   5. КАРТОЧКИ, СЕКЦИИ И ТЕКСТ
+======================================================== */
+section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+
+h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+
+.muted {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ========================================================
+   6. КНОПКИ И ЭЛЕМЕНТЫ УПРАВЛЕНИЯ
+======================================================== */
+button {
+  font: inherit;
+  background: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 9px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: opacity 0.15s ease, transform 0.05s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Голосовая кнопка */
+button.btn-voice {
+  background: var(--panel-subtle);
+  color: var(--text);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+}
+
+/* Слова-чипы в интерактивных уроках */
+.chip-word {
+  background: var(--panel-subtle);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 6px 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.chip-word:hover {
+  background: var(--border);
+}
+
+/* Кнопки ответов в Квизе */
+.quiz-btn {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.quiz-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--panel-subtle);
+}
+
+/* ========================================================
+   7. ПОЛЯ ВВОДА, ФОРМЫ И ПРОГРЕСС-БАР
+======================================================== */
+input, select {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+input:focus, select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+input:not([type=checkbox]) {
+  width: 100%;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+/* Прогресс-бар */
+.progress {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--panel-subtle);
+  overflow: hidden;
+  margin: 10px 0 16px 0;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--success);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+#status {
+  font-size: 0.85rem;
+  color: var(--danger);
+  margin-bottom: 8px;
+}
