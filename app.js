@@ -166,6 +166,7 @@ function home() {
 function course() {
   let doneCount = Object.values(db.courseProgress[lang]).filter(Boolean).length;
 
+  // 1. СПИСОК УРОКОВ
   if (activeLesson === null) {
     return `
       <section>
@@ -176,15 +177,16 @@ function course() {
         <div style="display:grid;gap:12px;margin-top:15px">
           ${lessonTopics.map((t, i) => {
             let isPassed = !!db.courseProgress[lang][i];
+            let focusText = lang === 'en' ? t[2] : t[3];
             return `
-              <article class="card" style="border-left: 5px solid ${isPassed ? '#2eb85c' : '#ccc'}">
+              <article class="card" style="border-left: 5px solid ${isPassed ? 'var(--success,#2eb85c)' : 'var(--border)'}">
                 <div style="display:flex;justify-content:space-between;align-items:center">
-                  <span style="font-weight:bold;background:var(--bg-subtle,#eee);padding:2px 8px;border-radius:4px">${t[0]}</span>
+                  <span style="font-weight:bold;background:var(--panel-subtle);padding:2px 8px;border-radius:4px">${t[0]}</span>
                   <span style="font-size:0.9rem">${isPassed ? '✅ Сдано' : '⏳ Не пройден'}</span>
                 </div>
                 <h3 style="margin:8px 0">${i + 1}. ${safe(t[1])}</h3>
-                <p class="muted" style="margin:0 0 10px 0">${safe(t[2])}</p>
-                <button data-start-lesson="${i}" style="background:${isPassed ? 'var(--bg-subtle,#eee)' : 'var(--accent,#0066cc)'};color:${isPassed ? 'inherit' : '#fff'}">
+                <p class="muted" style="margin:0 0 10px 0">${safe(focusText)}</p>
+                <button data-start-lesson="${i}" style="background:${isPassed ? 'var(--panel-subtle)' : 'var(--accent)'};color:${isPassed ? 'var(--text)' : '#fff'}">
                   ${isPassed ? 'Пройти повторно 🔄' : 'Начать урок ▶'}
                 </button>
               </article>
@@ -195,46 +197,48 @@ function course() {
     `;
   }
 
+  // 2. ЭКРАН ПРОХОЖДЕНИЯ УРОКА
   let t = lessonTopics[activeLesson];
-  let targetPhrase = lang === 'en' ? t[3] : t[4];
-  let ruPrompt = t[5];
+  let grammarFocus = lang === 'en' ? t[2] : t[3];
+  let targetPhrase = lang === 'en' ? t[4] : t[5];
+  let ruPrompt = t[6];
   let words = targetPhrase.replace(/[.,!?]/g, '').split(/\s+/).sort(() => Math.random() - 0.5);
 
   return `
     <section>
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
         <button id="backToCourseList">← К списку тем</button>
-        <span style="background:var(--accent,#0066cc);color:#fff;padding:3px 10px;border-radius:4px;font-weight:bold">${t[0]}</span>
+        <span style="background:var(--accent);color:#fff;padding:4px 10px;border-radius:6px;font-weight:bold">${t[0]}</span>
       </div>
 
       <article class="card">
         <p class="muted" style="margin:0">Тема урока:</p>
-        <h2 style="margin:5px 0 10px 0">${safe(t[1])}</h2>
-        <p><b>Фокус грамматики:</b> ${safe(t[2])}</p>
+        <h2 style="margin:4px 0 8px 0">${safe(t[1])}</h2>
+        <p><b>Фокус грамматики:</b> ${safe(grammarFocus)}</p>
         
-        <div style="background:var(--bg-subtle,#f4f6f8);padding:15px;border-radius:8px;margin:15px 0">
-          <p class="muted" style="margin:0 0 5px 0">Образец носителя языка:</p>
-          <div style="font-size:1.2rem;font-weight:bold;color:var(--accent,#0066cc);margin-bottom:5px">
+        <div class="lesson-sample-card">
+          <p class="muted" style="margin:0 0 4px 0">Образец носителя языка:</p>
+          <div style="font-size:1.25rem;font-weight:bold;color:var(--accent);margin-bottom:6px">
             ${safe(targetPhrase)}
           </div>
           <p class="muted" style="margin:0 0 10px 0">${safe(ruPrompt)}</p>
           ${voiceBtn(targetPhrase, lang)}
         </div>
 
-        <hr style="border:none;border-top:1px solid #ddd;margin:20px 0">
+        <hr style="border:none;border-top:1px solid var(--border);margin:18px 0">
 
         <h3>✍️ Проверка знаний: переведите фразу</h3>
-        <p>Переведите на <b>${lang === 'en' ? 'английский' : 'узбекский'}</b>:</p>
-        <p style="font-size:1.1rem;font-weight:bold;padding:10px;background:var(--bg-subtle,#f9f9f9);border-left:4px solid var(--accent,#0066cc);border-radius:4px">${safe(ruPrompt)}</p>
+        <p style="margin-bottom:8px">Переведите на <b>${lang === 'en' ? 'английский' : 'узбекский'}</b>:</p>
+        <div class="lesson-prompt-box">${safe(ruPrompt)}</div>
 
-        <input id="lessonInput" placeholder="Введите фразу или нажимайте на слова ниже..." style="width:100%;font-size:1.05rem;padding:10px;margin-bottom:10px">
+        <input id="lessonInput" placeholder="Введите фразу или нажимайте на слова ниже..." style="width:100%;font-size:1.05rem;padding:10px;margin-bottom:12px">
         
-        <div id="wordChips" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:15px">
-          ${words.map(w => `<button type="button" class="chip-word" style="background:var(--bg-subtle,#eef);border:1px solid #ccd;border-radius:15px;padding:5px 12px;cursor:pointer">${safe(w)}</button>`).join('')}
-          <button type="button" id="clearLessonInput" style="background:#ffecec;border:1px solid #fcc;border-radius:15px;padding:5px 12px;color:#c00;cursor:pointer">⌫ Очистить</button>
+        <div id="wordChips" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px">
+          ${words.map(w => `<button type="button" class="chip-word">${safe(w)}</button>`).join('')}
+          <button type="button" id="clearLessonInput" class="chip-clear">⌫ Очистить</button>
         </div>
 
-        <button id="checkLesson" style="background:#2eb85c;color:#fff;padding:12px 20px;font-size:1.1rem;width:100%">
+        <button id="checkLesson" style="background:var(--success,#16a34a);color:#fff;padding:12px 20px;font-size:1.1rem;width:100%">
           Проверить и зафиксировать
         </button>
 
@@ -467,7 +471,7 @@ function render() {
 
     $('#checkLesson').onclick = () => {
       let t = lessonTopics[activeLesson];
-      let target = lang === 'en' ? t[3] : t[4];
+      let target = lang === 'en' ? t[4] : t[5];
       let userText = $('#lessonInput').value.trim();
 
       if (!userText) {
