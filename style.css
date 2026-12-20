@@ -348,3 +348,49 @@ label {
   color: var(--danger);
   margin-bottom: 8px;
 }
+
+/* Блоки урока с правильным контрастом в тёмной и светлой теме */
+.lesson-sample-card {
+  background: var(--panel-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  margin: 14px 0;
+}
+
+.lesson-prompt-box {
+  background: var(--panel-subtle);
+  color: var(--text) !important;
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.chip-word {
+  background: var(--panel-subtle) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-pill);
+  padding: 8px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chip-word:hover {
+  border-color: var(--accent) !important;
+}
+
+.chip-clear {
+  background: rgba(220, 38, 38, 0.15) !important;
+  color: #ef4444 !important;
+  border: 1px solid rgba(220, 38, 38, 0.3) !important;
+  border-radius: var(--radius-pill);
+  padding: 8px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
