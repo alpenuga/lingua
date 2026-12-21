@@ -1,21 +1,22 @@
 /**
  * Lingua Master — 100% Offline PWA Engine
- * Fully responsive mobile layout & synced header controls
+ * Fully synchronized with Header Language (EN / UZ), Theme,
+ * CSV/JSON Import/Export with auto-cleaning and 2026 Uzbek Reform converter.
  */
 
-// 1. ИНИЦИАЛИЗАЦИЯ ТЕМЫ И ЯЗЫКА
+// 1. ИНИЦИАЛИЗАЦИЯ ТЕМЫ И ЯЗЫКА ИЗ LOCALSTORAGE
 let currentTheme = 'auto';
 try {
   currentTheme = localStorage.getItem('lingua-theme') || 'auto';
   document.documentElement.dataset.theme = currentTheme;
 } catch (e) {}
 
-let currentTargetLang = 'en';
+let currentTargetLang = 'en'; // 'en' или 'uz'
 try {
   currentTargetLang = localStorage.getItem('lingua-target-lang') || 'en';
 } catch (e) {}
 
-// 2. ГЛОБАЛЬНОЕ СОСТОЯНИЕ РОУТИНГА И МОДУЛЕЙ
+// 2. ГЛОБАЛЬНОЕ СОСТОЯНИЕ
 let currentPage = 'home';
 
 // Курсы и петля ошибок
@@ -45,7 +46,7 @@ let dictLevelFilter = 'ALL';
 let currentSituationId = null;
 let showDialogueTranslation = false;
 
-// 3. УТИЛИТЫ И ОЗВУЧКА
+// 3. УТИЛИТЫ, ОЗВУЧКА И КОНВЕРТЕР 2026 ГОДА
 function escapeHtml(str) {
   if (!str) return '';
   return String(str)
@@ -60,6 +61,16 @@ function normalize(str) {
   return String(str || '').trim().toLowerCase().replace(/[\.,-\/#!$%\^&\*;:{}=\-_`~()]/g, '');
 }
 
+// Автоматический конвертер узбекской латиницы в стандарт 2026 года
+function toUzbek2026(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/o['`ʻ‘]/gi, m => m[0] === 'O' ? 'Ö' : 'ö')
+    .replace(/g['`ʻ‘]/gi, m => m[0] === 'G' ? 'Ğ' : 'ğ')
+    .replace(/sh/gi, m => m[0] === 'S' ? 'Ş' : 'ş')
+    .replace(/ch/gi, m => m[0] === 'C' ? 'Ç' : 'ç');
+}
+
 function matchAnswer(userAnswer, targetAnswer) {
   if (!userAnswer || !targetAnswer) return false;
   const userNorm = normalize(userAnswer);
@@ -72,7 +83,6 @@ function speak(text, lang = 'en-US', rate = 0.9) {
   try {
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    // Для узбекского языка fallback на tr-TR / ru-RU, если uz-UZ не установлен в системе
     u.lang = lang;
     u.rate = rate;
     window.speechSynthesis.speak(u);
@@ -81,30 +91,40 @@ function speak(text, lang = 'en-US', rate = 0.9) {
   }
 }
 
-// 4. СИНХРОНИЗАЦИЯ КОНТРОЛОВ В ШАПКЕ (HEADER)
+// 4. СИНХРОНИЗАЦИЯ С ШАПКОЙ (HEADER SELECTORS)
 function syncHeaderControls() {
-  // Синхронизация селектора темы в шапке
-  const headerSelects = document.querySelectorAll('header select, .header select, select');
-  headerSelects.forEach(sel => {
+  const selects = document.querySelectorAll('header select, select');
+  selects.forEach(sel => {
     const opts = Array.from(sel.options).map(o => (o.value || o.text).toLowerCase());
-    const isThemeSel = opts.some(v => v.includes('light') || v.includes('dark') || v.includes('светл') || v.includes('темн') || v.includes('auto'));
-    if (isThemeSel) {
-      if (currentTheme === 'light') sel.value = 'light';
-      else if (currentTheme === 'dark') sel.value = 'dark';
-      else sel.value = 'auto';
-
-      sel.onchange = (e) => {
-        applyTheme(e.target.value);
-      };
+    
+    // Синхронизация темы
+    const isTheme = opts.some(v => v.includes('light') || v.includes('dark') || v.includes('светл') || v.includes('темн') || v.includes('auto'));
+    if (isTheme) {
+      sel.value = currentTheme;
+      sel.onchange = (e) => applyTheme(e.target.value);
     }
 
-    const isLangSel = opts.some(v => v.includes('en') || v.includes('uz') || v.includes('ru'));
-    if (isLangSel) {
+    // Синхронизация языка (EN / UZ)
+    const isLang = opts.some(v => v.includes('en') || v.includes('uz'));
+    if (isLang) {
+      Array.from(sel.options).forEach(opt => {
+        const val = (opt.value || opt.text).toLowerCase();
+        if (val.includes(currentTargetLang)) {
+          sel.value = opt.value;
+        }
+      });
+
       sel.onchange = (e) => {
         const val = e.target.value.toLowerCase();
         currentTargetLang = val.includes('uz') ? 'uz' : 'en';
-        localStorage.setItem('lingua-target-lang', currentTargetLang);
-        if (currentPage === 'pronunciation') renderPronunciation(document.getElementById('view'));
+        try {
+          localStorage.setItem('lingua-target-lang', currentTargetLang);
+        } catch(err) {}
+        
+        // Мгновенно перерисовываем активную страницу под выбранный язык
+        if (routes[currentPage]) {
+          routes[currentPage](document.getElementById('view'));
+        }
       };
     }
   });
@@ -122,7 +142,7 @@ function applyTheme(theme) {
   }
 }
 
-// 5. БАЗА СЛОВ (LOCAL STORAGE)
+// 5. БАЗА СЛОВ И UPSERT
 function getFreshStarter() {
   const starter = window.LINGUA_STARTER_WORDS;
   if (!Array.isArray(starter)) return [];
@@ -180,10 +200,12 @@ function renderHome(container) {
   container.innerHTML = `
     <div style="max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
       <div class="card" style="padding:1.5rem;">
-        <span class="lesson-badge">Lingua Master • Academic Edition</span>
-        <h1 style="margin:0.5rem 0 0.25rem 0; font-size:1.6rem;">Интерактивная Академия</h1>
+        <span class="lesson-badge">Языковой трек: ${currentTargetLang === 'uz' ? '🇺🇿 O\'zbek tili (2026)' : '🇬🇧 English (Academic)'}</span>
+        <h1 style="margin:0.5rem 0 0.25rem 0; font-size:1.6rem;">Lingua Master Academy</h1>
         <p style="color:var(--text-muted); margin:0; font-size:0.9rem; line-height:1.45;">
-          Полный цикл подготовки от A1 до академического C2 (IELTS 8.5–9.0) с латиницей узбекского языка 2026 года.
+          ${currentTargetLang === 'uz' 
+            ? 'O\'zbek tili grammatikasi va leksikasini 2026-yilgi yangi alifbo islohoti asosida chuqur örganiŋ.'
+            : 'Полный курс английского от A1 до академического C2 (IELTS 8.5–9.0) с контрастивным анализом.'}
         </p>
       </div>
 
@@ -198,16 +220,17 @@ function renderHome(container) {
         </div>
         <div class="card" style="text-align:center; padding:1rem;">
           <div style="font-size:1.8rem; font-weight:700; color:#f59e0b;">2026</div>
-          <div style="font-size:0.8rem; color:var(--text-muted);">Латиница (ö, ğ, ş, ç)</div>
+          <div style="font-size:0.8rem; color:var(--text-muted);">ö, ğ, ş, ç (Faol)</div>
         </div>
       </div>
 
       <div class="card" style="padding:1.25rem;">
-        <h3 style="margin:0 0 0.75rem 0; font-size:1.1rem;">Быстрый доступ:</h3>
+        <h3 style="margin:0 0 0.75rem 0; font-size:1.1rem;">Быстрый запуск:</h3>
         <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
           <button class="btn btn-primary" onclick="navigate('course')">📚 Начать уроки</button>
-          <button class="btn" onclick="navigate('quiz')">🎯 Квиз</button>
+          <button class="btn" onclick="navigate('quiz')">🎯 Экспресс-квиз</button>
           <button class="btn" onclick="navigate('flashcards')">🎴 Карточки</button>
+          <button class="btn" onclick="navigate('dictionary')">📖 Словарь</button>
         </div>
       </div>
     </div>
@@ -239,7 +262,9 @@ function renderCourse(container) {
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
         <div>
           <h2 style="margin:0; font-size:1.4rem;">📚 Академические курсы</h2>
-          <span style="font-size:0.82rem; color:var(--text-muted);">Синтаксис носителей языка и петля ошибок</span>
+          <span style="font-size:0.82rem; color:var(--text-muted);">
+            ${currentTargetLang === 'uz' ? 'Grammatika va sintaksis mashğulotlari' : 'Синтаксис носителей языка и Error Loop'}
+          </span>
         </div>
         <div style="display:flex; gap:0.3rem; flex-wrap:wrap;">
           ${levels.map(lvl => `
@@ -264,9 +289,11 @@ function renderCourse(container) {
               <span class="lesson-badge ${isMastered ? 'badge-mastered' : ''}">
                 ${item.level} • Урок ${index + 1} ${isMastered ? '✓ Освоен' : ''}
               </span>
-              <h3 style="margin:0.4rem 0 0.15rem 0; font-size:1.1rem;">${escapeHtml(item.title.ru)}</h3>
+              <h3 style="margin:0.4rem 0 0.15rem 0; font-size:1.1rem;">
+                ${currentTargetLang === 'uz' ? escapeHtml(item.title.uz) : escapeHtml(item.title.ru)}
+              </h3>
               <div style="font-size:0.82rem; color:var(--text-muted); font-style:italic;">
-                ${escapeHtml(item.title.uz)}
+                ${currentTargetLang === 'uz' ? escapeHtml(item.title.ru) : escapeHtml(item.title.uz)} (${escapeHtml(item.title.en)})
               </div>
             </div>
             <button class="btn btn-primary" style="white-space:nowrap;" onclick="startLesson('${item.id}')">
@@ -278,14 +305,18 @@ function renderCourse(container) {
             <b>Паттерн:</b> ${escapeHtml(item.formula)}
           </div>
 
-          <p style="font-size:0.88rem; margin:0.4rem 0; line-height:1.4;">${escapeHtml(item.theory.ru)}</p>
-          <div style="font-size:0.82rem; color:var(--text-muted);">${escapeHtml(item.theory.uz)}</div>
+          <p style="font-size:0.88rem; margin:0.4rem 0; line-height:1.4;">
+            ${currentTargetLang === 'uz' ? escapeHtml(item.theory.uz) : escapeHtml(item.theory.ru)}
+          </p>
+          <div style="font-size:0.82rem; color:var(--text-muted);">
+            ${currentTargetLang === 'uz' ? escapeHtml(item.theory.ru) : escapeHtml(item.theory.uz)}
+          </div>
 
           ${item.trap ? `
             <div class="exam-trap-box" style="margin-top:0.75rem; padding:0.75rem; font-size:0.82rem;">
-              <div class="exam-trap-title">⚠️ Ловушка на экзамене</div>
+              <div class="exam-trap-title">⚠️ ${currentTargetLang === 'uz' ? 'Imtihondagi xato (Trap)' : 'Ловушка на экзамене'}</div>
               <div><b>RU:</b> ${escapeHtml(item.trap.ru)}</div>
-              <div style="margin-top:0.25rem;"><b>UZ:</b> ${escapeHtml(item.trap.uz)}</div>
+              <div style="margin-top:0.25rem;"><b>UZ:</b> ${escapeHtml(toUzbek2026(item.trap.uz))}</div>
             </div>
           ` : ''}
         </div>
@@ -357,8 +388,12 @@ function renderLessonWorkout(container, lesson) {
         <div style="font-size:0.8rem; text-transform:uppercase; font-weight:700; color:var(--accent); margin-bottom:0.4rem;">
           🧩 Конструктор фразы
         </div>
-        <div style="font-size:1.1rem; font-weight:600; margin-bottom:0.25rem;">${escapeHtml(drill.ru)}</div>
-        <div style="font-size:0.88rem; color:var(--text-muted); font-style:italic; margin-bottom:1rem;">${escapeHtml(drill.uz)}</div>
+        <div style="font-size:1.1rem; font-weight:600; margin-bottom:0.25rem;">
+          ${currentTargetLang === 'uz' ? escapeHtml(toUzbek2026(drill.uz)) : escapeHtml(drill.ru)}
+        </div>
+        <div style="font-size:0.88rem; color:var(--text-muted); font-style:italic; margin-bottom:1rem;">
+          ${currentTargetLang === 'uz' ? escapeHtml(drill.ru) : escapeHtml(toUzbek2026(drill.uz))}
+        </div>
 
         <div class="scramble-zone" id="scrambleDropzone">
           ${drillConstructedTokens.length === 0 
@@ -452,7 +487,7 @@ window.verifyScrambleAnswer = function() {
   }
 };
 
-// --- 🎯 КВИЗ (QUIZ) — АДАПТИРОВАН ПОД МОБИЛЬНЫЕ (1 КОЛОНКА) ---
+// --- 🎯 КВИЗ (QUIZ) — ДВУЯЗЫЧНЫЙ (EN ИЛИ UZ) ---
 function renderQuiz(container) {
   const words = loadWords();
   if (words.length < 4) {
@@ -473,32 +508,41 @@ function renderQuiz(container) {
     quizQuestion = { correct: correctWord, options: options };
   }
 
+  // Если выбран UZ — спрашиваем узбекское слово, иначе английское
+  const isUzMode = currentTargetLang === 'uz';
+  const promptWord = isUzMode ? toUzbek2026(quizQuestion.correct.uz) : quizQuestion.correct.en;
+  const promptAudio = isUzMode ? quizQuestion.correct.uz : quizQuestion.correct.en;
+  const promptLang = isUzMode ? 'uz-UZ' : 'en-US';
+
   container.innerHTML = `
     <div style="max-width:540px; margin:0 auto; display:flex; flex-direction:column; gap:1rem; width:100%; box-sizing:border-box;">
       <div style="display:flex; justify-content:space-between; align-items:center;">
-        <span class="lesson-badge">🎯 Академический Квиз</span>
+        <span class="lesson-badge">🎯 ${isUzMode ? 'O\'zbek tili testi' : 'English Quiz'}</span>
         <span style="font-size:0.9rem; font-weight:700;">Серия: 🔥 ${quizStreak}</span>
       </div>
 
       <div class="card" style="text-align:center; padding:1.5rem 1rem; width:100%; box-sizing:border-box;">
         <span class="lesson-badge">${escapeHtml(quizQuestion.correct.level || 'A1')}</span>
         <h2 style="font-size:1.8rem; margin:0.75rem 0 0.35rem 0; word-break:break-word;">
-          ${escapeHtml(quizQuestion.correct.en)}
+          ${escapeHtml(promptWord)}
         </h2>
         <button class="btn" style="padding:0.25rem 0.6rem; font-size:0.85rem;" 
-                onclick="speak('${escapeHtml(quizQuestion.correct.en.replace(/'/g, "\\'"))}')">🔊 Произношение</button>
+                onclick="speak('${escapeHtml(promptAudio.replace(/'/g, "\\'"))}', '${promptLang}')">🔊 Произношение</button>
 
-        <!-- Вертикальный список: никогда не вылезает за экран на мобильном -->
         <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem; width:100%; box-sizing:border-box;">
-          ${quizQuestion.options.map((opt, i) => `
-            <button class="btn quiz-opt-btn" onclick="handleQuizAnswer(${i}, this)" 
-                    style="width:100%; box-sizing:border-box; padding:0.85rem 0.75rem; font-size:0.95rem; text-align:center; line-height:1.35; white-space:normal; word-break:break-word;">
-              <div><b>${escapeHtml(opt.ru.split('/')[0])}</b></div>
-              <div style="font-size:0.8rem; color:var(--text-muted); font-style:italic; margin-top:0.2rem;">
-                ${escapeHtml(opt.uz.split('/')[0])}
-              </div>
-            </button>
-          `).join('')}
+          ${quizQuestion.options.map((opt, i) => {
+            const primaryText = escapeHtml(opt.ru.split('/')[0]);
+            const secondaryText = isUzMode ? escapeHtml(opt.en) : escapeHtml(toUzbek2026(opt.uz.split('/')[0]));
+            return `
+              <button class="btn quiz-opt-btn" onclick="handleQuizAnswer(${i}, this)" 
+                      style="width:100%; box-sizing:border-box; padding:0.85rem 0.75rem; font-size:0.95rem; text-align:center; line-height:1.35; white-space:normal; word-break:break-word;">
+                <div><b>${primaryText}</b></div>
+                <div style="font-size:0.8rem; color:var(--text-muted); font-style:italic; margin-top:0.2rem;">
+                  ${secondaryText}
+                </div>
+              </button>
+            `;
+          }).join('')}
         </div>
       </div>
     </div>
@@ -527,7 +571,7 @@ window.handleQuizAnswer = function(chosenIdx, btnElem) {
   }, 1100);
 };
 
-// --- 🎴 КАРТОЧКИ (FLASHCARDS) — НАДЁЖНЫЙ КЛИК-ПЕРЕВОРОТ ---
+// --- 🎴 КАРТОЧКИ (FLASHCARDS) — ДВУЯЗЫЧНЫЙ РЕЖИМ ---
 function renderFlashcards(container) {
   const allWords = loadWords();
   const levels = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -551,6 +595,7 @@ function renderFlashcards(container) {
   if (fcIndex >= fcFilteredWords.length) fcIndex = 0;
   if (fcIndex < 0) fcIndex = fcFilteredWords.length - 1;
   const word = fcFilteredWords[fcIndex];
+  const isUzMode = currentTargetLang === 'uz';
 
   container.innerHTML = `
     <div style="max-width:540px; margin:0 auto; display:flex; flex-direction:column; gap:1rem; width:100%; box-sizing:border-box;">
@@ -561,21 +606,30 @@ function renderFlashcards(container) {
         <div style="font-size:0.85rem; font-weight:700; color:var(--text-muted);">${fcIndex + 1} / ${fcFilteredWords.length}</div>
       </div>
 
-      <!-- Клик переворота гарантированно меняет сторону -->
       <div class="card" onclick="toggleFcFlip()" 
-           style="min-height:280px; display:flex; flex-direction:column; justify-content:space-between; cursor:pointer; padding:1.5rem; text-align:center; user-select:none; border:2px solid var(--border); transition:border-color 0.2s;">
+           style="min-height:280px; display:flex; flex-direction:column; justify-content:space-between; cursor:pointer; padding:1.5rem; text-align:center; user-select:none; border:2px solid var(--border);">
         <div style="display:flex; justify-content:space-between; align-items:center;">
           <span class="lesson-badge">${escapeHtml(word.level || 'A1')}</span>
-          <span style="font-size:0.8rem; color:var(--text-muted);">${fcFlipped ? 'Оборот (RU / UZ)' : 'Лицо (EN)'}</span>
+          <span style="font-size:0.8rem; color:var(--text-muted);">
+            ${!fcFlipped ? (isUzMode ? 'Лицо (UZ)' : 'Лицо (EN)') : 'Оборот (Перевод)'}
+          </span>
         </div>
 
         <div style="margin:2rem 0;">
           ${!fcFlipped ? `
-            <div style="font-size:2.2rem; font-weight:700; word-break:break-word;">${escapeHtml(word.en)}</div>
-            <div style="font-size:0.9rem; color:var(--text-muted); margin-top:0.5rem;">${escapeHtml(word.category || 'общее')}</div>
+            <div style="font-size:2.2rem; font-weight:700; word-break:break-word;">
+              ${isUzMode ? escapeHtml(toUzbek2026(word.uz)) : escapeHtml(word.en)}
+            </div>
+            <div style="font-size:0.9rem; color:var(--text-muted); margin-top:0.5rem;">
+              ${escapeHtml(word.category || 'общее')}
+            </div>
           ` : `
-            <div style="font-size:1.6rem; font-weight:700; color:var(--text); word-break:break-word;">${escapeHtml(word.ru)}</div>
-            <div style="font-size:1.35rem; color:var(--accent); margin-top:0.6rem; word-break:break-word; font-style:italic;">${escapeHtml(word.uz)}</div>
+            <div style="font-size:1.6rem; font-weight:700; color:var(--text); word-break:break-word;">
+              ${escapeHtml(word.ru)}
+            </div>
+            <div style="font-size:1.35rem; color:var(--accent); margin-top:0.6rem; word-break:break-word; font-style:italic;">
+              ${isUzMode ? escapeHtml(word.en) : escapeHtml(toUzbek2026(word.uz))}
+            </div>
           `}
         </div>
 
@@ -586,7 +640,9 @@ function renderFlashcards(container) {
 
       <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
         <button class="btn" onclick="prevFcWord(event)">◀ Назад</button>
-        <button class="btn btn-primary" onclick="speakFcWord(event, '${escapeHtml(word.en.replace(/'/g, "\\'"))}')">🔊 Озвучить</button>
+        <button class="btn btn-primary" onclick="speakFcCurrent(event, '${isUzMode ? escapeHtml(word.uz.replace(/'/g, "\\'")) : escapeHtml(word.en.replace(/'/g, "\\'"))}', '${isUzMode ? 'uz-UZ' : 'en-US'}')">
+          🔊 Озвучить (${isUzMode ? 'UZ' : 'EN'})
+        </button>
         <button class="btn" onclick="nextFcWord(event)">Вперёд ▶</button>
       </div>
     </div>
@@ -619,12 +675,12 @@ window.prevFcWord = function(e) {
   renderFlashcards(document.getElementById('view'));
 };
 
-window.speakFcWord = function(e, text) {
+window.speakFcCurrent = function(e, text, lang) {
   if (e) e.stopPropagation();
-  speak(text, 'en-US');
+  speak(text, lang);
 };
 
-// --- 🎭 ДИАЛОГИ (SITUATIONS) — ПОЛНАЯ СОВМЕСТИМОСТЬ ДАННЫХ ---
+// --- 🎭 ДИАЛОГИ (SITUATIONS) ---
 function renderSituations(container) {
   const rawSituations = window.LINGUA_SITUATIONS || [];
   const situations = Array.isArray(rawSituations) ? rawSituations : [];
@@ -655,14 +711,18 @@ function renderSituations(container) {
           </div>
         ` : situations.map(s => {
           const titleRu = s.title?.ru || s.titleRu || s.title || s.id;
-          const titleUz = s.title?.uz || s.titleUz || '';
+          const titleUz = toUzbek2026(s.title?.uz || s.titleUz || '');
           const contextRu = s.context?.ru || s.contextRu || s.context || '';
           return `
             <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; padding:1.25rem;">
               <div>
                 <span class="lesson-badge">${escapeHtml(s.level || 'A1')}</span>
-                <h3 style="margin:0.5rem 0 0.2rem 0; font-size:1.1rem;">${escapeHtml(titleRu)}</h3>
-                <div style="font-size:0.82rem; color:var(--text-muted); font-style:italic;">${escapeHtml(titleUz)}</div>
+                <h3 style="margin:0.5rem 0 0.2rem 0; font-size:1.1rem;">
+                  ${currentTargetLang === 'uz' ? escapeHtml(titleUz) : escapeHtml(titleRu)}
+                </h3>
+                <div style="font-size:0.82rem; color:var(--text-muted); font-style:italic;">
+                  ${currentTargetLang === 'uz' ? escapeHtml(titleRu) : escapeHtml(titleUz)}
+                </div>
                 <p style="font-size:0.85rem; margin:0.6rem 0; line-height:1.4;">${escapeHtml(contextRu)}</p>
               </div>
               <button class="btn btn-primary" style="margin-top:0.75rem;" onclick="openSituation('${s.id}')">
@@ -705,7 +765,7 @@ function renderActiveDialogue(container, sit) {
           const speaker = msg.speaker || (isRight ? 'Вы' : 'Собеседник');
           const enText = msg.en || msg.text || '';
           const ruText = msg.ru || msg.translation || '';
-          const uzText = msg.uz || msg.translation_uz || '';
+          const uzText = toUzbek2026(msg.uz || msg.translation_uz || '');
 
           return `
             <div style="display:flex; flex-direction:column; align-items:${isRight ? 'flex-end' : 'flex-start'}; width:100%;">
@@ -723,8 +783,12 @@ function renderActiveDialogue(container, sit) {
                   </div>
                 ` : ''}
               </div>
-              <button class="btn" style="padding:0.15rem 0.45rem; font-size:0.75rem; margin-top:0.25rem;" 
-                      onclick="speak('${escapeHtml(enText.replace(/'/g, "\\'"))}')">🔊</button>
+              <div style="display:flex; gap:0.3rem; margin-top:0.25rem;">
+                <button class="btn" style="padding:0.15rem 0.45rem; font-size:0.75rem;" 
+                        onclick="speak('${escapeHtml(enText.replace(/'/g, "\\'"))}', 'en-US')">🔊 EN</button>
+                <button class="btn" style="padding:0.15rem 0.45rem; font-size:0.75rem;" 
+                        onclick="speak('${escapeHtml(uzText.replace(/'/g, "\\'"))}', 'uz-UZ')">🔊 UZ</button>
+              </div>
             </div>
           `;
         }).join('')}
@@ -738,7 +802,7 @@ window.toggleDialogueTrans = function() {
   renderSituations(document.getElementById('view'));
 };
 
-// --- 🎙️ РЕЧЬ (PRONUNCIATION) — ПОДДЕРЖКА И EN, И UZ ---
+// --- 🎙️ РЕЧЬ (PRONUNCIATION) ---
 function renderPronunciation(container) {
   const words = loadWords();
   const sampleWords = words.slice(0, 25);
@@ -748,39 +812,40 @@ function renderPronunciation(container) {
       <div>
         <h2 style="margin:0 0 0.25rem 0;">🎙️ Аудио-лаборатория речи</h2>
         <p style="color:var(--text-muted); font-size:0.88rem; margin:0;">
-          Озвучивание на английском и узбекском языках (нормальная и замедленная скорость)
+          Тренируйте правильное произношение и слуховое восприятие для экзаменов
         </p>
       </div>
 
       <div class="card" style="padding:1.25rem;">
         <div style="display:flex; flex-direction:column; gap:0.75rem;">
-          ${sampleWords.map(w => `
-            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; padding:0.6rem 0; border-bottom:1px solid var(--border);">
-              <div style="min-width:140px;">
-                <span style="font-weight:700; font-size:1.05rem;">${escapeHtml(w.en)}</span>
-                <span style="font-size:0.75rem; color:var(--text-muted); margin-left:0.3rem;">[${escapeHtml(w.level || 'A1')}]</span>
-                <div style="font-size:0.82rem; color:var(--text-muted);">${escapeHtml(w.ru)} | <b style="color:var(--text);">${escapeHtml(w.uz)}</b></div>
+          ${sampleWords.map(w => {
+            const uzWord = toUzbek2026(w.uz);
+            return `
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; padding:0.6rem 0; border-bottom:1px solid var(--border);">
+                <div style="min-width:140px;">
+                  <span style="font-weight:700; font-size:1.05rem;">
+                    ${currentTargetLang === 'uz' ? escapeHtml(uzWord) : escapeHtml(w.en)}
+                  </span>
+                  <span style="font-size:0.75rem; color:var(--text-muted); margin-left:0.3rem;">[${escapeHtml(w.level || 'A1')}]</span>
+                  <div style="font-size:0.82rem; color:var(--text-muted);">
+                    ${escapeHtml(w.ru)} | <b style="color:var(--text);">${currentTargetLang === 'uz' ? escapeHtml(w.en) : escapeHtml(uzWord)}</b>
+                  </div>
+                </div>
+                <div style="display:flex; gap:0.3rem; flex-wrap:wrap;">
+                  <button class="btn" onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}', 'en-US', 0.75)">0.75x 🐢</button>
+                  <button class="btn btn-primary" onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}', 'en-US', 1.0)">1.0x 🇬🇧</button>
+                  <button class="btn" style="border-color:var(--accent);" onclick="speak('${escapeHtml(uzWord.replace(/'/g, "\\'"))}', 'uz-UZ', 1.0)">1.0x 🇺🇿</button>
+                </div>
               </div>
-              <div style="display:flex; gap:0.3rem; flex-wrap:wrap;">
-                <button class="btn" onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}', 'en-US', 0.75)">
-                  0.75x 🐢
-                </button>
-                <button class="btn btn-primary" onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}', 'en-US', 1.0)">
-                  1.0x 🇬🇧
-                </button>
-                <button class="btn" style="border-color:var(--accent);" onclick="speak('${escapeHtml(w.uz.replace(/'/g, "\\'"))}', 'uz-UZ', 1.0)">
-                  1.0x 🇺🇿
-                </button>
-              </div>
-            </div>
-          `).join('')}
+            `;
+          }).join('')}
         </div>
       </div>
     </div>
   `;
 }
 
-// --- 📖 СЛОВАРЬ (DICTIONARY) — С ЗАЩИТОЙ ОТ ПЕРЕПОЛНЕНИЯ ЭКРАНА ---
+// --- 📖 СЛОВАРЬ (DICTIONARY) — С КНОПКАМИ ИМПОРТА CSV И JSON ---
 function renderDictionary(container) {
   const words = loadWords();
   const levels = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -807,14 +872,20 @@ function renderDictionary(container) {
         </div>
       </div>
 
+      <!-- Панель управления и поиска -->
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
         <input type="text" class="input-text" placeholder="Поиск слова или категории..." 
                value="${escapeHtml(dictSearchQuery)}" oninput="handleDictSearch(this.value)" 
                style="flex:1; min-width:180px; box-sizing:border-box;" />
-        <button class="btn" onclick="exportWordsCSV()">Экспорт CSV 📥</button>
+
+        <input type="file" id="dictCsvFileInput" accept=".csv" style="display:none;" onchange="handleCSVImport(event)" />
+        <input type="file" id="dictJsonFileInput" accept=".json" style="display:none;" onchange="handleSmartJSONImport(event)" />
+
+        <button class="btn btn-primary" onclick="document.getElementById('dictCsvFileInput').click()">Импорт CSV 📥</button>
+        <button class="btn" onclick="document.getElementById('dictJsonFileInput').click()">Импорт JSON 📥</button>
+        <button class="btn" onclick="exportWordsCSV()">Экспорт CSV 📤</button>
       </div>
 
-      <!-- Контейнер с горизонтальным скроллом, защищающий экран мобильного -->
       <div class="card" style="padding:0; width:100%; overflow:hidden; box-sizing:border-box;">
         <div style="overflow-x:auto; -webkit-overflow-scrolling:touch; width:100%;">
           <table style="width:100%; min-width:560px; border-collapse:collapse; font-size:0.88rem; text-align:left;">
@@ -828,20 +899,23 @@ function renderDictionary(container) {
               </tr>
             </thead>
             <tbody>
-              ${filtered.slice(0, 150).map(w => `
-                <tr style="border-bottom:1px solid var(--border);">
-                  <td style="padding:0.55rem 0.85rem;"><span class="lesson-badge">${escapeHtml(w.level || 'A1')}</span></td>
-                  <td style="padding:0.55rem 0.85rem; font-weight:600;">${escapeHtml(w.en)}</td>
-                  <td style="padding:0.55rem 0.85rem;">${escapeHtml(w.ru)}</td>
-                  <td style="padding:0.55rem 0.85rem; color:var(--text-muted);">${escapeHtml(w.uz)}</td>
-                  <td style="padding:0.55rem 0.85rem; white-space:nowrap;">
-                    <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
-                            onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}')">🇬🇧</button>
-                    <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
-                            onclick="speak('${escapeHtml(w.uz.replace(/'/g, "\\'"))}', 'uz-UZ')">🇺🇿</button>
-                  </td>
-                </tr>
-              `).join('')}
+              ${filtered.slice(0, 150).map(w => {
+                const uzWord = toUzbek2026(w.uz);
+                return `
+                  <tr style="border-bottom:1px solid var(--border);">
+                    <td style="padding:0.55rem 0.85rem;"><span class="lesson-badge">${escapeHtml(w.level || 'A1')}</span></td>
+                    <td style="padding:0.55rem 0.85rem; font-weight:600;">${escapeHtml(w.en)}</td>
+                    <td style="padding:0.55rem 0.85rem;">${escapeHtml(w.ru)}</td>
+                    <td style="padding:0.55rem 0.85rem; color:var(--text-muted);">${escapeHtml(uzWord)}</td>
+                    <td style="padding:0.55rem 0.85rem; white-space:nowrap;">
+                      <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
+                              onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}')">🇬🇧</button>
+                      <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
+                              onclick="speak('${escapeHtml(uzWord.replace(/'/g, "\\'"))}', 'uz-UZ')">🇺🇿</button>
+                    </td>
+                  </tr>
+                `;
+              }).join('')}
             </tbody>
           </table>
         </div>
@@ -865,20 +939,6 @@ window.setDictLevel = function(lvl) {
   renderDictionary(document.getElementById('view'));
 };
 
-window.exportWordsCSV = function() {
-  const words = loadWords();
-  let csv = 'en,ru,uz,level,category\n';
-  words.forEach(w => {
-    const row = [w.en, w.ru, w.uz, w.level, w.category].map(f => `"${String(f || '').replace(/"/g, '""')}"`);
-    csv += row.join(',') + '\n';
-  });
-  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = `lingua_words_${new Date().toISOString().slice(0, 10)}.csv`;
-  a.click();
-};
-
 // --- 🔁 ПОВТОР (REVIEW / SRS) ---
 function renderReview(container) {
   const words = loadWords();
@@ -891,6 +951,11 @@ function renderReview(container) {
     srsCurrentCard = words[Math.floor(Math.random() * words.length)];
   }
 
+  const isUzMode = currentTargetLang === 'uz';
+  const cardPrompt = isUzMode ? toUzbek2026(srsCurrentCard.uz) : srsCurrentCard.en;
+  const audioText = isUzMode ? srsCurrentCard.uz : srsCurrentCard.en;
+  const audioLang = isUzMode ? 'uz-UZ' : 'en-US';
+
   container.innerHTML = `
     <div style="max-width:560px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
       <div class="card" style="padding:1.5rem;">
@@ -900,14 +965,14 @@ function renderReview(container) {
         </div>
 
         <div style="text-align:center; margin:1.5rem 0;">
-          <div style="font-size:1.8rem; font-weight:700;">${escapeHtml(srsCurrentCard.en)}</div>
+          <div style="font-size:1.8rem; font-weight:700;">${escapeHtml(cardPrompt)}</div>
           <button class="btn" style="margin-top:0.5rem; padding:0.25rem 0.6rem; font-size:0.85rem;" 
-                  onclick="speak('${escapeHtml(srsCurrentCard.en.replace(/'/g, "\\'"))}')">🔊 Слушать</button>
+                  onclick="speak('${escapeHtml(audioText.replace(/'/g, "\\'"))}', '${audioLang}')">🔊 Слушать</button>
         </div>
 
         <form onsubmit="handleReviewSubmit(event)">
           <label style="font-size:0.85rem; color:var(--text-muted); display:block; margin-bottom:0.4rem;">
-            Введите перевод вручную (русский или узбекский):
+            ${isUzMode ? 'Введите перевод на русский или английский:' : 'Введите перевод на русский или узбекский:'}
           </label>
           <input type="text" id="srsInput" class="input-text" autocomplete="off" autofocus 
                  placeholder="Введите перевод..." style="width:100%; box-sizing:border-box; margin-bottom:1rem;" />
@@ -936,16 +1001,17 @@ window.handleReviewSubmit = function(e) {
 
   const isRuMatch = matchAnswer(val, srsCurrentCard.ru);
   const isUzMatch = matchAnswer(val, srsCurrentCard.uz);
+  const isEnMatch = matchAnswer(val, srsCurrentCard.en);
 
   res.style.display = 'block';
-  if (isRuMatch || isUzMatch) {
+  if (isRuMatch || isUzMatch || isEnMatch) {
     res.style.background = 'rgba(16, 185, 129, 0.15)';
     res.style.color = '#10b981';
-    res.innerHTML = `<b>Верно!</b><br>RU: ${escapeHtml(srsCurrentCard.ru)}<br>UZ: ${escapeHtml(srsCurrentCard.uz)}`;
+    res.innerHTML = `<b>Верно!</b><br>EN: ${escapeHtml(srsCurrentCard.en)}<br>RU: ${escapeHtml(srsCurrentCard.ru)}<br>UZ: ${escapeHtml(toUzbek2026(srsCurrentCard.uz))}`;
   } else {
     res.style.background = 'rgba(239, 68, 68, 0.12)';
     res.style.color = '#ef4444';
-    res.innerHTML = `<b>Ошибка!</b><br>RU: <b>${escapeHtml(srsCurrentCard.ru)}</b><br>UZ: <b>${escapeHtml(srsCurrentCard.uz)}</b>`;
+    res.innerHTML = `<b>Ошибка!</b><br>EN: <b>${escapeHtml(srsCurrentCard.en)}</b><br>RU: <b>${escapeHtml(srsCurrentCard.ru)}</b><br>UZ: <b>${escapeHtml(toUzbek2026(srsCurrentCard.uz))}</b>`;
   }
 
   btn.innerText = 'Далее ▶';
@@ -965,7 +1031,7 @@ function renderEditor(container) {
       <div>
         <h2 style="margin:0 0 0.25rem 0;">✏️ Редактор словаря</h2>
         <p style="color:var(--text-muted); font-size:0.85rem; margin:0;">
-          Добавление терминов в персональный кэш приложения
+          Добавление новых терминов (узбекский автоматически адаптируется под стандарт 2026 г.)
         </p>
       </div>
 
@@ -973,15 +1039,15 @@ function renderEditor(container) {
         <form onsubmit="handleAddNewWord(event)">
           <div style="margin-bottom:0.75rem;">
             <label style="font-size:0.85rem; font-weight:600;">English *</label>
-            <input type="text" id="newWordEn" class="input-text" required placeholder="e.g. negotiation" style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
+            <input type="text" id="newWordEn" class="input-text" required placeholder="e.g. implementation" style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
           </div>
           <div style="margin-bottom:0.75rem;">
             <label style="font-size:0.85rem; font-weight:600;">Русский перевод *</label>
-            <input type="text" id="newWordRu" class="input-text" required placeholder="e.g. переговоры" style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
+            <input type="text" id="newWordRu" class="input-text" required placeholder="e.g. внедрение / реализация" style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
           </div>
           <div style="margin-bottom:0.75rem;">
-            <label style="font-size:0.85rem; font-weight:600;">O'zbekcha (2026: ö, ğ, ş, ç) *</label>
-            <input type="text" id="newWordUz" class="input-text" required placeholder="e.g. muzokaralar" style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
+            <label style="font-size:0.85rem; font-weight:600;">O'zbekcha *</label>
+            <input type="text" id="newWordUz" class="input-text" required placeholder="e.g. amalga oşiriş (2026)" style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
           </div>
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; margin-bottom:1.25rem;">
             <div>
@@ -997,7 +1063,7 @@ function renderEditor(container) {
             </div>
             <div>
               <label style="font-size:0.85rem; font-weight:600;">Категория</label>
-              <input type="text" id="newWordCat" class="input-text" placeholder="дипломатия..." style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
+              <input type="text" id="newWordCat" class="input-text" placeholder="наука, право..." style="width:100%; box-sizing:border-box; margin-top:0.25rem;" />
             </div>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%;">Сохранить слово ✓</button>
@@ -1011,7 +1077,7 @@ window.handleAddNewWord = function(e) {
   e.preventDefault();
   const en = document.getElementById('newWordEn').value.trim();
   const ru = document.getElementById('newWordRu').value.trim();
-  const uz = document.getElementById('newWordUz').value.trim();
+  const uz = toUzbek2026(document.getElementById('newWordUz').value.trim());
   const level = document.getElementById('newWordLevel').value;
   const category = document.getElementById('newWordCat').value.trim() || 'общее';
 
@@ -1032,10 +1098,8 @@ window.handleAddNewWord = function(e) {
   navigate('dictionary');
 };
 
-// --- 💾 ДАННЫЕ (DATA) — СИНХРОНИЗИРОВАННЫЙ БЛОК И ИМПОРТ JSON ---
+// --- 💾 ДАННЫЕ (DATA) — УМНЫЙ ЧИСТИЛЬЩИК И СКАЧИВАНИЕ DATA-WORDS.JS ---
 function renderData(container) {
-  const words = loadWords();
-
   container.innerHTML = `
     <div style="max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
       <h2>💾 Управление данными</h2>
@@ -1050,24 +1114,30 @@ function renderData(container) {
       </div>
 
       <div class="card" style="padding:1.25rem;">
-        <h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">Импорт и бэкап словаря (JSON / CSV)</h3>
+        <h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">Умный импорт (отсечение лишнего + 2026 UZ)</h3>
         <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">
-          Загрузите ваш существующий файл JSON (A1–B3/C2) или сохраните резервную копию:
+          Загрузите ваш файл JSON с хвостами (srs, progress) или CSV. Движок сам очистит мусор и переведёт узбекский на стандарт 2026 года:
         </p>
         <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-          <input type="file" id="jsonFileInput" accept=".json" style="display:none;" onchange="handleJSONImport(event)" />
-          <button class="btn btn-primary" onclick="document.getElementById('jsonFileInput').click()">
-            Загрузить JSON-файл 📥
+          <input type="file" id="smartJsonInput" accept=".json" style="display:none;" onchange="handleSmartJSONImport(event)" />
+          <input type="file" id="dataCsvInput" accept=".csv" style="display:none;" onchange="handleCSVImport(event)" />
+
+          <button class="btn btn-primary" onclick="document.getElementById('smartJsonInput').click()">
+            Загрузить JSON (любой формат) 📥
           </button>
-          <button class="btn" onclick="exportJSONBackup()">Скачать бэкап JSON 📤</button>
-          <button class="btn" onclick="exportWordsCSV()">Экспорт CSV</button>
+          <button class="btn" onclick="document.getElementById('dataCsvInput').click()">
+            Загрузить CSV 📥
+          </button>
+          <button class="btn" onclick="downloadCleanStarterJS()">
+            Скачать чистый data-words.js 📦
+          </button>
         </div>
       </div>
 
       <div class="card" style="padding:1.25rem; border-color:rgba(239, 68, 68, 0.4);">
         <h3 style="margin:0 0 0.5rem 0; color:#ef4444; font-size:1.1rem;">Сброс данных</h3>
         <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">
-          Сброс очистит прогресс курсов и вернет словарь к встроенному файлу data-words.js.
+          Сброс очистит LocalStorage и вернет стартовую базу.
         </p>
         <button class="btn" style="border-color:#ef4444; color:#ef4444;" onclick="resetAllProgress()">
           Сбросить локальные данные ⚠️
@@ -1077,17 +1147,36 @@ function renderData(container) {
   `;
 }
 
-// Загрузка пользовательского JSON-файла словаря (A1–B3 / C2)
-window.handleJSONImport = function(e) {
+// 7. ОБРАБОТЧИКИ ИМПОРТА И ГЕНЕРАТОР DATA-WORDS.JS
+
+// Умный парсинг любого JSON (чистит хвосты courseProgress, srs, id, favorite)
+window.handleSmartJSONImport = function(e) {
   const file = e.target.files && e.target.files[0];
   if (!file) return;
 
   const reader = new FileReader();
   reader.onload = function(evt) {
     try {
-      const imported = JSON.parse(evt.target.result);
-      if (!Array.isArray(imported)) {
-        alert('Ошибка: JSON файл должен содержать массив объектов слов.');
+      let rawData = JSON.parse(evt.target.result);
+      let wordList = [];
+
+      // Извлечение массива слов, если файл упакован в объект с хвостами
+      if (Array.isArray(rawData)) {
+        wordList = rawData;
+      } else if (rawData && Array.isArray(rawData.words)) {
+        wordList = rawData.words;
+      } else if (typeof rawData === 'object' && rawData !== null) {
+        // Поиск массива внутри свойств
+        for (const k of Object.keys(rawData)) {
+          if (Array.isArray(rawData[k])) {
+            wordList = rawData[k];
+            break;
+          }
+        }
+      }
+
+      if (!wordList || wordList.length === 0) {
+        alert('В JSON файле не найден массив слов.');
         return;
       }
 
@@ -1095,43 +1184,115 @@ window.handleJSONImport = function(e) {
       const map = new Map();
       existing.forEach(w => map.set(normalize(w.en), w));
 
-      let addedCount = 0;
-      imported.forEach(item => {
-        if (item.en && item.ru) {
+      let importedCount = 0;
+      wordList.forEach(item => {
+        if (item && item.en && (item.ru || item.uz)) {
           const key = normalize(item.en);
           map.set(key, {
-            en: item.en.trim(),
-            ru: (item.ru || '').trim(),
-            uz: (item.uz || item.uzb || '').trim(),
+            en: String(item.en).trim(),
+            ru: String(item.ru || '').trim(),
+            uz: toUzbek2026(String(item.uz || item.uzb || '')).trim(),
             level: (item.level || 'A1').toUpperCase().trim(),
             category: (item.category || 'общее').trim()
           });
-          addedCount++;
+          importedCount++;
         }
       });
 
       const updated = Array.from(map.values());
       saveWords(updated);
-      alert(`Успешно обработано! Всего слов в базе: ${updated.length} (добавлено/обновлено: ${addedCount}).`);
+      alert(`Готово! Обработано ${importedCount} слов без мусора и дублей. Всего в базе: ${updated.length}.`);
       navigate('dictionary');
     } catch (err) {
-      alert('Ошибка чтения JSON файла: ' + err.message);
+      alert('Ошибка при чтении JSON: ' + err.message);
     }
   };
   reader.readAsText(file);
 };
 
-window.exportJSONBackup = function() {
+// Импорт CSV с автоконвертацией 2026 года
+window.handleCSVImport = function(e) {
+  const file = e.target.files && e.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = function(evt) {
+    try {
+      const text = evt.target.result;
+      const lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
+      if (lines.length < 2) return;
+
+      const existing = loadWords();
+      const map = new Map();
+      existing.forEach(w => map.set(normalize(w.en), w));
+
+      let added = 0;
+      for (let i = 1; i < lines.length; i++) {
+        // Парсер CSV с поддержкой кавычек
+        const row = lines[i].match(/(".*?"|[^",\s]+)(?=\s*,|\s*$)/g) || lines[i].split(',');
+        if (row && row.length >= 3) {
+          const clean = row.map(c => c.replace(/^"|"$/g, '').trim());
+          const en = clean[0];
+          const ru = clean[1];
+          const uz = toUzbek2026(clean[2]);
+          const level = (clean[3] || 'A1').toUpperCase();
+          const category = clean[4] || 'общее';
+
+          if (en && ru) {
+            map.set(normalize(en), { en, ru, uz, level, category });
+            added++;
+          }
+        }
+      }
+
+      const updated = Array.from(map.values());
+      saveWords(updated);
+      alert(`CSV успешно импортирован! Добавлено/обновлено: ${added}. Всего: ${updated.length}.`);
+      navigate('dictionary');
+    } catch (err) {
+      alert('Ошибка импорта CSV: ' + err.message);
+    }
+  };
+  reader.readAsText(file);
+};
+
+// Скачивание готового файла data-words.js для вставки в репозиторий GitHub
+window.downloadCleanStarterJS = function() {
   const words = loadWords();
-  const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(words, null, 2));
+  const cleanArray = words.map(w => ({
+    en: w.en,
+    ru: w.ru,
+    uz: toUzbek2026(w.uz),
+    level: w.level || 'A1',
+    category: w.category || 'общее'
+  }));
+
+  const jsContent = `// data-words.js — Чистая академическая база Lingua Master (2026 Uzbek Reform)\n` +
+                    `window.LINGUA_STARTER_WORDS = ${JSON.stringify(cleanArray, null, 2)};\n`;
+
+  const blob = new Blob([jsContent], { type: 'text/javascript;charset=utf-8;' });
   const a = document.createElement('a');
-  a.href = dataStr;
-  a.download = `lingua_backup_${new Date().toISOString().slice(0, 10)}.json`;
+  a.href = URL.createObjectURL(blob);
+  a.download = 'data-words.js';
+  a.click();
+};
+
+window.exportWordsCSV = function() {
+  const words = loadWords();
+  let csv = 'en,ru,uz,level,category\n';
+  words.forEach(w => {
+    const row = [w.en, w.ru, toUzbek2026(w.uz), w.level, w.category].map(f => `"${String(f || '').replace(/"/g, '""')}"`);
+    csv += row.join(',') + '\n';
+  });
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `lingua_words_${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
 };
 
 window.resetAllProgress = function() {
-  if (!confirm('Вы точно хотите восстановить стартовый словарь и сбросить прогресс?')) return;
+  if (!confirm('Вы точно хотите сбросить прогресс и вернуться к исходному data-words.js?')) return;
   try {
     localStorage.removeItem('lingua-words-v1');
     localStorage.removeItem('lingua-lessons-mastery');
@@ -1143,9 +1304,7 @@ window.resetAllProgress = function() {
   }
 };
 
-// ==========================================
-// 7. СИНХРОНИЗИРОВАННЫЙ РОУТЕР
-// ==========================================
+// 8. РОУТЕР
 const routes = {
   home: renderHome,
   course: renderCourse,
@@ -1178,7 +1337,7 @@ function navigate(page) {
   syncHeaderControls();
 }
 
-// 8. СТАРТ
+// 9. СТАРТ
 document.addEventListener('DOMContentLoaded', () => {
   document.body.addEventListener('click', (e) => {
     const target = e.target.closest('button[data-page]');
