@@ -71,6 +71,7 @@ db.scenarioProgress ||= { en: {}, uz: {} };
 db.pronProgress ||= { en: 0, uz: 0 };
 
 let page = 'home', lang = 'en', situationIndex = 0, pronIndex = 0, activeLesson = null;
+let page = 'home', lang = 'en', situationIndex = 0, pronIndex = 0, activeLesson = null, fcIndex = 0, fcFlipped = false, fcLevel = 'ALL';
 let filterLevel = 'ALL', filterCategory = 'ALL', filterFav = false;
 let quizState = { current: null, options: [], score: 0, total: 0, answered: false };
 
@@ -365,6 +366,80 @@ function review() {
   `;
 }
 
+function flashcards() {
+  let words = db.words;
+  if (fcLevel !== 'ALL') {
+    words = words.filter(w => w.level === fcLevel);
+  }
+  if (!words.length) {
+    return `
+      <section class="flashcards-container">
+        <h2>🎴 Флип-карточки</h2>
+        <div class="card" style="text-align:center;padding:24px;margin-top:12px">
+          <p>Нет слов для выбранного уровня.</p>
+          <select id="fcLevelSelect" style="margin-top:10px">
+            ${['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(l => `<option value="${l}" ${fcLevel === l ? 'selected':''}>Уровень: ${l}</option>`).join('')}
+          </select>
+        </div>
+      </section>
+    `;
+  }
+  if (fcIndex >= words.length) fcIndex = 0;
+  if (fcIndex < 0) fcIndex = words.length - 1;
+  let w = words[fcIndex];
+  let targetWord = w[lang] || w.en;
+  let otherLang = lang === 'en' ? 'uz' : 'en';
+  let otherText = w[otherLang] || '';
+
+  return `
+    <section class="flashcards-container">
+      <div class="flashcards-header">
+        <select id="fcLevelSelect" style="font-size:0.85rem;padding:4px 8px;border-radius:6px">
+          ${['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(l => `<option value="${l}" ${fcLevel === l ? 'selected':''}>Уровень: ${l}</option>`).join('')}
+        </select>
+        <span id="fc-counter">${fcIndex + 1} / ${words.length}</span>
+        <button class="fc-audio-btn" id="fc-sound" title="Озвучить">🔊</button>
+      </div>
+
+      <div class="flashcard-wrapper" id="fc-card-trigger">
+        <div class="flashcard-inner ${fcFlipped ? 'flipped' : ''}" id="fc-card-inner">
+          <!-- Лицевая сторона (Изучаемый язык: EN или UZ) -->
+          <div class="flashcard-face flashcard-front">
+            <div class="flashcard-badge-row">
+              <span class="category-tag">${safe(w.category || 'Общее')}</span>
+              <span class="level-badge ${(w.level || 'a1').toLowerCase()}">${w.level || 'A1'}</span>
+            </div>
+            <div class="flashcard-content">
+              <div class="flashcard-term">${safe(targetWord)}</div>
+              <div class="flashcard-hint">Нажмите для перевода ↻</div>
+            </div>
+            <div class="flashcard-hint">${lang === 'en' ? 'English' : 'O‘zbek tili'}</div>
+          </div>
+
+          <!-- Обратная сторона (Русский + альтернативный язык) -->
+          <div class="flashcard-face flashcard-back">
+            <div class="flashcard-badge-row">
+              <span class="category-tag">ПЕРЕВОД / TARJIMA</span>
+              <span class="level-badge ${(w.level || 'a1').toLowerCase()}">${w.level || 'A1'}</span>
+            </div>
+            <div class="flashcard-content">
+              <div class="flashcard-translation-ru">${safe(w.ru)}</div>
+              <div class="flashcard-translation-uz">${safe(otherText)}</div>
+            </div>
+            <div class="flashcard-hint">${lang === 'en' ? 'Русский / O‘zbek (2026)' : 'Русский / English'}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flashcards-controls">
+        <button class="flashcards-btn" id="fc-prev">← Назад</button>
+        <button class="flashcards-btn" id="fc-shuffle" title="Случайная карточка">🔀</button>
+        <button class="flashcards-btn primary" id="fc-next">Вперёд →</button>
+      </div>
+    </section>
+  `;
+}
+
 function dictionary() {
   const categories = ['ALL', ...new Set(db.words.map(w => w.category || 'Общее'))];
   const levels = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -494,7 +569,7 @@ function data() {
 
 /* ================= 5. ДИСПЕТЧЕР СОБЫТИЙ ================= */
 function render() {
-  const routes = { home, course, situations, pronunciation, dictionary, review, quiz, editor, data };
+  const routes = { home, course, situations, pronunciation, flashcards, dictionary, review, quiz, editor, data };
   view.innerHTML = (routes[page] || routes.home)();
 
   // Логика активного урока в Курсе
@@ -620,6 +695,79 @@ function render() {
       $('#checkSrs').onclick = doCheckSrs;
       $('#srsInput').onkeydown = e => { if (e.key === 'Enter') doCheckSrs(); };
       $('#reveal').onclick = () => showAnswer();
+    }
+  }
+
+  // Логика Флип-карточек
+  if (page === 'flashcards') {
+    let words = db.words;
+    if (fcLevel !== 'ALL') words = words.filter(w => w.level === fcLevel);
+    let w = words[fcIndex];
+
+    // Клик по карточке — плавный 3D-переворот без перерисовки страницы
+    const trigger = $('#fc-card-trigger');
+    if (trigger) {
+      trigger.onclick = () => {
+        fcFlipped = !fcFlipped;
+        $('#fc-card-inner').classList.toggle('flipped', fcFlipped);
+        playFx('click');
+      };
+    }
+
+    // Озвучка текущего слова
+    const soundBtn = $('#fc-sound');
+    if (soundBtn && w) {
+      soundBtn.onclick = (e) => {
+        e.stopPropagation();
+        speak(w[lang] || w.en, lang);
+      };
+    }
+
+    // Кнопка Назад
+    const prevBtn = $('#fc-prev');
+    if (prevBtn && words.length) {
+      prevBtn.onclick = () => {
+        fcFlipped = false;
+        fcIndex = (fcIndex - 1 + words.length) % words.length;
+        render();
+      };
+    }
+
+    // Кнопка Вперёд
+    const nextBtn = $('#fc-next');
+    if (nextBtn && words.length) {
+      nextBtn.onclick = () => {
+        fcFlipped = false;
+        fcIndex = (fcIndex + 1) % words.length;
+        render();
+      };
+    }
+
+    // Кнопка Перемешать (случайная карточка)
+    const shuffleBtn = $('#fc-shuffle');
+    if (shuffleBtn && words.length) {
+      shuffleBtn.onclick = () => {
+        fcFlipped = false;
+        if (words.length > 1) {
+          let nextIdx;
+          do {
+            nextIdx = Math.floor(Math.random() * words.length);
+          } while (nextIdx === fcIndex);
+          fcIndex = nextIdx;
+        }
+        render();
+      };
+    }
+
+    // Фильтр по уровням (A1-C2)
+    const levelSelect = $('#fcLevelSelect');
+    if (levelSelect) {
+      levelSelect.onchange = (e) => {
+        fcLevel = e.target.value;
+        fcIndex = 0;
+        fcFlipped = false;
+        render();
+      };
     }
   }
 
