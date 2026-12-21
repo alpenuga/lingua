@@ -678,148 +678,246 @@ window.speakFcCurrent = function(e, text, lang) {
   speak(text, lang);
 };
 
-// --- 🎭 ДИАЛОГИ (SITUATIONS) — ПОЛНАЯ ПОДДЕРЖКА EN И UZ ---
-function renderSituations(container) {
-  const rawSituations = window.LINGUA_SITUATIONS || [];
-  const situations = Array.isArray(rawSituations) ? rawSituations : [];
-  const isUzMode = currentTargetLang === 'uz';
+// ===========================================
+// МОДУЛЬ: ДИАЛОГИ И СИТУАЦИИ (SITUATIONS)
+// ===========================================
 
-  if (currentSituationId !== null) {
-    const sit = situations.find(s => String(s.id) === String(currentSituationId));
-    if (sit) {
-      renderActiveDialogue(container, sit);
-      return;
-    } else {
-      currentSituationId = null;
+let currentSitFilter = 'all';
+let currentSitId = null;
+let sitTranslationsVisible = false;
+let sitLineLangOverrides = {};
+
+function renderSituations() {
+  const view = document.getElementById('view');
+  if (!view) return;
+
+  const sits = typeof SITUATIONS_DATA !== 'undefined' ? SITUATIONS_DATA : [];
+  const levels = ['all', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+  const filtered = currentSitFilter === 'all' 
+    ? sits 
+    : sits.filter(s => (s.level || 'A1').toUpperCase() === currentSitFilter.toUpperCase());
+
+  view.innerHTML = `
+    <div class="view-header" style="margin-bottom:14px;">
+      <h2 style="margin:0 0 4px 0; font-size:1.4rem;">🎭 Диалоги и ситуации</h2>
+      <p style="margin:0; opacity:0.8; font-size:0.9rem;">
+        Живое общение и разговорная речь (A1–C2)
+      </p>
+    </div>
+
+    <!-- Фильтры по уровням -->
+    <div style="display:flex; gap:6px; overflow-x:auto; padding:4px 2px 12px 2px; margin-bottom:12px; scrollbar-width:none;">
+      ${levels.map(lvl => `
+        <button class="btn btn-sm ${currentSitFilter === lvl ? 'btn-primary' : 'btn-outline'}" 
+                onclick="filterSituations('${lvl}')" 
+                style="white-space:nowrap; border-radius:18px; padding:5px 14px; font-weight:600;">
+          ${lvl === 'all' ? 'Все уровни' : lvl}
+        </button>
+      `).join('')}
+    </div>
+
+    <!-- Список ситуаций -->
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      ${filtered.length === 0 ? `
+        <div class="card text-center" style="padding:32px 16px;">
+          <p style="margin:0; opacity:0.7;">В этой категории пока нет диалогов.</p>
+        </div>
+      ` : filtered.map(sit => {
+        const titleText = (sit.title && typeof sit.title === 'object')
+          ? (sit.title.ru || sit.title.uz || sit.title.en)
+          : (sit.title || 'Ситуация');
+
+        const linesCount = (sit.dialog || sit.lines || []).length;
+
+        return `
+          <div class="card" style="padding:16px; border-radius:14px; display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge" style="background:#2563eb; color:#fff; font-weight:700; padding:3px 10px; border-radius:8px; font-size:0.75rem;">
+                ${sit.level || 'A1'}
+              </span>
+              <span style="font-size:0.8rem; opacity:0.65;">
+                ${linesCount} ${linesCount === 1 ? 'реплика' : (linesCount < 5 ? 'реплики' : 'реплик')}
+              </span>
+            </div>
+            
+            <div style="font-weight:600; font-size:1.05rem; line-height:1.35;">
+              ${escapeHtml(toUzbek2026(titleText))}
+            </div>
+
+            <button class="btn btn-primary" onclick="openSituation('${sit.id}')" 
+                    style="width:100%; border-radius:10px; padding:10px; font-weight:600; margin-top:4px;">
+              Открыть диалог ▶
+            </button>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+function filterSituations(lvl) {
+  currentSitFilter = lvl;
+  renderSituations();
+}
+
+function openSituation(id) {
+  currentSitId = id;
+  sitTranslationsVisible = false;
+  sitLineLangOverrides = {};
+  renderSituationDetail(id);
+}
+
+function renderSituationDetail(id) {
+  const view = document.getElementById('view');
+  if (!view) return;
+
+  const sits = typeof SITUATIONS_DATA !== 'undefined' ? SITUATIONS_DATA : [];
+  const sit = sits.find(s => s.id === id);
+
+  if (!sit) {
+    view.innerHTML = `
+      <div class="card text-center" style="padding:24px;">
+        <p>Диалог не найден.</p>
+        <button class="btn btn-primary" onclick="renderSituations()">← Все ситуации</button>
+      </div>
+    `;
+    return;
+  }
+
+  const lines = sit.dialog || sit.lines || [];
+  const isUzTarget = currentTargetLang === 'uz';
+
+  view.innerHTML = `
+    <!-- Кнопки управления строго на русском языке -->
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px;">
+      <button class="btn btn-primary" onclick="renderSituations()" 
+              style="padding:8px 14px; border-radius:10px; font-weight:600; font-size:0.9rem;">
+        ← Все ситуации
+      </button>
+      <div style="display:flex; gap:6px; align-items:center;">
+        <span class="badge" style="background:#2563eb; color:#fff; font-weight:700; padding:4px 10px; border-radius:8px; font-size:0.8rem;">
+          ${sit.level || 'A1'}
+        </span>
+        <span class="badge" style="background:rgba(255,255,255,0.08); padding:4px 8px; border-radius:8px; font-size:0.75rem; opacity:0.8;">
+          ${sit.id} · ${lines.length} реплик
+        </span>
+      </div>
+    </div>
+
+    <!-- Кнопка перевода -->
+    <div style="margin-bottom:16px;">
+      <button class="btn btn-primary" onclick="toggleSitTranslations()" 
+              style="width:100%; border-radius:10px; padding:9px 14px; font-size:0.9rem; font-weight:600;">
+        ${sitTranslationsVisible ? 'Скрыть перевод 🙈' : 'Показать перевод 👁️'}
+      </button>
+    </div>
+
+    <!-- Сообщения чата -->
+    <div style="display:flex; flex-direction:column; gap:14px; margin-bottom:30px;">
+      ${lines.map((line, idx) => {
+        const isUser = line.speaker === 'You' || line.speaker === 'Anna' || line.isUser;
+        
+        const uzText = toUzbek2026(line.uz || line.textUz || line.uzbek || '');
+        const enText = line.en || line.textEn || line.text || '';
+        const ruText = line.ru || line.translation || line.textRu || '';
+
+        const activeLang = sitLineLangOverrides[idx] || (isUzTarget ? 'uz' : 'en');
+
+        // Защита от пустого баббла: если узбекского нет, показать английский
+        let mainDisplayText = '';
+        if (activeLang === 'uz') {
+          mainDisplayText = uzText || enText || ruText || '...';
+        } else {
+          mainDisplayText = enText || uzText || ruText || '...';
+        }
+
+        return `
+          <div style="display:flex; flex-direction:column; align-items:${isUser ? 'flex-end' : 'flex-start'};">
+            <span style="font-size:0.75rem; opacity:0.65; margin-bottom:3px; padding:0 4px;">
+              ${escapeHtml(line.speaker || (isUser ? 'You' : 'Speaker'))}
+            </span>
+
+            <div style="
+              max-width:85%;
+              background:${isUser ? '#1e3a8a' : '#1e293b'};
+              border:${isUser ? '1px solid #3b82f6' : '1px solid rgba(255,255,255,0.1)'};
+              color:#ffffff;
+              padding:12px 14px;
+              border-radius:${isUser ? '16px 16px 2px 16px' : '16px 16px 16px 2px'};
+              font-size:0.98rem;
+              line-height:1.45;
+              word-break:break-word;
+              box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            ">
+              <div id="sit-bubble-text-${idx}" style="font-weight:500;">
+                ${escapeHtml(mainDisplayText)}
+              </div>
+
+              <!-- Перевод -->
+              <div id="sit-trans-${idx}" style="
+                display:${sitTranslationsVisible ? 'block' : 'none'}; 
+                margin-top:8px; 
+                padding-top:8px; 
+                border-top:1px solid rgba(255,255,255,0.15); 
+                font-size:0.85rem; 
+                line-height:1.35; 
+                opacity:0.9;
+              ">
+                ${ruText ? `<div style="color:#93c5fd;">🇷🇺 ${escapeHtml(ruText)}</div>` : ''}
+                ${(activeLang === 'uz' && enText) ? `<div style="opacity:0.8; margin-top:3px;">🇬🇧 ${escapeHtml(enText)}</div>` : ''}
+                ${(activeLang === 'en' && uzText) ? `<div style="opacity:0.8; margin-top:3px;">🇺🇿 ${escapeHtml(uzText)}</div>` : ''}
+              </div>
+            </div>
+
+            <!-- Кнопки озвучки и переключения -->
+            <div style="display:flex; gap:6px; margin-top:5px; padding:0 2px;">
+              <button class="btn btn-sm ${activeLang === 'uz' ? 'btn-primary' : 'btn-outline'}" 
+                      onclick="switchLineLanguage(${idx}, 'uz')"
+                      style="padding:3px 9px; font-size:0.75rem; border-radius:8px;">
+                ${activeLang === 'uz' ? '🔊 UZ' : 'UZ'}
+              </button>
+              <button class="btn btn-sm ${activeLang === 'en' ? 'btn-primary' : 'btn-outline'}" 
+                      onclick="switchLineLanguage(${idx}, 'en')"
+                      style="padding:3px 9px; font-size:0.75rem; border-radius:8px;">
+                ${activeLang === 'en' ? '🔊 EN' : 'EN'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+function toggleSitTranslations() {
+  sitTranslationsVisible = !sitTranslationsVisible;
+  if (currentSitId) {
+    renderSituationDetail(currentSitId);
+  }
+}
+
+function switchLineLanguage(lineIdx, lang) {
+  sitLineLangOverrides[lineIdx] = lang;
+  
+  const sits = typeof SITUATIONS_DATA !== 'undefined' ? SITUATIONS_DATA : [];
+  const sit = sits.find(s => s.id === currentSitId);
+  if (sit) {
+    const lines = sit.dialog || sit.lines || [];
+    const line = lines[lineIdx];
+    if (line) {
+      const textToSpeak = lang === 'uz' 
+        ? toUzbek2026(line.uz || line.textUz || line.uzbek || '') 
+        : (line.en || line.textEn || line.text || '');
+      
+      if (textToSpeak) {
+        speakText(textToSpeak, lang === 'uz' ? 'uz-UZ' : 'en-US');
+      }
     }
   }
 
-  container.innerHTML = `
-    <div style="max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
-      <div>
-        <h2 style="margin:0 0 0.25rem 0;">🎭 Диалоги и ситуации</h2>
-        <p style="margin:0; font-size:0.88rem; color:var(--text-muted);">
-          ${isUzMode ? 'Jonli muloqot va nutqiy vaziyatlar (A1–C2)' : 'Речевые сценарии по уровням от A1 до C2'}
-        </p>
-      </div>
-
-      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:1rem;">
-        ${situations.length === 0 ? `
-          <div class="card" style="text-align:center; padding:2rem; grid-column:1/-1;">
-            Диалоги загружаются...
-          </div>
-        ` : situations.map(s => {
-          const titleRu = s.title?.ru || s.titleRu || s.title || s.id;
-          const titleUz = toUzbek2026(s.title?.uz || s.titleUz || '');
-          const contextRu = s.context?.ru || s.contextRu || s.context || '';
-          return `
-            <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; padding:1.25rem;">
-              <div>
-                <span class="lesson-badge">${escapeHtml(s.level || 'A1')}</span>
-                <h3 style="margin:0.5rem 0 0.2rem 0; font-size:1.1rem;">
-                  ${isUzMode ? escapeHtml(titleUz) : escapeHtml(titleRu)}
-                </h3>
-                <div style="font-size:0.82rem; color:var(--text-muted); font-style:italic;">
-                  ${isUzMode ? escapeHtml(titleRu) : escapeHtml(titleUz)}
-                </div>
-                <p style="font-size:0.85rem; margin:0.6rem 0; line-height:1.4;">${escapeHtml(contextRu)}</p>
-              </div>
-              <button class="btn btn-primary" style="margin-top:0.75rem;" onclick="openSituation('${s.id}')">
-                ${isUzMode ? 'Muloqotni oçış ▶' : 'Открыть диалог ▶'}
-              </button>
-            </div>
-          `;
-        }).join('')}
-      </div>
-    </div>
-  `;
+  renderSituationDetail(currentSitId);
 }
-
-window.openSituation = function(id) {
-  currentSituationId = id;
-  showDialogueTranslation = false;
-  renderSituations(document.getElementById('view'));
-};
-
-function renderActiveDialogue(container, sit) {
-  const lines = sit.dialogue || sit.lines || sit.phrases || sit.conversation || [];
-  const isUzMode = currentTargetLang === 'uz';
-
-  const titleMain = isUzMode ? toUzbek2026(sit.title?.uz || sit.titleUz || '') : (sit.title?.ru || sit.titleRu || sit.id);
-  const titleSub = isUzMode ? (sit.title?.ru || sit.titleRu || '') : toUzbek2026(sit.title?.uz || sit.titleUz || '');
-
-  container.innerHTML = `
-    <div style="max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:1rem;">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-        <button class="btn" onclick="currentSituationId = null; renderSituations(document.getElementById('view'));">
-          ← ${isUzMode ? 'Vaziyatlar röyxati' : 'Все ситуации'}
-        </button>
-        <div>
-          <span class="lesson-badge">${escapeHtml(sit.level || 'A1')}</span>
-          <b style="margin-left:0.4rem;">${escapeHtml(titleMain)}</b>
-          <span style="font-size:0.8rem; color:var(--text-muted); margin-left:0.3rem;">(${escapeHtml(titleSub)})</span>
-        </div>
-        <button class="btn" onclick="toggleDialogueTrans()">
-          ${showDialogueTranslation ? 'Скрыть перевод 👁️' : 'Показать перевод 👁️'}
-        </button>
-      </div>
-
-      <div class="card" style="padding:1.25rem; display:flex; flex-direction:column; gap:0.85rem;">
-        ${lines.length === 0 ? '<div style="text-align:center;">Реплики готовятся к публикации.</div>' : ''}
-        ${lines.map((msg, idx) => {
-          const isRight = msg.side === 'right' || (!msg.side && idx % 2 === 1);
-          const speaker = msg.speaker || (isRight ? (isUzMode ? 'Siz' : 'Вы') : (isUzMode ? 'Suhbatdoş' : 'Собеседник'));
-
-          const enText = msg.en || msg.text || '';
-          const ruText = msg.ru || msg.translation || '';
-          const uzText = toUzbek2026(msg.uz || msg.translation_uz || '');
-
-          // Если в шапке UZ — в баббле крупно узбекский текст. Если EN — английский текст.
-          const bubbleText = isUzMode ? uzText : enText;
-          const bubbleAudioLang = isUzMode ? 'uz-UZ' : 'en-US';
-
-          return `
-            <div style="display:flex; flex-direction:column; align-items:${isRight ? 'flex-end' : 'flex-start'}; width:100%;">
-              <div style="font-size:0.75rem; font-weight:700; color:var(--text-muted); margin-bottom:0.15rem;">
-                ${escapeHtml(speaker)}
-              </div>
-              <div style="max-width:88%; padding:0.75rem 0.95rem; border-radius:0.75rem; 
-                          background:${isRight ? 'var(--panel-subtle)' : 'var(--panel)'}; 
-                          border:1px solid ${isRight ? 'var(--accent)' : 'var(--border)'};">
-                <div style="font-size:1rem; font-weight:600; line-height:1.4;">
-                  ${escapeHtml(bubbleText)}
-                </div>
-
-                ${showDialogueTranslation ? `
-                  <div style="font-size:0.82rem; color:var(--text-muted); margin-top:0.4rem; border-top:1px dashed var(--border); padding-top:0.4rem; line-height:1.35;">
-                    <div><b>RU:</b> ${escapeHtml(ruText)}</div>
-                    <div><b>${isUzMode ? 'EN' : 'UZ'}:</b> ${escapeHtml(isUzMode ? enText : uzText)}</div>
-                  </div>
-                ` : ''}
-              </div>
-
-              <div style="display:flex; gap:0.3rem; margin-top:0.25rem;">
-                <button class="btn" style="padding:0.15rem 0.45rem; font-size:0.75rem;" 
-                        onclick="speak('${escapeHtml(bubbleText.replace(/'/g, "\\'"))}', '${bubbleAudioLang}')">
-                  🔊 ${isUzMode ? 'UZ' : 'EN'}
-                </button>
-                <button class="btn" style="padding:0.15rem 0.45rem; font-size:0.75rem; color:var(--text-muted);" 
-                        onclick="speak('${escapeHtml((isUzMode ? enText : uzText).replace(/'/g, "\\'"))}', '${isUzMode ? 'en-US' : 'uz-UZ'}')">
-                  ${isUzMode ? 'EN' : 'UZ'}
-                </button>
-              </div>
-            </div>
-          `;
-        }).join('')}
-      </div>
-    </div>
-  `;
-}
-
-window.toggleDialogueTrans = function() {
-  showDialogueTranslation = !showDialogueTranslation;
-  renderSituations(document.getElementById('view'));
-};
 
 // --- 🎙️ РЕЧЬ (PRONUNCIATION) ---
 function renderPronunciation(container) {
