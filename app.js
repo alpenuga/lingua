@@ -75,7 +75,6 @@ db.srs ||= { en: {}, uz: {} };
 db.scenarioProgress ||= { en: {}, uz: {} };
 db.pronProgress ||= { en: 0, uz: 0 };
 
-let page = 'home', lang = 'en', situationIndex = 0, pronIndex = 0, activeLesson = null;
 let page = 'home', lang = 'en', situationIndex = 0, pronIndex = 0, activeLesson = null, fcIndex = 0, fcFlipped = false, fcLevel = 'ALL';
 let filterLevel = 'ALL', filterCategory = 'ALL', filterFav = false;
 let quizState = { current: null, options: [], score: 0, total: 0, answered: false };
