@@ -1,5 +1,10 @@
 'use strict';
 
+// Включение сохранённой темы при старте
+try {
+  document.documentElement.dataset.theme = localStorage.getItem('lingua-theme') || 'auto';
+} catch (e) {}
+
 const $ = s => document.querySelector(s);
 const view = $('#view');
 const scenarios = window.LINGUA_SITUATIONS || [];
