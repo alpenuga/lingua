@@ -1,5 +1,6 @@
 'use strict';
 
+// data-words.js — Базовый академический словарь Lingua Master (Латиница 2026 года)
 window.LINGUA_STARTER_WORDS = [
   // ===== УРОВЕНЬ A1 - A2 (База) =====
   { en: 'water', ru: 'вода', uz: 'suv', level: 'A1', category: 'Быт' },
@@ -22,14 +23,14 @@ window.LINGUA_STARTER_WORDS = [
   { en: 'pivotal', ru: 'ключевой / поворотный', uz: 'hal qiluvçi / buriliş yasovçi', level: 'C1', category: 'Аналитика' },
 
   // ===== УРОВЕНЬ C2 (Мастерство носителя языка) =====
-  { en: 'serendipity', ru: 'счастливая случайность / интуитивная прозорливость', uz: 'kutilmagan qutlug‘ tasodif', level: 'C2', category: 'Идиомы и философия' },
+  { en: 'serendipity', ru: 'счастливая случайность / интуитивная прозорливость', uz: 'kutilmagan qutluğ tasodif', level: 'C2', category: 'Идиомы и философия' },
   { en: 'quintessential', ru: 'наиболее типичный / квинтэссенция', uz: 'eng xarakterli / asil namuna', level: 'C2', category: 'Философия' },
   { en: 'juxtaposition', ru: 'сопоставление контрастов', uz: 'qarama-qarşi qöyib qiyoslaş', level: 'C2', category: 'Искусство и литература' },
   { en: 'equivocal', ru: 'двусмысленный / допускающий двоякое толкование', uz: 'ikkiyozlama / noaniq', level: 'C2', category: 'Дипломатия' },
   { en: 'perfunctory', ru: 'поверхностный / сделанный лишь для галочки', uz: 'yuzaki / xöjakörsinga qilingan', level: 'C2', category: 'Общение' },
-  { en: 'ineffable', ru: 'невыразимый словами', uz: 'til bilan ta’riflab bölmas', level: 'C2', category: 'Искусство и литература' },
-  { en: 'to exacerbate', ru: 'обострять / усугублять (кризис, конфликт)', uz: 'yanada vaqşatliroq/og‘irroq qilmoq', level: 'C2', category: 'Дипломатия' },
+  { en: 'ineffable', ru: 'невыразимый словами', uz: 'til bilan tasvirlab bölmas', level: 'C2', category: 'Искусство и литература' },
+  { en: 'to exacerbate', ru: 'обострять / усугублять (кризис, конфликт)', uz: 'yanada vahşatliroq / oğirroq qilmoq', level: 'C2', category: 'Дипломатия' },
   { en: 'obsequious', ru: 'подобострастный / раболепный', uz: 'xuşomadgöy / laganbardor', level: 'C2', category: 'Психология' },
   { en: 'a blessing in disguise', ru: 'нет худа без добра (идиома)', uz: 'har yomonlikning bir yaxşiligi bor', level: 'C2', category: 'Идиомы и философия' },
-  { en: 'to beat around the bush', ru: 'ходить вокруг да около (идиома)', uz: 'gapni aylantirib chaynash', level: 'C2', category: 'Идиомы и философия' }
-].map((w, i) => ({ id: 'lex-' + i, favorite: false, ...w }));
+  { en: 'to beat around the bush', ru: 'ходить вокруг да около (идиома)', uz: 'gapni aylantirib çaynaş', level: 'C2', category: 'Идиомы и философия' }
+];
