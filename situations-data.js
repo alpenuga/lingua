@@ -1,9 +1,9 @@
 // situations-data.js — Диалоги и ситуации Lingua Master (A1–C2)
-// Полная база: 22 практические и академические ситуации
+// Полная академическая программа: ровно 24 ситуации (по 4 на каждый уровень)
 // Стандарт узбекской латиницы 2026 года (ö, ğ, ş, ç) + EN + RU
 window.SITUATIONS_DATA = [
   // ==========================================
-  // УРОВЕНЬ A1 (ELEMENTARY)
+  // УРОВЕНЬ A1 (ELEMENTARY) — 4 ДИАЛОГА
   // ==========================================
   {
     id: "en-a1-1",
@@ -159,7 +159,7 @@ window.SITUATIONS_DATA = [
   },
 
   // ==========================================
-  // УРОВЕНЬ A2 (PRE-INTERMEDIATE)
+  // УРОВЕНЬ A2 (PRE-INTERMEDIATE) — 4 ДИАЛОГА
   // ==========================================
   {
     id: "en-a2-1",
@@ -303,7 +303,7 @@ window.SITUATIONS_DATA = [
   },
 
   // ==========================================
-  // УРОВЕНЬ B1 (INTERMEDIATE)
+  // УРОВЕНЬ B1 (INTERMEDIATE) — 4 ДИАЛОГА
   // ==========================================
   {
     id: "en-b1-1",
@@ -447,7 +447,7 @@ window.SITUATIONS_DATA = [
   },
 
   // ==========================================
-  // УРОВЕНЬ B2 (UPPER-INTERMEDIATE)
+  // УРОВЕНЬ B2 (UPPER-INTERMEDIATE) — 4 ДИАЛОГА
   // ==========================================
   {
     id: "en-b2-1",
@@ -554,9 +554,44 @@ window.SITUATIONS_DATA = [
       }
     ]
   },
+  {
+    id: "en-b2-4",
+    level: "B2",
+    title: {
+      ru: "Кризисный PR и пресс-релиз",
+      uz: "Inqirozli PR va matbuot xabarnomasi",
+      en: "Crisis PR & Media Briefing"
+    },
+    dialog: [
+      {
+        speaker: "PR Director",
+        en: "A false rumor regarding product safety is circulating across social media platforms.",
+        uz: "Ijtimoiy tarmoqlarda mahsulot xavfsizligi haqida asossiz miş-mişlar tarqalmoqda.",
+        ru: "В социальных сетях циркулирует ложный слух о безопасности продукта."
+      },
+      {
+        speaker: "You",
+        en: "We must issue a transparent press statement accompanied by independent laboratory verification.",
+        uz: "Biz mustaqil laboratoriya xulosasi ilova qilingan şaffof matbuot bayonotini çiqarişimiz lozim.",
+        ru: "Мы должны выпустить открытое заявление для прессы с подтверждением независимой лаборатории."
+      },
+      {
+        speaker: "PR Director",
+        en: "Agreed. Prompt transparency is the only way to mitigate reputational damage.",
+        uz: "Kelişdik. Tezkor şaffoflik obröga yetkaziladigan zararni kamaytirişning yagona yöli.",
+        ru: "Согласен. Быстрая прозрачность — единственный способ минимизировать репутационный ущерб."
+      },
+      {
+        speaker: "You",
+        en: "I will draft the statement immediately and schedule a press briefing for tomorrow morning.",
+        uz: "Men bayonot loyihasini darhol tayyorlayman va ertaga ertalabga matbuot brifingini rejalashtiraman.",
+        ru: "Я немедленно подготовлю проект заявления и назначу пресс-брифинг на завтрашнее утро."
+      }
+    ]
+  },
 
   // ==========================================
-  // УРОВЕНЬ C1 (ADVANCED)
+  // УРОВЕНЬ C1 (ADVANCED) — 4 ДИАЛОГА
   // ==========================================
   {
     id: "en-c1-1",
@@ -663,9 +698,44 @@ window.SITUATIONS_DATA = [
       }
     ]
   },
+  {
+    id: "en-c1-4",
+    level: "C1",
+    title: {
+      ru: "Экологическая политика и декарбонизация",
+      uz: "Iqlim siyosati va uglerod neytralligi",
+      en: "Climate Policy & Decarbonisation"
+    },
+    dialog: [
+      {
+        speaker: "Policy Advisor",
+        en: "Transitioning toward carbon neutrality requires substantial restructuring of industrial subsidies.",
+        uz: "Uglerod neytralligiga ötiş sanoat subsidiyalarini tubdan qayta körishni talab qiladi.",
+        ru: "Переход к углеродной нейтральности требует существенной реструктуризации промышленных субсидий."
+      },
+      {
+        speaker: "You",
+        en: "Moreover, a fiscal carbon tax mechanism must be instituted to disincentivize fossil fuel reliance.",
+        uz: "Bundan taşqari, qazilma yoqilğiga boğliqlikni kamaytiriş uçun fiskal uglerod solig'i mexanizmi joriy etilişi şart.",
+        ru: "Более того, необходимо ввести фискальный налог на выбросы углерода, чтобы снизить зависимость от ископаемого топлива."
+      },
+      {
+        speaker: "Policy Advisor",
+        en: "How can we safeguard low-income demographics from disproportionate energy tariff inflation?",
+        uz: "Kam ta'minlangan aholi qatlamini energiya narxlarining keskin ösişidan qanday himoya qila olamiz?",
+        ru: "Как мы можем защитить малоимущие слои населения от непропорционального роста тарифов на электроэнергию?"
+      },
+      {
+        speaker: "You",
+        en: "Revenue generated from emissions trading should be directly channeled into targeted social rebates.",
+        uz: "Emissiya savdosidan olingan daromadlar töğridan-töğri maqsadli ijtimoiy yordamga yönaltirilişi lozim.",
+        ru: "Доходы от торговли квотами на выбросы должны напрямую направляться на адресные социальные субсидии."
+      }
+    ]
+  },
 
   // ==========================================
-  // УРОВЕНЬ C2 (MASTERY)
+  // УРОВЕНЬ C2 (MASTERY) — 4 ДИАЛОГА
   // ==========================================
   {
     id: "en-c2-1",
@@ -757,6 +827,41 @@ window.SITUATIONS_DATA = [
         en: "Emergency prerogatives are strictly contextual and cannot abrogate fundamental constitutional immunities.",
         uz: "Favqulodda vakolatlar vaqtinchalik xarakterga ega bölib, asosiy konstitutsiyaviy kafolatlarni bekor qila olmaydi.",
         ru: "Чрезвычайные прерогативы строго контекстуальны и не могут отменять фундаментальные конституционные гарантии."
+      }
+    ]
+  },
+  {
+    id: "en-c2-4",
+    level: "C2",
+    title: {
+      ru: "Эпистемология и природа познания",
+      uz: "Gnoseologiya va ong falsafasi",
+      en: "Epistemology & Cognitive Philosophy"
+    },
+    dialog: [
+      {
+        speaker: "Philosopher",
+        en: "Can synthetic neural architectures ever transcend functional simulation to manifest genuine qualia?",
+        uz: "Sun'iy neyron arxitekturalari şunçaki funksional simulyatsiyadan ötib, haqiqiy subyektiv hissiyotni namoyon qila oladimi?",
+        ru: "Способны ли искусственные нейросети когда-либо преодолеть уровень функциональной симуляции и обрести подлинные квалиа?"
+      },
+      {
+        speaker: "You",
+        en: "Subjective phenomenology arguably requires embodiment; computation alone cannot bridge the explanatory gap.",
+        uz: "Subyektiv ong jismoniy vujudlikni talab qiladi; faqat hisoblaş jarayoni bu tuşuntiriş jarligini bartaraf eta olmaydi.",
+        ru: "Субъективная феноменология, вероятно, требует телесности; одних лишь вычислений недостаточно для преодоления объяснительного разрыва."
+      },
+      {
+        speaker: "Philosopher",
+        en: "Yet emergent properties within complex networks often defy reductive physicalist paradigms.",
+        uz: "Biroq murakkab tarmoqlarda paydo böluvçi xususiyatlar reduksionistik fizik qarashlarga mos kelmaydi.",
+        ru: "И все же эмерджентные свойства сложных сетей нередко бросают вызов редукционистским физикалистским парадигмам."
+      },
+      {
+        speaker: "You",
+        en: "Until intentionality is decoupled from mere syntactic manipulation, consciousness remains profoundly enigmatic.",
+        uz: "Ongli maqsadlilik sintaktik manipulyatsiyadan ajratilmagunça, inson ongi sirli jumboq bölib qolaveradi.",
+        ru: "Пока интенциональность не отделена от простых синтаксических манипуляций, природа сознания остается глубочайшей загадкой."
       }
     ]
   }
