@@ -194,21 +194,20 @@ function speakOfflineFallback(text, langCode, rate = 0.9) {
 
 function getUzbekAudioUrl(word) {
   let clean = String(word).split('/')[0].trim();
+
+  const acronymFixes = {
+    'suv': 'suvv',
+    'it': 'ит',
+    'va': 'ва',
+    'am': 'ам'
+  };
+
   const lower = clean.toLowerCase();
-
-  // 1. Одиночное слово "вода" (suv) озвучиваем через русский движок 'сув',
-  // чтобы Google намертво забыл про автомобиль SUV (эс-ю-ви):
-  if (lower === 'suv') {
-    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent('сув');
+  if (acronymFixes[lower]) {
+    clean = acronymFixes[lower];
   }
 
-  // 2. Для "собака" (it)
-  if (lower === 'it') {
-    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=uz&client=tw-ob&q=' + encodeURIComponent('ит');
-  }
-
-  // 3. Для фраз, где есть suv (например: suv toşqini -> suvv toşqini),
-  // с двумя 'vv' Google читает чисто "сув", не распознавая аббревиатуру:
+  // Защита для словосочетаний (suv toşqini -> suvv toşqini)
   clean = clean.replace(/\bsuv\b/gi, 'suvv');
 
   return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=uz&client=tw-ob&q=' + encodeURIComponent(clean);
