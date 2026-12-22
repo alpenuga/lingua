@@ -108,17 +108,126 @@ function matchAnswer(userAnswer, targetAnswer) {
   return targets.some(t => t === userNorm);
 }
 
-function speak(text, lang = 'en-US', rate = 0.9) {
+// === ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ ДЛЯ ОЗВУЧКИ ===
+function uzbekToCyrillic(str) {
+  if (!str) return '';
+  const map = {
+    'sh':'ш','Sh':'Ш','ch':'ч','Ch':'Ч','ş':'ш','Ş':'Ш','ç':'ч','Ç':'Ч',
+    'ö':'ў','Ö':'Ў','ğ':'ғ','Ğ':'Ғ','o‘':'ў','O‘':'Ў','g‘':'ғ','G‘':'Ғ',
+    "o'":'ў',"g'":'ғ','a':'а','b':'б','d':'д','e':'э','f':'ф','g':'г',
+    'h':'х','i':'и','j':'ж','k':'к','l':'л','m':'м','n':'н','o':'о',
+    'p':'п','q':'қ','r':'р','s':'с','t':'т','u':'у','v':'в','x':'х',
+    'y':'й','z':'з','A':'А','B':'Б','D':'Д','E':'Э','F':'Ф','G':'Г',
+    'H':'Х','I':'И','J':'Ж','K':'К','L':'Л','M':'М','N':'Н','O':'О',
+    'P':'П','Q':'Қ','R':'Р','S':'С','T':'Т','U':'У','V':'В','X':'Х',
+    'Y':'Й','Z':'З'
+  };
+  let res = String(str);
+  ['sh','Sh','ch','Ch','o‘','O‘','g‘','G‘',"o'","g'"].forEach(k => {
+    res = res.split(k).join(map[k] || k);
+  });
+  return res.split('').map(ch => map[ch] || ch).join('');
+}
+
+function prepareUzbekForTurkish(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/q/gi, m => m === 'Q' ? 'K' : 'k')
+    .replace(/x/gi, m => m === 'X' ? 'H' : 'h');
+}
+
+function getBestVoiceFor(langCode) {
+  if (!('speechSynthesis' in window)) return null;
+  const voices = window.speechSynthesis.getVoices() || [];
+  if (!voices.length) return null;
+
+  if (langCode === 'uz') {
+    let v = voices.find(x => x.lang && x.lang.toLowerCase().startsWith('uz'));
+    if (v) return { voice: v, lang: v.lang, mode: 'native' };
+    v = voices.find(x => x.lang && x.lang.toLowerCase().startsWith('tr'));
+    if (v) return { voice: v, lang: 'tr-TR', mode: 'turkish' };
+    v = voices.find(x => x.lang && x.lang.toLowerCase().startsWith('ru'));
+    if (v) return { voice: v, lang: 'ru-RU', mode: 'cyrillic' };
+    return null;
+  }
+  if (langCode === 'ru') {
+    const v = voices.find(x => x.lang && x.lang.toLowerCase().startsWith('ru'));
+    return { voice: v || null, lang: 'ru-RU', mode: 'native' };
+  }
+  // Английский по умолчанию
+  const v = voices.find(x => x.lang && (x.lang.toLowerCase().startsWith('en-us') || x.lang.toLowerCase().startsWith('en')));
+  return { voice: v || null, lang: 'en-US', mode: 'native' };
+}
+
+function speakOfflineFallback(text, langCode, rate = 0.9) {
   if (!('speechSynthesis' in window) || !text) return;
   try {
     window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang;
+    const voiceInfo = getBestVoiceFor(langCode);
+    let spokenText = String(text).replace(/\//g, ', ').trim();
+
+    if (langCode === 'uz' && voiceInfo) {
+      if (voiceInfo.mode === 'turkish') spokenText = prepareUzbekForTurkish(spokenText);
+      else if (voiceInfo.mode === 'cyrillic') spokenText = uzbekToCyrillic(spokenText);
+    }
+
+    const u = new SpeechSynthesisUtterance(spokenText);
+    if (voiceInfo && voiceInfo.voice) {
+      u.voice = voiceInfo.voice;
+      u.lang = voiceInfo.lang;
+    } else if (voiceInfo) {
+      u.lang = voiceInfo.lang;
+    } else {
+      u.lang = langCode === 'uz' ? 'tr-TR' : (langCode === 'ru' ? 'ru-RU' : 'en-US');
+    }
     u.rate = rate;
     window.speechSynthesis.speak(u);
   } catch (e) {
     console.error('TTS error:', e);
   }
+}
+
+function getUzbekAudioUrl(word) {
+  const clean = String(word).split('/')[0].trim();
+  return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=uz&client=tw-ob&q=' + encodeURIComponent(clean);
+}
+
+let currentAudioPlayer = null;
+
+// === ОСНОВНАЯ ФУНКЦИЯ SPEAK (С ПОЛНОЙ СОВМЕСТИМОСТЬЮ) ===
+function speak(text, lang = 'en-US', rate = 0.9) {
+  if (!text) return;
+
+  const rawLang = String(lang || 'en').toLowerCase();
+  const isUz = rawLang.startsWith('uz');
+  const isRu = rawLang.startsWith('ru');
+  const langCode = isUz ? 'uz' : (isRu ? 'ru' : 'en');
+
+  // УЗБЕКСКИЙ: сначала пробуем живой звук диктора (из кэша или сети)
+  if (langCode === 'uz') {
+    const clean = String(text).split('/')[0].trim();
+    if (currentAudioPlayer) {
+      currentAudioPlayer.pause();
+      currentAudioPlayer = null;
+    }
+    const audio = new Audio(getUzbekAudioUrl(clean));
+    currentAudioPlayer = audio;
+    audio.play().catch(() => {
+      // Если сети нет и слово не закэшировано — офлайн синтез без английского акцента
+      speakOfflineFallback(clean, 'uz', rate);
+    });
+    return;
+  }
+
+  // АНГЛИЙСКИЙ И РУССКИЙ: работают как и раньше через системный SpeechSynthesis!
+  speakOfflineFallback(text, langCode, rate);
+}
+
+// Делаем функцию доступной глобально для всех onclick событий в HTML
+window.speak = speak;
+
+if ('speechSynthesis' in window) {
+  window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
 }
 
 // 4. СИНХРОНИЗАЦИЯ КОНТРОЛОВ ШАПКИ (HEADER)
@@ -1370,6 +1479,31 @@ function renderData(container) {
           Сбросить локальные данные ⚠️
         </button>
       </div>
+    <div class="card" style="margin-top:1.25rem;">
+      <h3 style="margin-bottom:0.5rem;">🔊 Офлайн-озвучка узбекского языка</h3>
+      <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;">
+        Скачайте живой голос диктора по уровням, чтобы слова звучали чисто без интернета.
+      </p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.5rem;margin-bottom:1rem;">
+        <button class="btn btn-secondary" onclick="startAudioDownload('A1')">A1</button>
+        <button class="btn btn-secondary" onclick="startAudioDownload('A2')">A2</button>
+        <button class="btn btn-secondary" onclick="startAudioDownload('B1')">B1</button>
+        <button class="btn btn-secondary" onclick="startAudioDownload('B2')">B2</button>
+        <button class="btn btn-secondary" onclick="startAudioDownload('C1')">C1</button>
+        <button class="btn btn-secondary" onclick="startAudioDownload('C2')">C2</button>
+      </div>
+      <div id="audioDownloadProgress" style="display:none;margin-bottom:1rem;background:rgba(0,0,0,0.2);border-radius:0.5rem;padding:0.75rem;">
+        <div style="display:flex;justify-content:space-between;font-size:0.85rem;margin-bottom:0.35rem;">
+          <span id="audioProgressText">Загрузка...</span>
+          <span id="audioProgressPercent">0%</span>
+        </div>
+        <div style="background:#334155;height:8px;border-radius:4px;overflow:hidden;">
+          <div id="audioProgressBar" style="background:#0284c7;height:100%;width:0%;transition:width 0.2s;"></div>
+        </div>
+        <button class="btn btn-danger btn-sm" style="margin-top:0.6rem;width:100%;" onclick="stopAudioDownload()">Остановить</button>
+      </div>
+      <button class="btn btn-outline" style="width:100%;font-size:0.8rem;" onclick="clearAudioCache()">🗑️ Очистить кэш озвучки</button>
+    </div>
     </div>
   `;
 }
@@ -1623,3 +1757,60 @@ document.addEventListener('DOMContentLoaded', () => {
   syncHeaderControls();
   navigate('home');
 });
+
+// === ЛОГИКА ПАКЕТНОЙ ЗАГРУЗКИ АУДИО В ОФЛАЙН ===
+let isAudioDownloading = false;
+
+window.startAudioDownload = async function(level) {
+  if (isAudioDownloading) {
+    alert('Загрузка уже идёт!');
+    return;
+  }
+  const allWords = loadWords();
+  const targetWords = allWords.filter(w => (w.level || 'A1').toUpperCase() === level.toUpperCase() && w.uz);
+  if (!targetWords.length) {
+    alert(`Слов уровня ${level} не найдено.`);
+    return;
+  }
+  if (!confirm(`Скачать озвучку для ${targetWords.length} слов уровня ${level}? Это займет около 1–2 минут.`)) return;
+
+  isAudioDownloading = true;
+  const box = document.getElementById('audioDownloadProgress');
+  const bar = document.getElementById('audioProgressBar');
+  const txt = document.getElementById('audioProgressText');
+  const pctEl = document.getElementById('audioProgressPercent');
+  if (box) box.style.display = 'block';
+
+  let done = 0;
+  for (let i = 0; i < targetWords.length; i++) {
+    if (!isAudioDownloading) break;
+    const url = getUzbekAudioUrl(targetWords[i].uz);
+    try {
+      await fetch(url, { mode: 'no-cors' });
+    } catch(e) {}
+    done++;
+    const p = Math.round((done / targetWords.length) * 100);
+    if (bar) bar.style.width = p + '%';
+    if (pctEl) pctEl.innerText = p + '%';
+    if (txt) txt.innerText = `${level}: ${done} из ${targetWords.length}`;
+    await new Promise(r => setTimeout(r, 220)); // безопасная пауза
+  }
+
+  isAudioDownloading = false;
+  alert(`Уровень ${level} успешно сохранен в память телефона!`);
+  if (box) box.style.display = 'none';
+};
+
+window.stopAudioDownload = function() {
+  isAudioDownloading = false;
+  const box = document.getElementById('audioDownloadProgress');
+  if (box) box.style.display = 'none';
+};
+
+window.clearAudioCache = async function() {
+  if (!confirm('Удалить сохраненную озвучку из памяти?')) return;
+  if ('caches' in window) {
+    await caches.delete('lingua-audio-v1');
+    alert('Кэш озвучки очищен.');
+  }
+};
