@@ -195,18 +195,11 @@ function speakOfflineFallback(text, langCode, rate = 0.9) {
 function getUzbekAudioUrl(word) {
   let clean = String(word).split('/')[0].trim();
 
-  // Словарь защиты: защищаем короткие слова от ложного чтения как английских аббревиатур
-  const acronymFixes = {
-    'suv': 'сув',   // чтобы не читал как авто SUV (эс-ю-ви)
-    'it': 'ит',     // чтобы не читал как IT (ай-ти)
-    'va': 'ва',     // союз "и"
-    'am': 'ам'
-  };
-
-  const lower = clean.toLowerCase();
-  if (acronymFixes[lower]) {
-    clean = acronymFixes[lower];
-  }
+  // Заменяем suv и it на кириллицу даже внутри фраз (suv toşqini -> сув toşqini)
+  clean = clean
+    .replace(/\bsuv\b/gi, 'сув')
+    .replace(/\bit\b/gi, 'ит')
+    .replace(/\bva\b/gi, 'ва');
 
   return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=uz&client=tw-ob&q=' + encodeURIComponent(clean);
 }
