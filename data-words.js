@@ -37668,6 +37668,538 @@ window.LINGUA_STARTER_WORDS = [
     "category": "методология"
   },
   {
+    "en": "leveraged buyout",
+    "ru": "выкуп за счёт заёмных средств",
+    "uz": "qarz hisobiga sotib oliş",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "quantitative easing",
+    "ru": "количественное смягчение",
+    "uz": "miqdoriy yumşatiş",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "sovereign debt",
+    "ru": "государственный долг",
+    "uz": "davlat qarzi/suveren qarz",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "amicus curiae",
+    "ru": "друг суда/не участвующее в деле лицо",
+    "uz": "sud dösti/xolis ekspert",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "caveat emptor",
+    "ru": "пусть покупатель будет бдителен",
+    "uz": "xaridor ogoh bölsin qoidasi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "compensatory damages",
+    "ru": "возмещение реального ущерба",
+    "uz": "yetkazilgan zararni qoplaş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "ex post facto",
+    "ru": "имеющий обратную силу",
+    "uz": "orqaga qaytuvçi kuçga ega",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "force majeure",
+    "ru": "непреодолимая сила/форс-мажор",
+    "uz": "fors-major/yengib bölmas kuç",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "juridical person",
+    "ru": "юридическое лицо",
+    "uz": "yuridik şaxs",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "locus standi",
+    "ru": "право на обращение в суд/процессуальная правоспособность",
+    "uz": "sudga murojaat qiliş huquqi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "mens rea",
+    "ru": "виновная воля/преступный умысел",
+    "uz": "aybli niyat/jinoyiy qasd",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "null and void",
+    "ru": "не имеющий юридической силы/ничтожный",
+    "uz": "yuridik kuçga ega bölmagan/bekor",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "pari passu",
+    "ru": "на равных основаниях/в равной степени",
+    "uz": "teng huquqda/mutanosib ravışda",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "pro rata",
+    "ru": "пропорционально/соразмерно доле",
+    "uz": "mutanosib ravışda/hissaga qarab",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "quid pro quo",
+    "ru": "услуга за услугу/взаимная выгода",
+    "uz": "xizmat evaziga xizmat/özaro evaz",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "sovereign immunity",
+    "ru": "судебный иммунитет государства",
+    "uz": "davlatning daxlsizlik huquqi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "specific performance",
+    "ru": "исполнение обязательства в натуре",
+    "uz": "majburiyatni asliça bajariş",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "ultra vires",
+    "ru": "с превышением должностных полномочий",
+    "uz": "vakolat doirasidan taşqari",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "void ab initio",
+    "ru": "недействительный с момента заключения",
+    "uz": "boşidan bekor/yaroqsiz",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "without prejudice",
+    "ru": "без ущерба для законных прав",
+    "uz": "huquqlarga zarar yetkazmagan holda",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "arbitrary detention",
+    "ru": "произвольное задержание",
+    "uz": "asossiz qamoqqa oliş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "bilateral treaty",
+    "ru": "двусторонний международный договор",
+    "uz": "ikki tomonlama şartnoma",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "belligerent status",
+    "ru": "статус воюющей стороны",
+    "uz": "uruşayotgan tomon maqomi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "buffer state",
+    "ru": "буферное государство",
+    "uz": "oraliq davlat/bufer davlat",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "casus belli",
+    "ru": "повод к войне/казус белли",
+    "uz": "uruş uçun bahona/sabab",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "cessation of hostilities",
+    "ru": "прекращение боевых действий",
+    "uz": "harbiy harakatlarni töxtatiş",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "charge d'affaires",
+    "ru": "поверенный в делах",
+    "uz": "işonçli vakil/muvaqqat elçi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "consular immunity",
+    "ru": "консульский иммунитет",
+    "uz": "konsullik daxlsizligi",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "demilitarized zone",
+    "ru": "демилитаризованная зона",
+    "uz": "harbiysizlaştirilgan hudud",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "diplomatic pouch",
+    "ru": "дипломатическая почта/вализа",
+    "uz": "diplomatik poçta/valiza",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "indigenous sovereignty",
+    "ru": "коренной суверенитет",
+    "uz": "tub xalqlarning suvereniteti",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "memorandum of understanding",
+    "ru": "меморандум о взаимопонимании",
+    "uz": "anglaşuv memorandumi",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "pariah state",
+    "ru": "государство-изгой",
+    "uz": "çetlatilgan davlat/yakkalangan davlat",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "persona non grata",
+    "ru": "нежелательное лицо/персона нон грата",
+    "uz": "nomaqbul şaxs",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "sanction regime",
+    "ru": "режим санкций",
+    "uz": "sanksiyalar tartibi",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "affective heuristic",
+    "ru": "аффективная эвристика",
+    "uz": "affektiv evristika/hissiy xulosa",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "confirmation bias",
+    "ru": "предвзятость подтверждения",
+    "uz": "tasdiqlaş xatosi/bir yoqlama yondoşuv",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "informed consent",
+    "ru": "информированное согласие",
+    "uz": "xabardor qilingan rozilik",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "operant conditioning",
+    "ru": "оперантное обусловливание",
+    "uz": "operant şartlaniş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "placebo effect",
+    "ru": "эффект плацебо",
+    "uz": "platsebo samarasi/işonç kuçi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "reaction formation",
+    "ru": "реактивное образование",
+    "uz": "teskari munosabat bildiriş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "sanctity of life",
+    "ru": "святость жизни",
+    "uz": "hayotning muqaddasligi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "cognitive bias",
+    "ru": "когнитивное искажение",
+    "uz": "kognitiv xatolik/ong adaşişi",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "a fortiori",
+    "ru": "тем более/вдвойне",
+    "uz": "yana-da kuçliroq asos bilan/şubhasiz",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ad hoc",
+    "ru": "специальный/для данного случая",
+    "uz": "maxsus/muayyan holat uçun",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "ad infinitum",
+    "ru": "до бесконечности/бесконечно",
+    "uz": "çeksizlikkaça/çeksiz",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ad nauseam",
+    "ru": "до тошноты/до оскомины",
+    "uz": "me'daga tekkunça/haddan ortiq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ceteris paribus",
+    "ru": "при прочих равных условиях",
+    "uz": "boşqa şartlar teng bölganda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "exempli gratia",
+    "ru": "например/к примеру",
+    "uz": "masalan/misol uçun",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "id est",
+    "ru": "то есть/а именно",
+    "uz": "ya'ni/aniqroği",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "in absentia",
+    "ru": "заочно/в отсутствие",
+    "uz": "sirtdan/qatnaşmasdan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "in extenso",
+    "ru": "полностью/без сокращений",
+    "uz": "töliq holda/qisqartirmasdan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "in lieu",
+    "ru": "вместо/взамен",
+    "uz": "örniga/evaziga",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "in situ",
+    "ru": "на месте/в естественном состоянии",
+    "uz": "öz joyida/tabiiy holatda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "in tandem",
+    "ru": "в тандеме/в тесной связи",
+    "uz": "birgalikda/hamohang ravişda",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "in vitro",
+    "ru": "в пробирке/в искусственных условиях",
+    "uz": "probirkada/sun'iy şaroitda",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "in vivo",
+    "ru": "в живом организме/в естественных условиях",
+    "uz": "tirik organizmda/tabiiy şaroitda",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "inasmuch as",
+    "ru": "постольку поскольку/ввиду того что",
+    "uz": "çunki/modomiki",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "insofar as",
+    "ru": "в той мере в какой/насколько",
+    "uz": "qançalik/şu darajadaki",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "inter alia",
+    "ru": "в числе прочего/среди прочего",
+    "uz": "boşqalar qatorida/jumladan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "inter se",
+    "ru": "между собой/внутри группы",
+    "uz": "özaro/öz içida",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ipso facto",
+    "ru": "в силу самого факта/тем самым",
+    "uz": "öz-özidan/şu sababli",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "modus operandi",
+    "ru": "способ действия/метод работы",
+    "uz": "işlaş usuli/faoliyat tarzi",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "modus vivendi",
+    "ru": "образ жизни/временное соглашение",
+    "uz": "yaşaş tarzi/muvaqqat kelişuv",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "pari ratione",
+    "ru": "по тем же основаниям/по аналогии",
+    "uz": "xuddi şu asosda/şunga öxşaş",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "per se",
+    "ru": "само по себе/как таковое",
+    "uz": "öz holiça/aslida",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "post facto",
+    "ru": "задним числом/после свершившегося",
+    "uz": "voqeadan keyin/keçikkan holda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "pro forma",
+    "ru": "формально/для проформы",
+    "uz": "rasmiyatçilik uçun/nomiga",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "pro tempore",
+    "ru": "на время/временно исполняющий обязанности",
+    "uz": "vaqtinça/hozirgi paytda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "quod erat demonstrandum",
+    "ru": "что и требовалось доказать",
+    "uz": "isbot qiliş talab etilgan narsa",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "sine qua non",
+    "ru": "непременное условие/краеугольный камень",
+    "uz": "zaruriy şart/asosiy talab",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "status quo ante",
+    "ru": "прежнее положение дел/доконфликтное состояние",
+    "uz": "avvalgi holat/oldengi tartib",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "sua sponte",
+    "ru": "по собственной инициативе",
+    "uz": "öz taşabbusi bilan/öz xohişi bilan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "sub judice",
+    "ru": "находящийся на рассмотрении суда",
+    "uz": "sud körib çiqayotgan/muhokamadagi",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "to wit",
+    "ru": "а именно/то есть",
+    "uz": "ya'ni/xususan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "vice versa",
+    "ru": "наоборот/и наоборот",
+    "uz": "aksinça/teskarisi",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
     "en": "anxious",
     "ru": "тревожный/беспокойный",
     "uz": "xavotirli/bezovta",
@@ -38114,5 +38646,705 @@ window.LINGUA_STARTER_WORDS = [
     "uz": "kredit kartasi/bank kartasi",
     "level": "B1",
     "category": "торговля"
+  },
+  {
+    "en": "contradict",
+    "ru": "противоречить/опровергать",
+    "uz": "zid kelmoq/qarşi çiqmoq",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "perspective",
+    "ru": "точка зрения/ракурс",
+    "uz": "nuqtai nazar/qaraş",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "relevant",
+    "ru": "актуальный/уместный",
+    "uz": "dolzarb/mavzuga oid",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "valid",
+    "ru": "веский/обоснованный",
+    "uz": "asosli/yaroqli",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "imply",
+    "ru": "подразумевать/намекать",
+    "uz": "nazarda tutmoq/şama qilmoq",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "negotiate",
+    "ru": "вести переговоры",
+    "uz": "muzokara olib bormoq",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "summarize",
+    "ru": "обобщать/подводить итог",
+    "uz": "umumlaştirmoq/xulosalamoq",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "debate",
+    "ru": "дебаты/дискуссия",
+    "uz": "muzokara/bahs-munozara",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "perception",
+    "ru": "восприятие/ощущение",
+    "uz": "idrok/sezgi",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "analyze",
+    "ru": "анализировать",
+    "uz": "tahlil qilmoq",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "rational",
+    "ru": "рациональный/разумный",
+    "uz": "oqilona/mantiqiy",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "concept",
+    "ru": "концепция/понятие",
+    "uz": "tuşunça/ğoya",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "cognitive",
+    "ru": "когнитивный/познавательный",
+    "uz": "kognitiv/idrokka oid",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "illusion",
+    "ru": "иллюзия/обман зрения",
+    "uz": "illyuziya/xomxayol",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "deliberate",
+    "ru": "преднамеренный/обдуманный",
+    "uz": "qasddan qilingan/puxta öylangan",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "abstract",
+    "ru": "абстрактный/отвлеченный",
+    "uz": "mavhum/mavhumiy",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "criteria",
+    "ru": "критерии/требования",
+    "uz": "mezonlar/talablar",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "brainstorm",
+    "ru": "генерировать идеи/мозговой штурм",
+    "uz": "fikrlar almaşmoq/aql böroni",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "attitude",
+    "ru": "отношение/жизненная позиция",
+    "uz": "munosabat/dunyoqaraş",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "motivation",
+    "ru": "мотивация/побуждение",
+    "uz": "rağbat/motivatsiya",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "trait",
+    "ru": "черта характера/особенность",
+    "uz": "xarakter xususiyati/fazilat",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "instinct",
+    "ru": "инстинкт/внутреннее чутье",
+    "uz": "instinkt/içki tuyğu",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "behaviour",
+    "ru": "поведение/поступки",
+    "uz": "xatti-harakat/xulq-atvor",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "consciousness",
+    "ru": "сознание/осознанность",
+    "uz": "ong/onglilik",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "complex",
+    "ru": "психологический комплекс",
+    "uz": "ruhiy tösiq/kompleks",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "introverted",
+    "ru": "замкнутый/интровертный",
+    "uz": "odamovi/içimdagini top",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "extroverted",
+    "ru": "общительный/экстравертный",
+    "uz": "kirişimli/oçiqköngil",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "coping",
+    "ru": "преодоление трудностей/совладание",
+    "uz": "yengib ötiş/moslaşiş",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "impulse",
+    "ru": "импульс/душевный порыв",
+    "uz": "xohiş/turtki",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "obsession",
+    "ru": "одержимость/навязчивая мысль",
+    "uz": "vasvasa/mukkasidan ketiş",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "inequality",
+    "ru": "неравенство",
+    "uz": "tengsizlik",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "privilege",
+    "ru": "привилегия/преимущество",
+    "uz": "imtiyoz/ustunlik",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "demographic",
+    "ru": "демографический",
+    "uz": "demografik/aholişunoslikka oid",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "reform",
+    "ru": "реформа/преобразование",
+    "uz": "islohot/özgartiriş",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "standard of living",
+    "ru": "уровень жизни",
+    "uz": "turmuş darajasi",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "minority",
+    "ru": "меньшинство",
+    "uz": "kamçilik/ozçilik",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "census",
+    "ru": "перепись населения",
+    "uz": "aholini röyxatga oliş",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "civic",
+    "ru": "гражданский/общественный",
+    "uz": "fuqarolik/ijtimoiy",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "stratification",
+    "ru": "социальное расслоение",
+    "uz": "tabaqalaniş/ijtimoiy tabaqalaşuv",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "solidarity",
+    "ru": "солидарность/сплоченность",
+    "uz": "birdamlik/hamjihatlik",
+    "level": "B2",
+    "category": "социум"
+  },
+  {
+    "en": "credible",
+    "ru": "достоверный/надежный",
+    "uz": "işonçli/mötabar",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "sensationalism",
+    "ru": "погоня за сенсациями",
+    "uz": "şov-şuv kötariş/sensatsiya",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "propaganda",
+    "ru": "пропаганда",
+    "uz": "tarğibot/taşviqot",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "circulation",
+    "ru": "тираж издания",
+    "uz": "tiraj/naşr soni",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "allegation",
+    "ru": "голословное обвинение/утверждение",
+    "uz": "asossiz da‘vo/ayblov",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "distort",
+    "ru": "искажать факты",
+    "uz": "buzib körsatmoq/soxtalaştirmoq",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "anonymous",
+    "ru": "анонимный/безымянный",
+    "uz": "nomsiz/anonim",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "exclusive",
+    "ru": "эксклюзивный материал",
+    "uz": "eksklyuziv/alohida",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "correspondent",
+    "ru": "корреспондент/спецкор",
+    "uz": "muxbir/muxbira",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "impartial",
+    "ru": "беспристрастный/нейтральный",
+    "uz": "xolis/betaraf",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "reveal",
+    "ru": "разоблачать/предавать огласке",
+    "uz": "foş qilmoq/oçib taşlamoq",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "freelance",
+    "ru": "внештатный сотрудник/фрилансер",
+    "uz": "erkin ijodkor/frilanser",
+    "level": "B2",
+    "category": "медиа"
+  },
+  {
+    "en": "asset",
+    "ru": "актив/ценное имущество",
+    "uz": "aktiv/mol-mulk",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "strategy",
+    "ru": "стратегия/долгосрочный план",
+    "uz": "strategiya/reja",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "competitive",
+    "ru": "конкурентоспособный",
+    "uz": "raqobatbardoş/raqobatli",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "expand",
+    "ru": "расширять масштабы деятельности",
+    "uz": "kengaytirmoq/kengaymoq",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "outsource",
+    "ru": "передавать на субподряд",
+    "uz": "taşqi xizmatdan foydalanmoq",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "niche",
+    "ru": "рыночная ниша",
+    "uz": "bozor bölagi/nişa",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "profit margin",
+    "ru": "маржинальность/норма прибыли",
+    "uz": "foyda me‘yori/marja",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "enterprise",
+    "ru": "предприятие/деловая инициатива",
+    "uz": "korxona/taşabbus",
+    "level": "B2",
+    "category": "бизнес"
+  },
+  {
+    "en": "regulation",
+    "ru": "нормативное постановление/регулирование",
+    "uz": "qoida/tartibga soliş",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "legitimate",
+    "ru": "законный/легитимный",
+    "uz": "qonuniy/qonunga muvofiq",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "violation",
+    "ru": "правонарушение/попрание прав",
+    "uz": "huquqbuzarlik/buziliş",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "sue",
+    "ru": "предъявлять иск/судиться",
+    "uz": "sudga bermoq/da‘vo qilmoq",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "clause",
+    "ru": "пункт соглашения/статья договора",
+    "uz": "şartnoma bandi/modda",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "enforce",
+    "ru": "принудительно исполнять закон",
+    "uz": "qonun ijrosini ta‘minlamoq",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "testify",
+    "ru": "давать свидетельские показания",
+    "uz": "guvohlik bermoq",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "emissions",
+    "ru": "промышленные выбросы газов",
+    "uz": "çiqindi gazlar/çiqariş",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "contaminate",
+    "ru": "загрязнять токсинами",
+    "uz": "ifloslantirmoq/zaharlamoq",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "deplete",
+    "ru": "истощать природные запасы",
+    "uz": "tugatmoq/kamaytirmoq",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "preserve",
+    "ru": "сохранять природу в первозданном виде",
+    "uz": "asramoq/muhofaza qilmoq",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "habitat",
+    "ru": "естественная среда обитания",
+    "uz": "yaşaş muhiti/makon",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "consumption",
+    "ru": "потребление ресурсов",
+    "uz": "iste‘mol/sarflaniş",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "biodegradable",
+    "ru": "биоразлагаемый микроорганизмами",
+    "uz": "biologik parçalanadigan",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "toxic",
+    "ru": "ядовитый/токсичный",
+    "uz": "zaharli/toksik",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "shortage",
+    "ru": "острый дефицит/нехватка",
+    "uz": "tanqislik/yetişmovçilik",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "impact",
+    "ru": "экологическое воздействие",
+    "uz": "ta‘sir/oqibat",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "poach",
+    "ru": "заниматься браконьерством",
+    "uz": "noqonuniy ov qilmoq",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "waste disposal",
+    "ru": "безопасное захоронение отходов",
+    "uz": "çiqindilarni yöq qiliş",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "sanctuary",
+    "ru": "природный резерват/заказник",
+    "uz": "qöriqxona/boşpana",
+    "level": "B2",
+    "category": "экология"
+  },
+  {
+    "en": "custom",
+    "ru": "народный обычай/уклад",
+    "uz": "urf-odat/an‘ana",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "secular",
+    "ru": "светский/нерелигиозный",
+    "uz": "dunyoviy",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "contemporary",
+    "ru": "современный/актуальный искусству",
+    "uz": "zamonaviy/hozirgi zamon",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "exhibit",
+    "ru": "экспонировать/выставлять напоказ",
+    "uz": "eksponat/namoyiş etmoq",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "tribute",
+    "ru": "знак признания/дань уважения",
+    "uz": "hurmat bajo keltiriş/ehtirom",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "avant-garde",
+    "ru": "авангардный/экспериментальный",
+    "uz": "avangard/ilğor uslub",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "identity",
+    "ru": "самобытность/культурная идентичность",
+    "uz": "özlik/öziga xoslik",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "showcase",
+    "ru": "наглядно демонстрировать",
+    "uz": "namoyiş qilmoq/körsatmoq",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "ritual",
+    "ru": "традиционный обряд/ритуал",
+    "uz": "marosim/udum",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "folklore",
+    "ru": "устное народное творчество",
+    "uz": "folklor/xalq oğzaki ijodi",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "artifact",
+    "ru": "исторический артефакт",
+    "uz": "qadimiy osori-atiqa/artefakt",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "legacy",
+    "ru": "духовное наследие предков",
+    "uz": "meros/qoldirilgan boylik",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "interpretation",
+    "ru": "авторское истолкование/трактовка",
+    "uz": "talqin/tuşuntiriş",
+    "level": "B2",
+    "category": "культура"
+  },
+  {
+    "en": "morale",
+    "ru": "психологический климат/настрой команды",
+    "uz": "ruhiy kayfiyat/ruhiyat",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "commute",
+    "ru": "ежедневный путь до работы и обратно",
+    "uz": "işga borib-keliş",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "proficiency",
+    "ru": "уровень компетентности/мастерство",
+    "uz": "mahorat/malaka darajasi",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "apprentice",
+    "ru": "стажер-практикант/ученик",
+    "uz": "şogird/stajyor",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "career ladder",
+    "ru": "служебная лестница",
+    "uz": "martaba pillapoyasi",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "collaborate",
+    "ru": "слаженно работать в команде",
+    "uz": "hamkorlik qilmoq/birga işlamoq",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "recruit",
+    "ru": "набирать персонал/рекрутировать",
+    "uz": "işga qabul qilmoq/yollamoq",
+    "level": "B2",
+    "category": "работа"
   }
 ];
