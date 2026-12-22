@@ -142,23 +142,62 @@ function applyTheme(theme) {
 }
 
 // 5. БАЗА ДАННЫХ И ХРАНИЛИЩЕ (LOCAL STORAGE)
-function getFreshStarter() {
-  const starter = window.LINGUA_STARTER_WORDS;
-  if (!Array.isArray(starter)) return [];
-  return JSON.parse(JSON.stringify(starter));
-}
-
 function loadWords() {
   try {
     const raw = localStorage.getItem('lingua-words-v1');
+    const starter = getFreshStarter();
+
     if (!raw) {
-      const fresh = getFreshStarter();
-      saveWords(fresh);
-      return fresh;
+      saveWords(starter);
+      return starter;
     }
+
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) && parsed.length > 0 ? parsed : getFreshStarter();
+    if (!Array.isArray(parsed) || parsed.length === 0) {
+      saveWords(starter);
+      return starter;
+    }
+
+    // --- УМНОЕ СЛИЯНИЕ (GITHUB + LOCALSTORAGE) ---
+    const map = new Map();
+
+    // 1. Загружаем все свежие слова из файла data-words.js
+    starter.forEach(w => {
+      if (w && w.en) {
+        map.set(w.en.trim().toLowerCase(), { ...w });
+      }
+    });
+
+    // 2. Объединяем с локальными данными (сохраняя прогресс SRS и избранное)
+    parsed.forEach(w => {
+      if (w && w.en) {
+        const key = w.en.trim().toLowerCase();
+        if (map.has(key)) {
+          const fresh = map.get(key);
+          map.set(key, {
+            ...w, // сохраняем историю изучения, интервалы SRS и статус
+            ru: fresh.ru || w.ru, // берем свежий русский перевод
+            uz: fresh.uz || w.uz, // берем свежий узбекский (2026)
+            category: fresh.category || w.category, // берем категорию на русском
+            level: fresh.level || w.level
+          });
+        } else {
+          // Слово, добавленное пользователем вручную
+          map.set(key, w);
+        }
+      }
+    });
+
+    const merged = Array.from(map.values());
+
+    // Если база пополнилась новыми словами — обновляем LocalStorage
+    if (merged.length !== parsed.length) {
+      saveWords(merged);
+    }
+
+    return merged;
   } catch (e) {
+    console.error('Ошибка слияния словаря:', e);
     return getFreshStarter();
   }
 }
