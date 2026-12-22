@@ -428,7 +428,7 @@ window.LINGUA_STARTER_WORDS = [
     "category": "люди_базовое"
   },
   {
-    "en": "name?",
+    "en": "name",
     "ru": "зовут?",
     "uz": "nima?",
     "level": "A1",
@@ -960,7 +960,7 @@ window.LINGUA_STARTER_WORDS = [
     "category": "местоимения"
   },
   {
-    "en": "you?",
+    "en": "you",
     "ru": "дела?",
     "uz": "qandaysiz?",
     "level": "A1",
@@ -4278,7 +4278,7 @@ window.LINGUA_STARTER_WORDS = [
     "category": "дом_доп"
   },
   {
-    "en": "toilet?",
+    "en": "toilet",
     "ru": "туалет?",
     "uz": "qayerda?",
     "level": "A1",
@@ -39346,5 +39346,838 @@ window.LINGUA_STARTER_WORDS = [
     "uz": "işga qabul qilmoq/yollamoq",
     "level": "B2",
     "category": "работа"
+  },
+  {
+    "en": "implement",
+    "ru": "внедрять/осуществлять",
+    "uz": "joriy etmoq/amalga oşirmoq",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "deliverable",
+    "ru": "конечный результат проекта",
+    "uz": "loyiha natijasi/topşiriladigan iş",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "milestone",
+    "ru": "ключевой этап/веха",
+    "uz": "muhim bosqiç/oraliq marra",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "timeline",
+    "ru": "график выполнения/сроки",
+    "uz": "vaqt jadvali/muddatlar rejasi",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "scope",
+    "ru": "масштаб/рамки проекта",
+    "uz": "loyiha qamrovi/çegaralari",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "feasibility",
+    "ru": "осуществимость/реализуемость",
+    "uz": "amalga oşirib bölişlik/imkoniyat",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "guideline",
+    "ru": "руководящий принцип/инструкция",
+    "uz": "qöllanma/yöriqnoma",
+    "level": "B1",
+    "category": "проекты"
+  },
+  {
+    "en": "feedback",
+    "ru": "обратная связь/отзыв",
+    "uz": "qayta aloqa/fikr-mulohaza",
+    "level": "B1",
+    "category": "проекты"
+  },
+  {
+    "en": "adjust",
+    "ru": "корректировать/настраивать",
+    "uz": "töğrilamoq/moslaştirmoq",
+    "level": "B1",
+    "category": "проекты"
+  },
+  {
+    "en": "outcome",
+    "ru": "конечный результат/итог",
+    "uz": "yakuniy natija/oqibat",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "coordinate",
+    "ru": "координировать/согласовывать",
+    "uz": "muvofiqlaştirmoq/uyğunlaştirmoq",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "streamline",
+    "ru": "оптимизировать/упрощать процесс",
+    "uz": "soddalaştirmoq/samarali qilmoq",
+    "level": "B2",
+    "category": "проекты"
+  },
+  {
+    "en": "supervise",
+    "ru": "руководить/курировать",
+    "uz": "nazorat qilmoq/boşqarmoq",
+    "level": "B1",
+    "category": "проекты"
+  },
+  {
+    "en": "target",
+    "ru": "ориентир/мишень/цель",
+    "uz": "nişon/maqsadli körsatkiç",
+    "level": "B1",
+    "category": "проекты"
+  },
+  {
+    "en": "terms",
+    "ru": "условия договора/положения",
+    "uz": "şartnoma şartlari/talablar",
+    "level": "B1",
+    "category": "переговоры"
+  },
+  {
+    "en": "counterpart",
+    "ru": "партнер по переговорам/коллега",
+    "uz": "muzokara hamkori/kasbdoş",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "mutual",
+    "ru": "взаимный/обоюдный",
+    "uz": "özaro/ikki tomonlama",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "counteroffer",
+    "ru": "встречное предложение",
+    "uz": "qarşi taklif",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "propose",
+    "ru": "вносить предложение",
+    "uz": "taklif kiritmoq/taklif etmoq",
+    "level": "B1",
+    "category": "переговоры"
+  },
+  {
+    "en": "reject",
+    "ru": "отклонять предложение",
+    "uz": "rad etmoq/qabul qilmaslik",
+    "level": "B1",
+    "category": "переговоры"
+  },
+  {
+    "en": "settle",
+    "ru": "урегулировать спор",
+    "uz": "hal qilmoq/kelişib olmoq",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "minutes",
+    "ru": "протокол собрания",
+    "uz": "majlis bayonnomasi/qaydlar",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "confidential",
+    "ru": "строго конфиденциальный",
+    "uz": "maxfiy/sir saqlanadigan",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "follow-up",
+    "ru": "последующие действия/продолжение",
+    "uz": "keyingi qadam/davomiy harakat",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "standpoint",
+    "ru": "позиция сторон/точка зрения",
+    "uz": "yondaşuv/nuqtai nazar",
+    "level": "B2",
+    "category": "переговоры"
+  },
+  {
+    "en": "in contrast",
+    "ru": "в отличие от этого/напротив",
+    "uz": "taqqoslaganda/farqli ravişda",
+    "level": "B2",
+    "category": "аргументация"
+  },
+  {
+    "en": "compatibility",
+    "ru": "совместимость программ или систем",
+    "uz": "moslik/muvofiqlik",
+    "level": "B2",
+    "category": "технологии"
+  },
+  {
+    "en": "troubleshoot",
+    "ru": "выявлять и устранять неполадки",
+    "uz": "muammoni aniqlab tuzatmoq",
+    "level": "B2",
+    "category": "технологии"
+  },
+  {
+    "en": "backup",
+    "ru": "резервная копия данных",
+    "uz": "zaxira nusxasi",
+    "level": "B1",
+    "category": "технологии"
+  },
+  {
+    "en": "authenticate",
+    "ru": "проверять подлинность/авторизовать",
+    "uz": "haqiqiyligini tasdiqlamoq",
+    "level": "B2",
+    "category": "технологии"
+  },
+  {
+    "en": "cyber threat",
+    "ru": "киберугроза/сетевая опасность",
+    "uz": "kiberxavf/tarmoq tahdidi",
+    "level": "B2",
+    "category": "технологии"
+  },
+  {
+    "en": "hardware",
+    "ru": "аппаратное обеспечение/железо",
+    "uz": "texnik ta‘minot/uskunalar",
+    "level": "B1",
+    "category": "технологии"
+  },
+  {
+    "en": "software",
+    "ru": "программное обеспечение/софт",
+    "uz": "dasturiy ta‘minot",
+    "level": "B1",
+    "category": "технологии"
+  },
+  {
+    "en": "glitch",
+    "ru": "внезапный сбой/глюк в системе",
+    "uz": "kiçik nosozlik/uziliş",
+    "level": "B2",
+    "category": "технологии"
+  },
+  {
+    "en": "reboot",
+    "ru": "перезагружать устройство",
+    "uz": "qayta yuklamoq/öçirib yoqmoq",
+    "level": "B1",
+    "category": "технологии"
+  },
+  {
+    "en": "endurance",
+    "ru": "физическая выносливость",
+    "uz": "çidamlilik/bardoşlilik",
+    "level": "B2",
+    "category": "спорт"
+  },
+  {
+    "en": "flexibility",
+    "ru": "гибкость/подвижность суставов",
+    "uz": "egiluvçanlik/moslaşuvçanlik",
+    "level": "B1",
+    "category": "спорт"
+  },
+  {
+    "en": "hydrate",
+    "ru": "насыщать организм влагой",
+    "uz": "suv balansini saqlamoq",
+    "level": "B2",
+    "category": "здоровье"
+  },
+  {
+    "en": "nutrition",
+    "ru": "питание/рацион",
+    "uz": "ovqatlanış/oziqlaniş",
+    "level": "B1",
+    "category": "здоровье"
+  },
+  {
+    "en": "calories",
+    "ru": "калории",
+    "uz": "kaloriyalar",
+    "level": "B1",
+    "category": "здоровье"
+  },
+  {
+    "en": "deficiency",
+    "ru": "дефицит витаминов или веществ",
+    "uz": "yetişmovçilik/tanqislik",
+    "level": "B2",
+    "category": "здоровье"
+  },
+  {
+    "en": "prevention",
+    "ru": "профилактика заболеваний",
+    "uz": "kasallikning oldini oliş",
+    "level": "B2",
+    "category": "здоровье"
+  },
+  {
+    "en": "remedy",
+    "ru": "народное средство/лекарство",
+    "uz": "davo/şifo vositasi",
+    "level": "B2",
+    "category": "здоровье"
+  },
+  {
+    "en": "commuter",
+    "ru": "пассажир пригородного транспорта",
+    "uz": "şahar atrofiga qatnovçi yölovçi",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "junction",
+    "ru": "транспортная развязка/узел",
+    "uz": "yöllar tutaşgan joy/tugun",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "congestion",
+    "ru": "затор на дорогах/перегруженность",
+    "uz": "yöl tirbandligi/tiqilinç",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "pedestrian zone",
+    "ru": "пешеходная зона улицы",
+    "uz": "piyodalar hududi",
+    "level": "B1",
+    "category": "город"
+  },
+  {
+    "en": "amenities",
+    "ru": "бытовые удобства/инфраструктура",
+    "uz": "qulayliklar/şaroitlar",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "public transit",
+    "ru": "общественный транспорт",
+    "uz": "jamoat transporti",
+    "level": "B1",
+    "category": "город"
+  },
+  {
+    "en": "outskirts",
+    "ru": "городские окраины",
+    "uz": "şahar çekkasi",
+    "level": "B1",
+    "category": "город"
+  },
+  {
+    "en": "demolish",
+    "ru": "сносить старое здание",
+    "uz": "buzib taşlamoq/tekislamoq",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "renovation",
+    "ru": "капитальный ремонт/реновация",
+    "uz": "ta‘mirlaş/yangilaş",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "spacious",
+    "ru": "просторный/вместительный",
+    "uz": "keng/şinam",
+    "level": "B1",
+    "category": "быт"
+  },
+  {
+    "en": "cramped",
+    "ru": "тесный/стесненный в пространстве",
+    "uz": "tor/tiqilinç",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "furnish",
+    "ru": "обставлять квартиру мебелью",
+    "uz": "jihozlamoq/mebel qöymoq",
+    "level": "B1",
+    "category": "быт"
+  },
+  {
+    "en": "insulation",
+    "ru": "теплоизоляция/звукоизоляция",
+    "uz": "issiqlik saqlaş/izolyatsiya",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "landscaping",
+    "ru": "благоустройство территории",
+    "uz": "obodonlaştiriş/kökalamzorlaştiriş",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "sewage",
+    "ru": "канализационная система",
+    "uz": "oqova suv tizimi/kanalizatsiya",
+    "level": "B2",
+    "category": "город"
+  },
+  {
+    "en": "tactful",
+    "ru": "тактичный/деликатный",
+    "uz": "xuşmuomala/andişali",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "assertive",
+    "ru": "настойчивый и уверенный в себе",
+    "uz": "dadil/öz fikrida qat‘iy",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "tolerate",
+    "ru": "терпеть/проявлять терпимость",
+    "uz": "çidamoq/toqat qilmoq",
+    "level": "B1",
+    "category": "общение"
+  },
+  {
+    "en": "reconcile",
+    "ru": "мириться/примирять стороны",
+    "uz": "yaraşmoq/murosaga keltirmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "misunderstand",
+    "ru": "неправильно понимать суть",
+    "uz": "notöğri tuşunmoq",
+    "level": "B1",
+    "category": "общение"
+  },
+  {
+    "en": "apologetic",
+    "ru": "извиняющийся/виноватый",
+    "uz": "uzr sörovçi/aybdorona",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "hypocrisy",
+    "ru": "лицемерие/двуличие",
+    "uz": "munofiqlik/ikkiyuzlamaçilik",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "manipulation",
+    "ru": "психологическая манипуляция",
+    "uz": "ruhiy ta‘sir ötqaziş/manipulyatsiya",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "trustworthy",
+    "ru": "заслуживающий доверия",
+    "uz": "işonçli/sodiq",
+    "level": "B1",
+    "category": "общение"
+  },
+  {
+    "en": "affection",
+    "ru": "душевная привязанность/нежность",
+    "uz": "mehr-oqibat/muhabbat",
+    "level": "B2",
+    "category": "психология"
+  },
+  {
+    "en": "moody",
+    "ru": "человек с переменчивым настроением",
+    "uz": "kayfiyati tez özgaruvçan",
+    "level": "B1",
+    "category": "психология"
+  },
+  {
+    "en": "clash",
+    "ru": "столкновение мнений/стычка",
+    "uz": "töqnaşuv/kelişmovçilik",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "bicker",
+    "ru": "пререкаться по пустякам",
+    "uz": "arzimas narsaga tortişmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "supportive",
+    "ru": "готовый оказать поддержку",
+    "uz": "qöllab-quvvatlovçi",
+    "level": "B1",
+    "category": "общение"
+  },
+  {
+    "en": "withdraw",
+    "ru": "снимать наличные в банкомате",
+    "uz": "naqd pul yeçib olmoq",
+    "level": "B1",
+    "category": "финансы"
+  },
+  {
+    "en": "transaction",
+    "ru": "финансовая операция/транзакция",
+    "uz": "pul ötqazmasi/operatsiya",
+    "level": "B1",
+    "category": "финансы"
+  },
+  {
+    "en": "debtor",
+    "ru": "должник/заемщик средств",
+    "uz": "qarzdor",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "reimburse",
+    "ru": "возмещать служебные расходы",
+    "uz": "xarajatlarni qoplab bermoq",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "lucrative",
+    "ru": "высокодоходный/прибыльный",
+    "uz": "juda foydali/daromadli",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "frugal",
+    "ru": "бережливый/экономный в тратах",
+    "uz": "tejamkor/iqtisodiy",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "splurge",
+    "ru": "транжирить/сорить деньгами",
+    "uz": "pulni sovurmoq/keraksiz sarflamoq",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "savings",
+    "ru": "денежные накопления/сбережения",
+    "uz": "jamğarma/tejangan pul",
+    "level": "B1",
+    "category": "финансы"
+  },
+  {
+    "en": "literacy",
+    "ru": "грамотность населения",
+    "uz": "savodxonlik",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "syllabus",
+    "ru": "краткий план учебного курса",
+    "uz": "öquv dasturi mavzulari",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "extracurricular",
+    "ru": "внеурочный/факультативный",
+    "uz": "darsdan taşqari/fakultativ",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "dissertation",
+    "ru": "диссертационная работа",
+    "uz": "dissertatsiya/ilmiy iş",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "peer review",
+    "ru": "экспертная оценка коллегами",
+    "uz": "mutaxassislar körigi/taqriz",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "alumni",
+    "ru": "выпускники учебного заведения",
+    "uz": "bitiruvçilar",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "enroll",
+    "ru": "зачислять/записываться на курс",
+    "uz": "öqişga qabul qilinmoq/yozilmoq",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "dropout",
+    "ru": "бросивший учебу студент",
+    "uz": "öqişni taşlab ketgan şaxs",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "tuition fee",
+    "ru": "плата за обучение/контракт",
+    "uz": "öqiş tölövi/kontrakt",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "vocational",
+    "ru": "профессионально-технический",
+    "uz": "kasb-hunarga oid",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "internship",
+    "ru": "производственная стажировка",
+    "uz": "amaliyot/stajirovka",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "mentorship",
+    "ru": "наставничество/менторство",
+    "uz": "ustozlik/murabbiylik",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "discipline",
+    "ru": "учебная дисциплина/порядок",
+    "uz": "tartib-intizom/soha",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "workshop",
+    "ru": "практический семинар/мастер-класс",
+    "uz": "amaliy seminar/trening",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "acquire",
+    "ru": "приобретать новые навыки",
+    "uz": "könikma orttirmoq/egallamoq",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "memorize",
+    "ru": "заучивать наизусть",
+    "uz": "yod olmoq/eslab qolmoq",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "comprehension",
+    "ru": "понимание прочитанного текста",
+    "uz": "matnni tuşuniş darajasi",
+    "level": "B2",
+    "category": "образование"
+  },
+  {
+    "en": "fluent",
+    "ru": "свободно владеющий речью",
+    "uz": "ravon sözlaşuvçi",
+    "level": "B1",
+    "category": "образование"
+  },
+  {
+    "en": "simmer",
+    "ru": "тушить на медленном огне",
+    "uz": "past olovda qaynatmoq",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "whisk",
+    "ru": "взбивать венчиком",
+    "uz": "köpirtirmoq",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "leftovers",
+    "ru": "остатки приготовленной еды",
+    "uz": "ortib qolgan taom",
+    "level": "B1",
+    "category": "быт"
+  },
+  {
+    "en": "seasoning",
+    "ru": "пищевая приправа/специи",
+    "uz": "ziravor/ta‘m beruvçi vosita",
+    "level": "B1",
+    "category": "быт"
+  },
+  {
+    "en": "perishable",
+    "ru": "скоропортящийся продукт",
+    "uz": "tez buziladigan",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "expiration date",
+    "ru": "срок годности товара",
+    "uz": "yaroqlilik muddati",
+    "level": "B1",
+    "category": "торговля"
+  },
+  {
+    "en": "clutter",
+    "ru": "захламленность/беспорядок",
+    "uz": "tartibsizlik/ortiqça buyumlar",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "tidy up",
+    "ru": "наводить порядок в комнате",
+    "uz": "tartibga keltirmoq/yiğiştirmoq",
+    "level": "B1",
+    "category": "быт"
+  },
+  {
+    "en": "scrub",
+    "ru": "оттирать щеткой дочиста",
+    "uz": "çötka bilan qirib tozalamoq",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "ironing",
+    "ru": "глажение белья утюгом",
+    "uz": "dazmollaş",
+    "level": "B1",
+    "category": "быт"
+  },
+  {
+    "en": "mending",
+    "ru": "починка мелких вещей",
+    "uz": "mayda narsalarni tuzatiş",
+    "level": "B2",
+    "category": "быт"
+  },
+  {
+    "en": "itinerary",
+    "ru": "план маршрута поездки",
+    "uz": "sayohat yönalişi rejasi",
+    "level": "B2",
+    "category": "путешествия"
+  },
+  {
+    "en": "shuttle",
+    "ru": "маршрутный трансфер/челнок",
+    "uz": "qatnovçi avtobus/şatl",
+    "level": "B1",
+    "category": "путешествия"
+  },
+  {
+    "en": "cabin crew",
+    "ru": "летный экипаж лайнера",
+    "uz": "samolyot xizmatçilari/ekipaj",
+    "level": "B2",
+    "category": "путешествия"
+  },
+  {
+    "en": "car rental",
+    "ru": "прокат автомобилей",
+    "uz": "avtomobil ijarasi",
+    "level": "B1",
+    "category": "путешествия"
+  },
+  {
+    "en": "guided tour",
+    "ru": "экскурсия с гидом",
+    "uz": "yölboşçili ekskursiya",
+    "level": "B1",
+    "category": "путешествия"
+  },
+  {
+    "en": "hitchhike",
+    "ru": "путешествовать автостопом",
+    "uz": "yölovçi maşinada tekinga yurmoq",
+    "level": "B2",
+    "category": "путешествия"
+  },
+  {
+    "en": "jet lag",
+    "ru": "смена часовых поясов/синдром",
+    "uz": "vaqt mintaqasi özgarişi xastaligi",
+    "level": "B2",
+    "category": "путешествия"
+  },
+  {
+    "en": "ferry",
+    "ru": "пассажирский паром",
+    "uz": "parom/kemaça",
+    "level": "B1",
+    "category": "путешествия"
+  },
+  {
+    "en": "cruise",
+    "ru": "морской круиз",
+    "uz": "dengiz sayohati/kruiz",
+    "level": "B1",
+    "category": "путешествия"
+  },
+  {
+    "en": "hostel",
+    "ru": "недорогая гостиница/хостел",
+    "uz": "arzon yotoqxona/xostel",
+    "level": "B1",
+    "category": "путешествия"
   }
 ];
