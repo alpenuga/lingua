@@ -58,17 +58,47 @@ function escapeHtml(str) {
 }
 
 function normalize(str) {
-  return String(str || '').trim().toLowerCase().replace(/[\.,-\/#!$%\^&\*;:{}=\-_`~()]/g, '');
+  return String(str || '')
+    .trim()
+    .toLowerCase()
+    .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()"'?]/g, '')
+    .replace(/\s+/g, ' ');
 }
 
 // Автоматический конвертер узбекской латиницы в реформу 2026 года (ö, ğ, ş, ç)
+// Поддерживает все виды апострофов: U+0027, U+0060, U+02BB, U+2018, U+2019, U+02BC
 function toUzbek2026(str) {
   if (!str) return '';
   return String(str)
-    .replace(/o['`ʻ‘]/gi, m => m[0] === 'O' ? 'Ö' : 'ö')
-    .replace(/g['`ʻ‘]/gi, m => m[0] === 'G' ? 'Ğ' : 'ğ')
+    .replace(/o['`ʻ‘’’ʼ]/gi, m => m[0] === 'O' ? 'Ö' : 'ö')
+    .replace(/g['`ʻ‘’’ʼ]/gi, m => m[0] === 'G' ? 'Ğ' : 'ğ')
     .replace(/sh/gi, m => m[0] === 'S' ? 'Ş' : 'ş')
     .replace(/ch/gi, m => m[0] === 'C' ? 'Ç' : 'ç');
+}
+
+// Посимвольный надежный парсер строк CSV (поддерживает и кавычки, и фразы с пробелами)
+function parseCSVLine(line) {
+  const result = [];
+  let cur = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        cur += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (ch === ',' && !inQuotes) {
+      result.push(cur.trim());
+      cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  result.push(cur.trim());
+  return result;
 }
 
 function matchAnswer(userAnswer, targetAnswer) {
@@ -96,15 +126,11 @@ function syncHeaderControls() {
   const selects = document.querySelectorAll('header select, select');
   selects.forEach(sel => {
     const opts = Array.from(sel.options).map(o => (o.value || o.text).toLowerCase());
-
-    // Тема
     const isTheme = opts.some(v => v.includes('light') || v.includes('dark') || v.includes('светл') || v.includes('темн') || v.includes('auto'));
     if (isTheme) {
       sel.value = currentTheme;
       sel.onchange = (e) => applyTheme(e.target.value);
     }
-
-    // Язык изучения (EN / UZ)
     const isLang = opts.some(v => v.includes('en') || v.includes('uz'));
     if (isLang) {
       Array.from(sel.options).forEach(opt => {
@@ -113,14 +139,12 @@ function syncHeaderControls() {
           sel.value = opt.value;
         }
       });
-
       sel.onchange = (e) => {
         const val = e.target.value.toLowerCase();
         currentTargetLang = val.includes('uz') ? 'uz' : 'en';
         try {
           localStorage.setItem('lingua-target-lang', currentTargetLang);
         } catch(err) {}
-
         if (routes[currentPage]) {
           routes[currentPage](document.getElementById('view'));
         }
@@ -141,63 +165,88 @@ function applyTheme(theme) {
   }
 }
 
+// ==========================================
 // 5. БАЗА ДАННЫХ И ХРАНИЛИЩЕ (LOCAL STORAGE)
+// ==========================================
+function getFreshStarter() {
+  const starter = (typeof window !== 'undefined' && Array.isArray(window.LINGUA_STARTER_WORDS)) 
+    ? window.LINGUA_STARTER_WORDS 
+    : [];
+  try {
+    return JSON.parse(JSON.stringify(starter));
+  } catch (e) {
+    return starter.slice();
+  }
+}
+
 function loadWords() {
   try {
-    const raw = localStorage.getItem('lingua-words-v1');
     const starter = getFreshStarter();
+    const raw = localStorage.getItem('lingua-words-v1');
 
     if (!raw) {
-      saveWords(starter);
+      if (starter.length > 0) saveWords(starter);
       return starter;
     }
 
     const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed) || parsed.length === 0) {
-      saveWords(starter);
+      if (starter.length > 0) saveWords(starter);
       return starter;
     }
 
-    // --- УМНОЕ СЛИЯНИЕ (GITHUB + LOCALSTORAGE) ---
+    if (starter.length === 0) {
+      return parsed;
+    }
+
+    // --- УМНОЕ НЕРАЗРУШАЮЩЕЕ СЛИЯНИЕ (GITHUB + LOCALSTORAGE) ---
     const map = new Map();
 
-    // 1. Загружаем все свежие слова из файла data-words.js
+    // 1. Сначала загружаем свежие слова из data-words.js
     starter.forEach(w => {
       if (w && w.en) {
-        map.set(w.en.trim().toLowerCase(), { ...w });
+        const key = normalize(w.en);
+        map.set(key, {
+          en: String(w.en).trim(),
+          ru: String(w.ru || '').trim(),
+          uz: toUzbek2026(String(w.uz || '')).trim(),
+          level: (w.level || 'A1').toUpperCase().trim(),
+          category: String(w.category || 'общее').trim()
+        });
       }
     });
 
-    // 2. Объединяем с локальными данными (сохраняя прогресс SRS и избранное)
+    // 2. Накладываем данные из LocalStorage (сохраняя прогресс SRS, пользовательские слова и статус)
+    let isChanged = false;
     parsed.forEach(w => {
       if (w && w.en) {
-        const key = w.en.trim().toLowerCase();
+        const key = normalize(w.en);
         if (map.has(key)) {
           const fresh = map.get(key);
           map.set(key, {
-            ...w, // сохраняем историю изучения, интервалы SRS и статус
-            ru: fresh.ru || w.ru, // берем свежий русский перевод
-            uz: fresh.uz || w.uz, // берем свежий узбекский (2026)
-            category: fresh.category || w.category, // берем категорию на русском
-            level: fresh.level || w.level
+            ...w,
+            ru: fresh.ru || w.ru,
+            uz: fresh.uz || w.uz,
+            level: fresh.level || w.level,
+            category: fresh.category || w.category
           });
         } else {
-          // Слово, добавленное пользователем вручную
           map.set(key, w);
+          isChanged = true;
         }
       }
     });
 
     const merged = Array.from(map.values());
 
-    // Если база пополнилась новыми словами — обновляем LocalStorage
-    if (merged.length !== parsed.length) {
+    // Если база пополнилась новыми словами из GitHub — сохраняем в LocalStorage
+    if (merged.length !== parsed.length || isChanged) {
       saveWords(merged);
     }
 
     return merged;
   } catch (e) {
-    console.error('Ошибка слияния словаря:', e);
+    console.error('Ошибка в loadWords:', e);
     return getFreshStarter();
   }
 }
@@ -205,7 +254,9 @@ function loadWords() {
 function saveWords(words) {
   try {
     localStorage.setItem('lingua-words-v1', JSON.stringify(words));
-  } catch (e) {}
+  } catch (e) {
+    console.error('Ошибка сохранения в LocalStorage:', e);
+  }
 }
 
 function getLessonsProgress() {
@@ -493,7 +544,6 @@ window.verifyScrambleAnswer = function() {
   const currentDrill = lessonDrillQueue[0];
   const userAnswer = drillConstructedTokens.join(' ').trim();
   const correctAnswer = currentDrill.correct.trim();
-
   const feedbackEl = document.getElementById('drillFeedback');
   const btnCheck = document.getElementById('btnCheckDrill');
 
@@ -502,7 +552,6 @@ window.verifyScrambleAnswer = function() {
     feedbackEl.innerHTML = `<b>Верно!</b><br><span>${escapeHtml(correctAnswer)}</span>`;
     if (btnCheck) btnCheck.disabled = true;
     speak(correctAnswer, 'en-US');
-
     setTimeout(() => {
       lessonDrillQueue.shift();
       drillConstructedTokens = [];
@@ -515,7 +564,6 @@ window.verifyScrambleAnswer = function() {
       <span style="font-size:0.8rem; margin-top:0.25rem; display:inline-block;">⚠️ Вопрос вернётся в конце очереди.</span>
     `;
     if (btnCheck) btnCheck.disabled = true;
-
     setTimeout(() => {
       const failed = lessonDrillQueue.shift();
       lessonDrillQueue.push(failed);
@@ -532,6 +580,7 @@ function renderQuiz(container) {
     container.innerHTML = `<div class="card" style="text-align:center; padding:2rem;">Недостаточно слов в словаре.</div>`;
     return;
   }
+
   if (!quizQuestion) {
     const correctWord = words[Math.floor(Math.random() * words.length)];
     const options = [correctWord];
@@ -544,6 +593,7 @@ function renderQuiz(container) {
     options.sort(() => Math.random() - 0.5);
     quizQuestion = { correct: correctWord, options: options };
   }
+
   const isUzMode = currentTargetLang === 'uz';
   const promptWord = isUzMode ? toUzbek2026(quizQuestion.correct.uz) : quizQuestion.correct.en;
   const promptAudio = isUzMode ? quizQuestion.correct.uz : quizQuestion.correct.en;
@@ -555,6 +605,7 @@ function renderQuiz(container) {
         <span class="lesson-badge">🎯 ${isUzMode ? 'O\'zbek tili testi' : 'English Quiz'}</span>
         <span style="font-size:0.9rem; font-weight:700;">Серия: 🔥 ${quizStreak}</span>
       </div>
+
       <div class="card" style="text-align:center; padding:1.5rem 1rem; width:100%; box-sizing:border-box;">
         <span class="lesson-badge">${escapeHtml(quizQuestion.correct.level || 'A1')}</span>
         <h2 style="font-size:1.8rem; margin:0.75rem 0 0.35rem 0; word-break:break-word;">
@@ -563,7 +614,6 @@ function renderQuiz(container) {
         <button class="btn" style="padding:0.35rem 0.8rem; font-size:0.85rem; margin-bottom:0.5rem;" 
                 onclick="speak('${escapeHtml(promptAudio.replace(/'/g, "\\'"))}', '${promptLang}')">🔊 Произношение</button>
         
-        <!-- Кнопки вариантов: четко в столбик, крупный текст и высокая контрастность -->
         <div style="display:flex; flex-direction:column; gap:0.75rem; margin-top:1rem; width:100%; box-sizing:border-box;">
           ${quizQuestion.options.map((opt, i) => {
             const primaryText = escapeHtml(opt.ru.split('/')[0].trim());
@@ -614,7 +664,6 @@ window.handleQuizAnswer = function(chosenIdx, btnElem) {
 function renderFlashcards(container) {
   const allWords = loadWords();
   const levels = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-
   fcFilteredWords = fcLevel === 'ALL' 
     ? allWords 
     : allWords.filter(w => (w.level || '').toUpperCase() === fcLevel);
@@ -633,6 +682,7 @@ function renderFlashcards(container) {
 
   if (fcIndex >= fcFilteredWords.length) fcIndex = 0;
   if (fcIndex < 0) fcIndex = fcFilteredWords.length - 1;
+
   const word = fcFilteredWords[fcIndex];
   const isUzMode = currentTargetLang === 'uz';
 
@@ -722,7 +772,6 @@ window.speakFcCurrent = function(e, text, lang) {
 // ===========================================
 // МОДУЛЬ: ДИАЛОГИ И СИТУАЦИИ (SITUATIONS)
 // ===========================================
-
 let currentSitFilter = 'all';
 let currentSitId = null;
 let sitTranslationsVisible = false;
@@ -731,10 +780,8 @@ let sitLineLangOverrides = {};
 function renderSituations() {
   const view = document.getElementById('view');
   if (!view) return;
-
   const sits = typeof SITUATIONS_DATA !== 'undefined' ? SITUATIONS_DATA : [];
   const levels = ['all', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-
   const filtered = currentSitFilter === 'all' 
     ? sits 
     : sits.filter(s => (s.level || 'A1').toUpperCase() === currentSitFilter.toUpperCase());
@@ -747,7 +794,6 @@ function renderSituations() {
       </p>
     </div>
 
-    <!-- Фильтры по уровням -->
     <div style="display:flex; gap:6px; overflow-x:auto; padding:4px 2px 12px 2px; margin-bottom:12px; scrollbar-width:none;">
       ${levels.map(lvl => `
         <button class="btn btn-sm ${currentSitFilter === lvl ? 'btn-primary' : 'btn-outline'}" 
@@ -758,7 +804,6 @@ function renderSituations() {
       `).join('')}
     </div>
 
-    <!-- Список ситуаций -->
     <div style="display:flex; flex-direction:column; gap:12px;">
       ${filtered.length === 0 ? `
         <div class="card text-center" style="padding:32px 16px;">
@@ -768,9 +813,7 @@ function renderSituations() {
         const titleText = (sit.title && typeof sit.title === 'object')
           ? (sit.title.ru || sit.title.uz || sit.title.en)
           : (sit.title || 'Ситуация');
-
         const linesCount = (sit.dialog || sit.lines || []).length;
-
         return `
           <div class="card" style="padding:16px; border-radius:14px; display:flex; flex-direction:column; gap:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center;">
@@ -785,7 +828,6 @@ function renderSituations() {
             <div style="font-weight:600; font-size:1.05rem; line-height:1.35;">
               ${escapeHtml(toUzbek2026(titleText))}
             </div>
-
             <button class="btn btn-primary" onclick="openSituation('${sit.id}')" 
                     style="width:100%; border-radius:10px; padding:10px; font-weight:600; margin-top:4px;">
               Открыть диалог ▶
@@ -812,10 +854,8 @@ function openSituation(id) {
 function renderSituationDetail(id) {
   const view = document.getElementById('view');
   if (!view) return;
-
   const sits = typeof SITUATIONS_DATA !== 'undefined' ? SITUATIONS_DATA : [];
   const sit = sits.find(s => s.id === id);
-
   if (!sit) {
     view.innerHTML = `
       <div class="card text-center" style="padding:24px;">
@@ -830,7 +870,6 @@ function renderSituationDetail(id) {
   const isUzTarget = currentTargetLang === 'uz';
 
   view.innerHTML = `
-    <!-- Кнопки управления строго на русском языке -->
     <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px;">
       <button class="btn btn-primary" onclick="renderSituations()" 
               style="padding:8px 14px; border-radius:10px; font-weight:600; font-size:0.9rem;">
@@ -846,7 +885,6 @@ function renderSituationDetail(id) {
       </div>
     </div>
 
-    <!-- Кнопка перевода -->
     <div style="margin-bottom:16px;">
       <button class="btn btn-primary" onclick="toggleSitTranslations()" 
               style="width:100%; border-radius:10px; padding:9px 14px; font-size:0.9rem; font-weight:600;">
@@ -854,18 +892,14 @@ function renderSituationDetail(id) {
       </button>
     </div>
 
-    <!-- Сообщения чата -->
     <div style="display:flex; flex-direction:column; gap:14px; margin-bottom:30px;">
       ${lines.map((line, idx) => {
         const isUser = line.speaker === 'You' || line.speaker === 'Anna' || line.isUser;
-        
         const uzText = toUzbek2026(line.uz || line.textUz || line.uzbek || '');
         const enText = line.en || line.textEn || line.text || '';
         const ruText = line.ru || line.translation || line.textRu || '';
-
         const activeLang = sitLineLangOverrides[idx] || (isUzTarget ? 'uz' : 'en');
 
-        // Защита от пустого баббла: если узбекского нет, показать английский
         let mainDisplayText = '';
         if (activeLang === 'uz') {
           mainDisplayText = uzText || enText || ruText || '...';
@@ -878,7 +912,6 @@ function renderSituationDetail(id) {
             <span style="font-size:0.75rem; opacity:0.65; margin-bottom:3px; padding:0 4px;">
               ${escapeHtml(line.speaker || (isUser ? 'You' : 'Speaker'))}
             </span>
-
             <div style="
               max-width:85%;
               background:${isUser ? '#1e3a8a' : '#1e293b'};
@@ -894,8 +927,6 @@ function renderSituationDetail(id) {
               <div id="sit-bubble-text-${idx}" style="font-weight:500;">
                 ${escapeHtml(mainDisplayText)}
               </div>
-
-              <!-- Перевод -->
               <div id="sit-trans-${idx}" style="
                 display:${sitTranslationsVisible ? 'block' : 'none'}; 
                 margin-top:8px; 
@@ -910,8 +941,6 @@ function renderSituationDetail(id) {
                 ${(activeLang === 'en' && uzText) ? `<div style="opacity:0.8; margin-top:3px;">🇺🇿 ${escapeHtml(uzText)}</div>` : ''}
               </div>
             </div>
-
-            <!-- Кнопки озвучки и переключения -->
             <div style="display:flex; gap:6px; margin-top:5px; padding:0 2px;">
               <button class="btn btn-sm ${activeLang === 'uz' ? 'btn-primary' : 'btn-outline'}" 
                       onclick="switchLineLanguage(${idx}, 'uz')"
@@ -940,7 +969,6 @@ function toggleSitTranslations() {
 
 function switchLineLanguage(lineIdx, lang) {
   sitLineLangOverrides[lineIdx] = lang;
-  
   const sits = typeof SITUATIONS_DATA !== 'undefined' ? SITUATIONS_DATA : [];
   const sit = sits.find(s => s.id === currentSitId);
   if (sit) {
@@ -956,7 +984,6 @@ function switchLineLanguage(lineIdx, lang) {
       }
     }
   }
-
   renderSituationDetail(currentSitId);
 }
 
@@ -964,7 +991,6 @@ function switchLineLanguage(lineIdx, lang) {
 function renderPronunciation(container) {
   const words = loadWords();
   const sampleWords = words.slice(0, 25);
-
   container.innerHTML = `
     <div style="max-width:720px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
       <div>
@@ -973,7 +999,6 @@ function renderPronunciation(container) {
           Тренируйте правильное произношение и слуховое восприятие для экзаменов
         </p>
       </div>
-
       <div class="card" style="padding:1.25rem;">
         <div style="display:flex; flex-direction:column; gap:0.75rem;">
           ${sampleWords.map(w => {
@@ -1041,27 +1066,21 @@ function renderDictionary(container) {
                 <th style="padding:0.65rem 0.85rem;">Аудио</th>
               </tr>
             </thead>
-            <tbody id="dictTableBody">
-              <!-- Строки таблицы обновляются изолированно -->
-            </tbody>
+            <tbody id="dictTableBody"></tbody>
           </table>
         </div>
         <div id="dictTableNotice" style="text-align:center; padding:0.6rem; font-size:0.8rem; color:var(--text-muted);"></div>
       </div>
     </div>
   `;
-
-  // Отрисовываем строки после сборки скелета
   updateDictRowsOnly();
 }
 
-// Функция обновляет ТОЛЬКО строки таблицы, не трогая поле ввода
 function updateDictRowsOnly() {
   const tbody = document.getElementById('dictTableBody');
   const counter = document.getElementById('dictCounter');
   const notice = document.getElementById('dictTableNotice');
   if (!tbody) return;
-
   const words = loadWords();
   const q = dictSearchQuery.toLowerCase().trim();
   
@@ -1112,7 +1131,7 @@ function updateDictRowsOnly() {
 
 window.handleDictSearch = function(val) {
   dictSearchQuery = val;
-  updateDictRowsOnly(); // Больше нет сброса фокуса!
+  updateDictRowsOnly();
 };
 
 window.setDictLevel = function(lvl) {
@@ -1121,7 +1140,6 @@ window.setDictLevel = function(lvl) {
 };
 
 // --- 🔁 ПОВТОР (REVIEW / SRS) ---
-// Вспомогательная функция для вставки буквы в инпут
 window.insertCharSrs = function(char) {
   const input = document.getElementById('srsInput');
   if (!input) return;
@@ -1139,15 +1157,15 @@ function renderReview(container) {
     container.innerHTML = `<div class="card" style="text-align:center; padding:2rem;">Словарь пуст.</div>`;
     return;
   }
+
   if (!srsCurrentCard) {
     srsCurrentCard = words[Math.floor(Math.random() * words.length)];
   }
+
   const isUzMode = currentTargetLang === 'uz';
   const cardPrompt = isUzMode ? toUzbek2026(srsCurrentCard.uz) : srsCurrentCard.en;
   const audioText = isUzMode ? srsCurrentCard.uz : srsCurrentCard.en;
   const audioLang = isUzMode ? 'uz-UZ' : 'en-US';
-
-  // Буквы 2026 нужны ТОЛЬКО если карточка на английском, а вбивать можно на узбекском!
   const showUzKeyboard = !isUzMode;
   const uzLetters = ['ö', 'ğ', 'ş', 'ç', 'Ö', 'Ğ', 'Ş', 'Ç'];
 
@@ -1171,7 +1189,6 @@ function renderReview(container) {
                  placeholder="Введите перевод..." style="width:100%; box-sizing:border-box; margin-bottom:${showUzKeyboard ? '0.5rem' : '1rem'};" />
           
           ${showUzKeyboard ? `
-            <!-- Панель букв 2026: отображается ТОЛЬКО если целевой перевод может быть на узбекском -->
             <div style="display:flex; gap:5px; justify-content:center; flex-wrap:wrap; margin-bottom:1rem;">
               ${uzLetters.map(ch => `
                 <button type="button" class="btn" style="padding:5px 12px; font-weight:700; font-size:1.05rem; border-radius:8px;" 
@@ -1236,7 +1253,6 @@ function renderEditor(container) {
           Добавление новых терминов (узбекский автоматически адаптируется под стандарт 2026 г.)
         </p>
       </div>
-
       <div class="card" style="padding:1.25rem;">
         <form onsubmit="handleAddNewWord(event)">
           <div style="margin-bottom:0.75rem;">
@@ -1290,7 +1306,7 @@ window.handleAddNewWord = function(e) {
   const existingIdx = words.findIndex(w => normalize(w.en) === normKey);
 
   if (existingIdx >= 0) {
-    words[existingIdx] = { en, ru, uz, level, category };
+    words[existingIdx] = { ...words[existingIdx], en, ru, uz, level, category };
   } else {
     words.unshift({ en, ru, uz, level, category });
   }
@@ -1305,7 +1321,7 @@ function renderData(container) {
   container.innerHTML = `
     <div style="max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
       <h2>💾 Управление данными</h2>
-
+      
       <div class="card" style="padding:1.25rem;">
         <h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">Тема оформления</h3>
         <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
@@ -1316,19 +1332,28 @@ function renderData(container) {
       </div>
 
       <div class="card" style="padding:1.25rem;">
-        <h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">Умный импорт (отсечение лишнего + 2026 UZ)</h3>
+        <h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">Синхронизация словаря</h3>
         <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">
-          Загрузите ваш файл JSON с хвостами (srs, progress) или CSV. Движок сам очистит мусор и переведёт узбекский на стандарт 2026 года:
+          Если на GitHub был загружен обновленный data-words.js, нажмите для объединения без сброса вашего прогресса:
+        </p>
+        <button class="btn btn-primary" style="width:100%; margin-bottom:0.5rem;" onclick="forceSyncWithStarter()">
+          🔄 Принудительно объединить с data-words.js
+        </button>
+      </div>
+
+      <div class="card" style="padding:1.25rem;">
+        <h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">Умный импорт и экспорт</h3>
+        <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">
+          Загрузите CSV или JSON. Движок сам очистит мусор и переведёт узбекский на стандарт 2026 года:
         </p>
         <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
           <input type="file" id="smartJsonInput" accept=".json" style="display:none;" onchange="handleSmartJSONImport(event)" />
           <input type="file" id="dataCsvInput" accept=".csv" style="display:none;" onchange="handleCSVImport(event)" />
-
-          <button class="btn btn-primary" onclick="document.getElementById('smartJsonInput').click()">
-            Загрузить JSON (любой формат) 📥
-          </button>
-          <button class="btn" onclick="document.getElementById('dataCsvInput').click()">
+          <button class="btn btn-primary" onclick="document.getElementById('dataCsvInput').click()">
             Загрузить CSV 📥
+          </button>
+          <button class="btn" onclick="document.getElementById('smartJsonInput').click()">
+            Загрузить JSON 📥
           </button>
           <button class="btn" onclick="downloadCleanStarterJS()">
             Скачать чистый data-words.js 📦
@@ -1339,7 +1364,7 @@ function renderData(container) {
       <div class="card" style="padding:1.25rem; border-color:rgba(239, 68, 68, 0.4);">
         <h3 style="margin:0 0 0.5rem 0; color:#ef4444; font-size:1.1rem;">Сброс данных</h3>
         <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">
-          Сброс очистит LocalStorage и вернет стартовую базу.
+          Сброс полностью очистит LocalStorage и вернёт стартовую базу.
         </p>
         <button class="btn" style="border-color:#ef4444; color:#ef4444;" onclick="resetAllProgress()">
           Сбросить локальные данные ⚠️
@@ -1350,16 +1375,54 @@ function renderData(container) {
 }
 
 // 7. ОБРАБОТЧИКИ ИМПОРТА И ЭКСПОРТА
+window.forceSyncWithStarter = function() {
+  const starter = getFreshStarter();
+  if (!starter || starter.length === 0) {
+    alert('Файл data-words.js пуст или ещё загружается.');
+    return;
+  }
+  const current = loadWords();
+  const map = new Map();
+
+  // Добавляем слова из starter (data-words.js)
+  starter.forEach(w => {
+    if (w && w.en) {
+      map.set(normalize(w.en), {
+        en: String(w.en).trim(),
+        ru: String(w.ru || '').trim(),
+        uz: toUzbek2026(String(w.uz || '')).trim(),
+        level: (w.level || 'A1').toUpperCase().trim(),
+        category: String(w.category || 'общее').trim()
+      });
+    }
+  });
+
+  // Накладываем текущие локальные
+  current.forEach(w => {
+    if (w && w.en) {
+      const k = normalize(w.en);
+      if (map.has(k)) {
+        map.set(k, { ...w, ...map.get(k) });
+      } else {
+        map.set(k, w);
+      }
+    }
+  });
+
+  const merged = Array.from(map.values());
+  saveWords(merged);
+  alert(`Синхронизация успешна! В базе теперь: ${merged.length} слов.`);
+  navigate('dictionary');
+};
+
 window.handleSmartJSONImport = function(e) {
   const file = e.target.files && e.target.files[0];
   if (!file) return;
-
   const reader = new FileReader();
   reader.onload = function(evt) {
     try {
       let rawData = JSON.parse(evt.target.result);
       let wordList = [];
-
       if (Array.isArray(rawData)) {
         wordList = rawData;
       } else if (rawData && Array.isArray(rawData.words)) {
@@ -1386,7 +1449,9 @@ window.handleSmartJSONImport = function(e) {
       wordList.forEach(item => {
         if (item && item.en && (item.ru || item.uz)) {
           const key = normalize(item.en);
+          const prev = map.get(key) || {};
           map.set(key, {
+            ...prev,
             en: String(item.en).trim(),
             ru: String(item.ru || '').trim(),
             uz: toUzbek2026(String(item.uz || item.uzb || '')).trim(),
@@ -1411,7 +1476,6 @@ window.handleSmartJSONImport = function(e) {
 window.handleCSVImport = function(e) {
   const file = e.target.files && e.target.files[0];
   if (!file) return;
-
   const reader = new FileReader();
   reader.onload = function(evt) {
     try {
@@ -1425,17 +1489,25 @@ window.handleCSVImport = function(e) {
 
       let added = 0;
       for (let i = 1; i < lines.length; i++) {
-        const row = lines[i].match(/(".*?"|[^",\s]+)(?=\s*,|\s*$)/g) || lines[i].split(',');
+        const row = parseCSVLine(lines[i]);
         if (row && row.length >= 3) {
-          const clean = row.map(c => c.replace(/^"|"$/g, '').trim());
-          const en = clean[0];
-          const ru = clean[1];
-          const uz = toUzbek2026(clean[2]);
-          const level = (clean[3] || 'A1').toUpperCase();
-          const category = clean[4] || 'общее';
+          const en = row[0].replace(/^"|"$/g, '').trim();
+          const ru = row[1].replace(/^"|"$/g, '').trim();
+          const uz = toUzbek2026(row[2].replace(/^"|"$/g, '').trim());
+          const level = (row[3] || 'A1').replace(/^"|"$/g, '').trim().toUpperCase();
+          const category = (row[4] || 'общее').replace(/^"|"$/g, '').trim();
 
           if (en && ru) {
-            map.set(normalize(en), { en, ru, uz, level, category });
+            const key = normalize(en);
+            const prev = map.get(key) || {};
+            map.set(key, {
+              ...prev,
+              en,
+              ru,
+              uz,
+              level,
+              category
+            });
             added++;
           }
         }
@@ -1455,11 +1527,11 @@ window.handleCSVImport = function(e) {
 window.downloadCleanStarterJS = function() {
   const words = loadWords();
   const cleanArray = words.map(w => ({
-    en: w.en,
-    ru: w.ru,
-    uz: toUzbek2026(w.uz),
-    level: w.level || 'A1',
-    category: w.category || 'общее'
+    en: String(w.en || '').trim().replace(/\s+/g, ' '),
+    ru: String(w.ru || '').trim().replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' '),
+    uz: toUzbek2026(String(w.uz || '').trim().replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' ')),
+    level: (w.level || 'A1').toUpperCase().trim(),
+    category: String(w.category || 'общее').trim()
   }));
 
   const jsContent = `// data-words.js — Чистая академическая база Lingua Master (2026 Uzbek Reform)\n` +
@@ -1476,9 +1548,16 @@ window.exportWordsCSV = function() {
   const words = loadWords();
   let csv = 'en,ru,uz,level,category\n';
   words.forEach(w => {
-    const row = [w.en, w.ru, toUzbek2026(w.uz), w.level, w.category].map(f => `"${String(f || '').replace(/"/g, '""')}"`);
+    const cleanEn = String(w.en || '').trim();
+    const cleanRu = String(w.ru || '').trim().replace(/\s*\/\s*/g, '/');
+    const cleanUz = toUzbek2026(String(w.uz || '').trim().replace(/\s*\/\s*/g, '/'));
+    const cleanLvl = (w.level || 'A1').toUpperCase().trim();
+    const cleanCat = String(w.category || 'общее').trim();
+
+    const row = [cleanEn, cleanRu, cleanUz, cleanLvl, cleanCat].map(f => `"${f.replace(/"/g, '""')}"`);
     csv += row.join(',') + '\n';
   });
+
   const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
@@ -1518,7 +1597,6 @@ const routes = {
 function navigate(page) {
   if (!routes[page]) page = 'home';
   currentPage = page;
-
   document.querySelectorAll('button[data-page]').forEach(btn => {
     if (btn.getAttribute('data-page') === page) {
       btn.classList.add('active');
@@ -1526,7 +1604,6 @@ function navigate(page) {
       btn.classList.remove('active');
     }
   });
-
   const view = document.getElementById('view');
   if (view) {
     routes[page](view);
@@ -1543,7 +1620,6 @@ document.addEventListener('DOMContentLoaded', () => {
       if (p) navigate(p);
     }
   });
-
   syncHeaderControls();
   navigate('home');
 });
