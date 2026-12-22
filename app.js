@@ -911,7 +911,7 @@ function switchLineLanguage(lineIdx, lang) {
         : (line.en || line.textEn || line.text || '');
       
       if (textToSpeak) {
-        speakText(textToSpeak, lang === 'uz' ? 'uz-UZ' : 'en-US');
+        speak(textToSpeak, lang === 'uz' ? 'uz-UZ' : 'en-US');
       }
     }
   }
