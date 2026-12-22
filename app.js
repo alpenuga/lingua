@@ -184,20 +184,31 @@ function uzbekToCyrillic(text) {
 
 function getUzbekAudioUrl(word) {
   let clean = String(word).split('/')[0].split('(')[0].trim();
-  const lower = clean.toLowerCase();
+  const lower = clean.toLowerCase().replace(/[.,!?;:]/g, '');
 
-  // Принудительно отдаем слова suv и it русскому синтезатору Google в кириллице:
-  // он читает идеально чисто [сув] и [ит], исключая английскую аббревиатуру SUV
-  if (lower === 'suv' || lower === 'suv.') {
-    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent('сув');
-  }
-  if (lower === 'it' || lower === 'it.') {
-    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent('ит');
+  // Словарь исключений: слова, где турецкий движок глотает буквы (barqaror -> барарор)
+  // или читает как английскую аббревиатуру (suv -> эс-ю-ви).
+  // Их отправляем русскому диктору в кириллице: идеальная чёткость всех согласных!
+  const ruFixes = {
+    'suv': 'сув',
+    'it': 'ит',
+    'barqaror': 'баркарор',
+    'barqarorlik': 'баркарорлик',
+    'nobarqaror': 'нобаркарор',
+    'orqali': 'оркали',
+    'taraqqiyot': 'тараккиёт',
+    'iqtisodiyot': 'иктисодиёт'
+  };
+
+  if (ruFixes[lower]) {
+    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent(ruFixes[lower]);
   }
 
+  // Для остальных узбекских слов — тюркская фонетика
   let trClean = clean
     .replace(/\bsuv\b/gi, 'сув')
     .replace(/\bit\b/gi, 'ит')
+    .replace(/\bbarqaror\b/gi, 'баркарор')
     .replace(/q/gi, m => m === 'Q' ? 'K' : 'k')
     .replace(/x/gi, m => m === 'X' ? 'H' : 'h');
 
