@@ -428,7 +428,7 @@ window.LINGUA_STARTER_WORDS = [
     "category": "люди_базовое"
   },
   {
-    "en": "name",
+    "en": "name?",
     "ru": "зовут?",
     "uz": "nima?",
     "level": "A1",
@@ -960,7 +960,7 @@ window.LINGUA_STARTER_WORDS = [
     "category": "местоимения"
   },
   {
-    "en": "you",
+    "en": "you?",
     "ru": "дела?",
     "uz": "qandaysiz?",
     "level": "A1",
@@ -4278,7 +4278,7 @@ window.LINGUA_STARTER_WORDS = [
     "category": "дом_доп"
   },
   {
-    "en": "toilet",
+    "en": "toilet?",
     "ru": "туалет?",
     "uz": "qayerda?",
     "level": "A1",
@@ -5391,7 +5391,7 @@ window.LINGUA_STARTER_WORDS = [
     "category": "отель"
   },
   {
-    "en": "check-out",
+    "en": "checkout",
     "ru": "выезд из отеля",
     "uz": "mehmonxonadan çiqiş",
     "level": "A2",
@@ -37668,535 +37668,451 @@ window.LINGUA_STARTER_WORDS = [
     "category": "методология"
   },
   {
-    "en": "leveraged buyout",
-    "ru": "выкуп за счёт заёмных средств",
-    "uz": "qarz hisobiga sotib oliş",
-    "level": "C2",
-    "category": "финансы"
+    "en": "anxious",
+    "ru": "тревожный/беспокойный",
+    "uz": "xavotirli/bezovta",
+    "level": "B1",
+    "category": "эмоции"
   },
   {
-    "en": "quantitative easing",
-    "ru": "количественное смягчение",
-    "uz": "miqdoriy yumşatiş",
-    "level": "C2",
-    "category": "экономика"
+    "en": "confident",
+    "ru": "уверенный",
+    "uz": "işonçli/öziga işongan",
+    "level": "B1",
+    "category": "эмоции"
   },
   {
-    "en": "sovereign debt",
-    "ru": "государственный долг",
-    "uz": "davlat qarzi/suveren qarz",
-    "level": "C1",
-    "category": "экономика"
+    "en": "frustrated",
+    "ru": "разочарованный/расстроенный",
+    "uz": "hafsalasi pir bölgan/umidsizlangan",
+    "level": "B1",
+    "category": "эмоции"
   },
   {
-    "en": "amicus curiae",
-    "ru": "друг суда/не участвующее в деле лицо",
-    "uz": "sud dösti/xolis ekspert",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "grateful",
+    "ru": "благодарный",
+    "uz": "minnatdor/taşakkur bildiruvçi",
+    "level": "B1",
+    "category": "эмоции"
   },
   {
-    "en": "caveat emptor",
-    "ru": "пусть покупатель будет бдителен",
-    "uz": "xaridor ogoh bölsin qoidasi",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "enthusiastic",
+    "ru": "восторженный/увлеченный",
+    "uz": "şijoatli/iştiyoqmand",
+    "level": "B1",
+    "category": "эмоции"
   },
   {
-    "en": "compensatory damages",
-    "ru": "возмещение реального ущерба",
-    "uz": "yetkazilgan zararni qoplaş",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "sensitive",
+    "ru": "чувствительный",
+    "uz": "ta‘sirçan/nozik",
+    "level": "B1",
+    "category": "эмоции"
   },
   {
-    "en": "ex post facto",
-    "ru": "имеющий обратную силу",
-    "uz": "orqaga qaytuvçi kuçga ega",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "sensible",
+    "ru": "благоразумный/рассудительный",
+    "uz": "aql bilan iş tutadigan/mulohazali",
+    "level": "B1",
+    "category": "эмоции"
   },
   {
-    "en": "force majeure",
-    "ru": "непреодолимая сила/форс-мажор",
-    "uz": "fors-major/yengib bölmas kuç",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "candidate",
+    "ru": "кандидат/соискатель",
+    "uz": "nomzod/da‘vogar",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "juridical person",
-    "ru": "юридическое лицо",
-    "uz": "yuridik şaxs",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "employment",
+    "ru": "трудоустройство/занятость",
+    "uz": "iş bilan ta‘minlaniş/bandlik",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "locus standi",
-    "ru": "право на обращение в суд/процессуальная правоспособность",
-    "uz": "sudga murojaat qiliş huquqi",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "pension",
+    "ru": "пенсия",
+    "uz": "pensiya/nafaqa",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "mens rea",
-    "ru": "виновная воля/преступный умысел",
-    "uz": "aybli niyat/jinoyiy qasd",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "employer",
+    "ru": "работодатель",
+    "uz": "iş beruvçi/yollövçi",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "null and void",
-    "ru": "не имеющий юридической силы/ничтожный",
-    "uz": "yuridik kuçga ega bölmagan/bekor",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "employee",
+    "ru": "сотрудник/работник",
+    "uz": "xodim/işçi",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "pari passu",
-    "ru": "на равных основаниях/в равной степени",
-    "uz": "teng huquqda/mutanosib ravışda",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "temporary",
+    "ru": "временный",
+    "uz": "vaqtinçalik/muvaqqat",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "pro rata",
-    "ru": "пропорционально/соразмерно доле",
-    "uz": "mutanosib ravışda/hissaga qarab",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "permanent",
+    "ru": "постоянный",
+    "uz": "doimiy/muqim",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "quid pro quo",
-    "ru": "услуга за услугу/взаимная выгода",
-    "uz": "xizmat evaziga xizmat/özaro evaz",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "part-time",
+    "ru": "неполный рабочий день",
+    "uz": "töliq bölmagan iş kuni",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "sovereign immunity",
-    "ru": "судебный иммунитет государства",
-    "uz": "davlatning daxlsizlik huquqi",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "full-time",
+    "ru": "полный рабочий день",
+    "uz": "töliq iş kuni",
+    "level": "B1",
+    "category": "карьера"
   },
   {
-    "en": "specific performance",
-    "ru": "исполнение обязательства в натуре",
-    "uz": "majburiyatni asliça bajariş",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "departure",
+    "ru": "отправление/вылет",
+    "uz": "jönab ketiş/uçiş",
+    "level": "B1",
+    "category": "путешествия"
   },
   {
-    "en": "ultra vires",
-    "ru": "с превышением должностных полномочий",
-    "uz": "vakolat doirasidan taşqari",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "arrival",
+    "ru": "прибытие/прилет",
+    "uz": "yetib keliş/qöniş",
+    "level": "B1",
+    "category": "путешествия"
   },
   {
-    "en": "void ab initio",
-    "ru": "недействительный с момента заключения",
-    "uz": "boşidan bekor/yaroqsiz",
-    "level": "C2",
-    "category": "юриспруденция"
+    "en": "delayed",
+    "ru": "задержанный/отложенный",
+    "uz": "keçikkan/orqaga surilgan",
+    "level": "B1",
+    "category": "путешествия"
   },
   {
-    "en": "without prejudice",
-    "ru": "без ущерба для законных прав",
-    "uz": "huquqlarga zarar yetkazmagan holda",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "ticket office",
+    "ru": "билетная касса",
+    "uz": "çipta kassasi/bilet kassasi",
+    "level": "B1",
+    "category": "путешествия"
   },
   {
-    "en": "arbitrary detention",
-    "ru": "произвольное задержание",
-    "uz": "asossiz qamoqqa oliş",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "journey",
+    "ru": "поездка/путешествие",
+    "uz": "sayohat/safar",
+    "level": "B1",
+    "category": "путешествия"
   },
   {
-    "en": "bilateral treaty",
-    "ru": "двусторонний международный договор",
-    "uz": "ikki tomonlama şartnoma",
-    "level": "C1",
-    "category": "юриспруденция"
+    "en": "accommodation",
+    "ru": "жилье/размещение",
+    "uz": "turar joy/joylaşuv",
+    "level": "B1",
+    "category": "путешествия"
   },
   {
-    "en": "belligerent status",
-    "ru": "статус воюющей стороны",
-    "uz": "uruşayotgan tomon maqomi",
-    "level": "C2",
-    "category": "дипломатия"
+    "en": "sightseeing",
+    "ru": "осмотр достопримечательностей",
+    "uz": "diqqatga sazovor joylarni tomoşa qiliş",
+    "level": "B1",
+    "category": "путешествия"
   },
   {
-    "en": "buffer state",
-    "ru": "буферное государство",
-    "uz": "oraliq davlat/bufer davlat",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "disease",
+    "ru": "болезнь/заболевание",
+    "uz": "kasallik/xastalik",
+    "level": "B1",
+    "category": "здоровье"
   },
   {
-    "en": "casus belli",
-    "ru": "повод к войне/казус белли",
-    "uz": "uruş uçun bahona/sabab",
-    "level": "C2",
-    "category": "дипломатия"
+    "en": "dizzy",
+    "ru": "чувствующий головокружение",
+    "uz": "boşi aylanayotgan",
+    "level": "B1",
+    "category": "здоровье"
   },
   {
-    "en": "cessation of hostilities",
-    "ru": "прекращение боевых действий",
-    "uz": "harbiy harakatlarni töxtatiş",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "clinic",
+    "ru": "клиника/поликлиника",
+    "uz": "şifoxona/klinika",
+    "level": "B1",
+    "category": "здоровье"
   },
   {
-    "en": "charge d'affaires",
-    "ru": "поверенный в делах",
-    "uz": "işonçli vakil/muvaqqat elçi",
-    "level": "C2",
-    "category": "дипломатия"
+    "en": "permission",
+    "ru": "разрешение",
+    "uz": "ruxsat/ijtimoiy rozilik",
+    "level": "B1",
+    "category": "общение"
   },
   {
-    "en": "consular immunity",
-    "ru": "консульский иммунитет",
-    "uz": "konsullik daxlsizligi",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "discussion",
+    "ru": "обсуждение/дискуссия",
+    "uz": "muhokama/bahslaşuv",
+    "level": "B1",
+    "category": "общение"
   },
   {
-    "en": "demilitarized zone",
-    "ru": "демилитаризованная зона",
-    "uz": "harbiysizlaştirilgan hudud",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "apology",
+    "ru": "извинение",
+    "uz": "uzr/keçirim söraş",
+    "level": "B1",
+    "category": "общение"
   },
   {
-    "en": "diplomatic pouch",
-    "ru": "дипломатическая почта/вализа",
-    "uz": "diplomatik poçta/valiza",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "suggestion",
+    "ru": "предложение/совет",
+    "uz": "taklif/maslahat",
+    "level": "B1",
+    "category": "общение"
   },
   {
-    "en": "indigenous sovereignty",
-    "ru": "коренной суверенитет",
-    "uz": "tub xalqlarning suvereniteti",
-    "level": "C2",
-    "category": "дипломатия"
+    "en": "warning",
+    "ru": "предупреждение",
+    "uz": "ogohlantiriş",
+    "level": "B1",
+    "category": "общение"
   },
   {
-    "en": "memorandum of understanding",
-    "ru": "меморандум о взаимопонимании",
-    "uz": "anglaşuv memorandumi",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "encourage",
+    "ru": "ободрять/поощрять",
+    "uz": "dalda bermoq/ruhlandirmoq",
+    "level": "B1",
+    "category": "общение"
   },
   {
-    "en": "pariah state",
-    "ru": "государство-изгой",
-    "uz": "çetlatilgan davlat/yakkalangan davlat",
-    "level": "C2",
-    "category": "дипломатия"
+    "en": "accept",
+    "ru": "принимать/соглашаться",
+    "uz": "qabul qilmoq/rozi bölmoq",
+    "level": "B1",
+    "category": "общение"
   },
   {
-    "en": "persona non grata",
-    "ru": "нежелательное лицо/персона нон грата",
-    "uz": "nomaqbul şaxs",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "furniture",
+    "ru": "мебель",
+    "uz": "mebel/jihozlar",
+    "level": "B1",
+    "category": "быт"
   },
   {
-    "en": "sanction regime",
-    "ru": "режим санкций",
-    "uz": "sanksiyalar tartibi",
-    "level": "C1",
-    "category": "дипломатия"
+    "en": "maintenance",
+    "ru": "обслуживание/ремонт",
+    "uz": "texnik xizmat/ta‘mirlaş",
+    "level": "B1",
+    "category": "быт"
   },
   {
-    "en": "affective heuristic",
-    "ru": "аффективная эвристика",
-    "uz": "affektiv evristika/hissiy xulosa",
-    "level": "C2",
-    "category": "психология"
+    "en": "plumbing",
+    "ru": "сантехника",
+    "uz": "suv quvurlari tizimi/santexnika",
+    "level": "B1",
+    "category": "быт"
   },
   {
-    "en": "confirmation bias",
-    "ru": "предвзятость подтверждения",
-    "uz": "tasdiqlaş xatosi/bir yoqlama yondoşuv",
-    "level": "C1",
-    "category": "психология"
+    "en": "wardrobe",
+    "ru": "шкаф для одежды",
+    "uz": "kiyim javoni/garderob",
+    "level": "B1",
+    "category": "быт"
   },
   {
-    "en": "informed consent",
-    "ru": "информированное согласие",
-    "uz": "xabardor qilingan rozilik",
-    "level": "C1",
-    "category": "наука"
+    "en": "kitchenware",
+    "ru": "кухонная утварь/посуда",
+    "uz": "oşxona anjomlari/idiş-tovoq",
+    "level": "B1",
+    "category": "быт"
   },
   {
-    "en": "operant conditioning",
-    "ru": "оперантное обусловливание",
-    "uz": "operant şartlaniş",
-    "level": "C2",
-    "category": "психология"
+    "en": "neighbourhood",
+    "ru": "соседство/район",
+    "uz": "mahalla/atrof-muhit",
+    "level": "B1",
+    "category": "быт"
   },
   {
-    "en": "placebo effect",
-    "ru": "эффект плацебо",
-    "uz": "platsebo samarasi/işonç kuçi",
-    "level": "C1",
-    "category": "наука"
+    "en": "wildlife",
+    "ru": "дикая природа",
+    "uz": "yovvoyi tabiat",
+    "level": "B1",
+    "category": "экология"
   },
   {
-    "en": "reaction formation",
-    "ru": "реактивное образование",
-    "uz": "teskari munosabat bildiriş",
-    "level": "C2",
-    "category": "психология"
+    "en": "renewable",
+    "ru": "возобновляемый",
+    "uz": "qayta tiklanadigan/yangilanuvçan",
+    "level": "B1",
+    "category": "экология"
   },
   {
-    "en": "sanctity of life",
-    "ru": "святость жизни",
-    "uz": "hayotning muqaddasligi",
-    "level": "C1",
-    "category": "наука"
+    "en": "solar energy",
+    "ru": "солнечная энергия",
+    "uz": "quyoş energiyasi",
+    "level": "B1",
+    "category": "экология"
   },
   {
-    "en": "cognitive bias",
-    "ru": "когнитивное искажение",
-    "uz": "kognitiv xatolik/ong adaşişi",
-    "level": "C1",
-    "category": "психология"
+    "en": "organic",
+    "ru": "органический/натуральный",
+    "uz": "organik/tabiiy",
+    "level": "B1",
+    "category": "экология"
   },
   {
-    "en": "a fortiori",
-    "ru": "тем более/вдвойне",
-    "uz": "yana-da kuçliroq asos bilan/şubhasiz",
-    "level": "C2",
-    "category": "академическое"
+    "en": "atmosphere",
+    "ru": "атмосфера",
+    "uz": "atmosfera/havo qatlami",
+    "level": "B1",
+    "category": "экология"
   },
   {
-    "en": "ad hoc",
-    "ru": "специальный/для данного случая",
-    "uz": "maxsus/muayyan holat uçun",
-    "level": "C1",
-    "category": "академическое"
+    "en": "connection",
+    "ru": "соединение/связь",
+    "uz": "aloqa/ulanma",
+    "level": "B1",
+    "category": "медиа"
   },
   {
-    "en": "ad infinitum",
-    "ru": "до бесконечности/бесконечно",
-    "uz": "çeksizlikkaça/çeksiz",
-    "level": "C2",
-    "category": "академическое"
+    "en": "privacy",
+    "ru": "конфиденциальность",
+    "uz": "maxfiylik/şaxsiy daxlsizlik",
+    "level": "B1",
+    "category": "медиа"
   },
   {
-    "en": "ad nauseam",
-    "ru": "до тошноты/до оскомины",
-    "uz": "me'daga tekkunça/haddan ortiq",
-    "level": "C2",
-    "category": "академическое"
+    "en": "channel",
+    "ru": "канал",
+    "uz": "kanal/tarmoq",
+    "level": "B1",
+    "category": "медиа"
   },
   {
-    "en": "ceteris paribus",
-    "ru": "при прочих равных условиях",
-    "uz": "boşqa şartlar teng bölganda",
-    "level": "C2",
-    "category": "академическое"
+    "en": "comment",
+    "ru": "комментарий",
+    "uz": "izoh/şarh",
+    "level": "B1",
+    "category": "медиа"
   },
   {
-    "en": "exempli gratia",
-    "ru": "например/к примеру",
-    "uz": "masalan/misol uçun",
-    "level": "C1",
-    "category": "академическое"
+    "en": "social network",
+    "ru": "социальная сеть",
+    "uz": "ijtimoiy tarmoq",
+    "level": "B1",
+    "category": "медиа"
   },
   {
-    "en": "id est",
-    "ru": "то есть/а именно",
-    "uz": "ya'ni/aniqroği",
-    "level": "C1",
-    "category": "академическое"
+    "en": "search engine",
+    "ru": "поисковая система",
+    "uz": "qidiruv tizimi",
+    "level": "B1",
+    "category": "медиа"
   },
   {
-    "en": "in absentia",
-    "ru": "заочно/в отсутствие",
-    "uz": "sirtdan/qatnaşmasdan",
-    "level": "C1",
-    "category": "академическое"
+    "en": "assignment",
+    "ru": "задание/назначение",
+    "uz": "topşiriq/vazifa",
+    "level": "B1",
+    "category": "образование"
   },
   {
-    "en": "in extenso",
-    "ru": "полностью/без сокращений",
-    "uz": "töliq holda/qisqartirmasdan",
-    "level": "C2",
-    "category": "академическое"
+    "en": "lecture",
+    "ru": "лекция",
+    "uz": "ma‘ruza",
+    "level": "B1",
+    "category": "образование"
   },
   {
-    "en": "in lieu",
-    "ru": "вместо/взамен",
-    "uz": "örniga/evaziga",
-    "level": "C1",
-    "category": "академическое"
+    "en": "attendance",
+    "ru": "посещаемость",
+    "uz": "davomat/qatnaşiş",
+    "level": "B1",
+    "category": "образование"
   },
   {
-    "en": "in situ",
-    "ru": "на месте/в естественном состоянии",
-    "uz": "öz joyida/tabiiy holatda",
-    "level": "C2",
-    "category": "академическое"
+    "en": "curriculum",
+    "ru": "учебный план",
+    "uz": "öquv rejasi/dastur",
+    "level": "B1",
+    "category": "образование"
   },
   {
-    "en": "in tandem",
-    "ru": "в тандеме/в тесной связи",
-    "uz": "birgalikda/hamohang ravişda",
-    "level": "C1",
-    "category": "академическое"
+    "en": "revise",
+    "ru": "повторять материал",
+    "uz": "takrorlamoq/qayta körib çiqmoq",
+    "level": "B1",
+    "category": "образование"
   },
   {
-    "en": "in vitro",
-    "ru": "в пробирке/в искусственных условиях",
-    "uz": "probirkada/sun'iy şaroitda",
-    "level": "C1",
-    "category": "академическое"
+    "en": "headmaster",
+    "ru": "директор школы",
+    "uz": "maktab direktori",
+    "level": "B1",
+    "category": "образование"
   },
   {
-    "en": "in vivo",
-    "ru": "в живом организме/в естественных условиях",
-    "uz": "tirik organizmda/tabiiy şaroitda",
-    "level": "C1",
-    "category": "академическое"
+    "en": "campus",
+    "ru": "студенческий городок/кампус",
+    "uz": "talabalar şaharçasi/kampus",
+    "level": "B1",
+    "category": "образование"
   },
   {
-    "en": "inasmuch as",
-    "ru": "постольку поскольку/ввиду того что",
-    "uz": "çunki/modomiki",
-    "level": "C2",
-    "category": "академическое"
+    "en": "guarantee",
+    "ru": "гарантия",
+    "uz": "kafolat",
+    "level": "B1",
+    "category": "торговля"
   },
   {
-    "en": "insofar as",
-    "ru": "в той мере в какой/насколько",
-    "uz": "qançalik/şu darajadaki",
-    "level": "C1",
-    "category": "академическое"
+    "en": "reasonable",
+    "ru": "разумный/приемлемый по цене",
+    "uz": "hamyonbop/maqbul narxdagi",
+    "level": "B1",
+    "category": "торговля"
   },
   {
-    "en": "inter alia",
-    "ru": "в числе прочего/среди прочего",
-    "uz": "boşqalar qatorida/jumladan",
-    "level": "C1",
-    "category": "академическое"
+    "en": "deliver",
+    "ru": "доставлять",
+    "uz": "yetkazib bermoq/eltib bermoq",
+    "level": "B1",
+    "category": "торговля"
   },
   {
-    "en": "inter se",
-    "ru": "между собой/внутри группы",
-    "uz": "özaro/öz içida",
-    "level": "C2",
-    "category": "академическое"
+    "en": "purchase",
+    "ru": "покупка/приобретать",
+    "uz": "xarid/xarid qilmoq",
+    "level": "B1",
+    "category": "торговля"
   },
   {
-    "en": "ipso facto",
-    "ru": "в силу самого факта/тем самым",
-    "uz": "öz-özidan/şu sababli",
-    "level": "C2",
-    "category": "академическое"
+    "en": "trolley",
+    "ru": "тележка для покупок",
+    "uz": "xarid aravaçasi",
+    "level": "B1",
+    "category": "торговля"
   },
   {
-    "en": "modus operandi",
-    "ru": "способ действия/метод работы",
-    "uz": "işlaş usuli/faoliyat tarzi",
-    "level": "C1",
-    "category": "академическое"
+    "en": "brand",
+    "ru": "бренд/марка",
+    "uz": "brend/savdo belgisi",
+    "level": "B1",
+    "category": "торговля"
   },
   {
-    "en": "modus vivendi",
-    "ru": "образ жизни/временное соглашение",
-    "uz": "yaşaş tarzi/muvaqqat kelişuv",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "pari ratione",
-    "ru": "по тем же основаниям/по аналогии",
-    "uz": "xuddi şu asosda/şunga öxşaş",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "per se",
-    "ru": "само по себе/как таковое",
-    "uz": "öz holiça/aslida",
-    "level": "C1",
-    "category": "академическое"
-  },
-  {
-    "en": "post facto",
-    "ru": "задним числом/после свершившегося",
-    "uz": "voqeadan keyin/keçikkan holda",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "pro forma",
-    "ru": "формально/для проформы",
-    "uz": "rasmiyatçilik uçun/nomiga",
-    "level": "C1",
-    "category": "академическое"
-  },
-  {
-    "en": "pro tempore",
-    "ru": "на время/временно исполняющий обязанности",
-    "uz": "vaqtinça/hozirgi paytda",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "quod erat demonstrandum",
-    "ru": "что и требовалось доказать",
-    "uz": "isbot qiliş talab etilgan narsa",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "sine qua non",
-    "ru": "непременное условие/краеугольный камень",
-    "uz": "zaruriy şart/asosiy talab",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "status quo ante",
-    "ru": "прежнее положение дел/доконфликтное состояние",
-    "uz": "avvalgi holat/oldengi tartib",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "sua sponte",
-    "ru": "по собственной инициативе",
-    "uz": "öz taşabbusi bilan/öz xohişi bilan",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "sub judice",
-    "ru": "находящийся на рассмотрении суда",
-    "uz": "sud körib çiqayotgan/muhokamadagi",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "to wit",
-    "ru": "а именно/то есть",
-    "uz": "ya'ni/xususan",
-    "level": "C2",
-    "category": "академическое"
-  },
-  {
-    "en": "vice versa",
-    "ru": "наоборот/и наоборот",
-    "uz": "aksinça/teskarisi",
-    "level": "C1",
-    "category": "академическое"
+    "en": "credit card",
+    "ru": "кредитная карта",
+    "uz": "kredit kartasi/bank kartasi",
+    "level": "B1",
+    "category": "торговля"
   }
 ];
