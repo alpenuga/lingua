@@ -1,4 +1,4 @@
-const C='lingua-master-v36',AC='lingua-audio-v1',A=['./','./index.html','./app.js','./situations-data.js','./data-lessons.js','./data-words.js','./style.css','./manifest.webmanifest','./icon.svg'];
+const C='lingua-master-v37',AC='lingua-audio-v2',A=['./','./index.html','./app.js','./situations-data.js','./data-lessons.js','./data-words.js','./style.css','./manifest.webmanifest','./icon.svg'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(C).then(c=>c.addAll(A)));
@@ -6,7 +6,7 @@ self.addEventListener('install',e=>{
 });
 
 self.addEventListener('activate',e=>{
-  e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('lingua-master-')&&x!==C).map(x=>caches.delete(x)))));
+  e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>(x.startsWith('lingua-master-')&&x!==C)||(x.startsWith('lingua-audio-')&&x!==AC)).map(x=>caches.delete(x)))));
   self.clients.claim();
 });
 
