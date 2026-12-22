@@ -493,7 +493,6 @@ function renderQuiz(container) {
     container.innerHTML = `<div class="card" style="text-align:center; padding:2rem;">Недостаточно слов в словаре.</div>`;
     return;
   }
-
   if (!quizQuestion) {
     const correctWord = words[Math.floor(Math.random() * words.length)];
     const options = [correctWord];
@@ -506,7 +505,6 @@ function renderQuiz(container) {
     options.sort(() => Math.random() - 0.5);
     quizQuestion = { correct: correctWord, options: options };
   }
-
   const isUzMode = currentTargetLang === 'uz';
   const promptWord = isUzMode ? toUzbek2026(quizQuestion.correct.uz) : quizQuestion.correct.en;
   const promptAudio = isUzMode ? quizQuestion.correct.uz : quizQuestion.correct.en;
@@ -518,24 +516,28 @@ function renderQuiz(container) {
         <span class="lesson-badge">🎯 ${isUzMode ? 'O\'zbek tili testi' : 'English Quiz'}</span>
         <span style="font-size:0.9rem; font-weight:700;">Серия: 🔥 ${quizStreak}</span>
       </div>
-
       <div class="card" style="text-align:center; padding:1.5rem 1rem; width:100%; box-sizing:border-box;">
         <span class="lesson-badge">${escapeHtml(quizQuestion.correct.level || 'A1')}</span>
         <h2 style="font-size:1.8rem; margin:0.75rem 0 0.35rem 0; word-break:break-word;">
           ${escapeHtml(promptWord)}
         </h2>
-        <button class="btn" style="padding:0.25rem 0.6rem; font-size:0.85rem;" 
+        <button class="btn" style="padding:0.35rem 0.8rem; font-size:0.85rem; margin-bottom:0.5rem;" 
                 onclick="speak('${escapeHtml(promptAudio.replace(/'/g, "\\'"))}', '${promptLang}')">🔊 Произношение</button>
-
-        <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:1.25rem; width:100%; box-sizing:border-box;">
+        
+        <!-- Кнопки вариантов: четко в столбик, крупный текст и высокая контрастность -->
+        <div style="display:flex; flex-direction:column; gap:0.75rem; margin-top:1rem; width:100%; box-sizing:border-box;">
           ${quizQuestion.options.map((opt, i) => {
-            const primaryText = escapeHtml(opt.ru.split('/')[0]);
-            const secondaryText = isUzMode ? escapeHtml(opt.en) : escapeHtml(toUzbek2026(opt.uz.split('/')[0]));
+            const primaryText = escapeHtml(opt.ru.split('/')[0].trim());
+            const secondaryText = isUzMode 
+              ? escapeHtml(opt.en.trim()) 
+              : escapeHtml(toUzbek2026(opt.uz.split('/')[0].trim()));
             return `
               <button class="btn quiz-opt-btn" onclick="handleQuizAnswer(${i}, this)" 
-                      style="width:100%; box-sizing:border-box; padding:0.85rem 0.75rem; font-size:0.95rem; text-align:center; line-height:1.35; white-space:normal; word-break:break-word;">
-                <div><b>${primaryText}</b></div>
-                <div style="font-size:0.8rem; color:var(--text-muted); font-style:italic; margin-top:0.2rem;">
+                      style="width:100%; box-sizing:border-box; padding:0.9rem 0.75rem; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0.25rem; border-radius:12px; border:1px solid rgba(255,255,255,0.15);">
+                <div style="font-size:1.1rem; font-weight:700; color:#ffffff; line-height:1.2;">
+                  ${primaryText}
+                </div>
+                <div style="font-size:0.92rem; font-weight:600; color:#bae6fd; line-height:1.2;">
                   ${secondaryText}
                 </div>
               </button>
@@ -966,42 +968,28 @@ function renderPronunciation(container) {
 function renderDictionary(container) {
   const words = loadWords();
   const levels = ['ALL', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-
-  const filtered = words.filter(w => {
-    const matchLvl = dictLevelFilter === 'ALL' || (w.level || '').toUpperCase() === dictLevelFilter;
-    const q = dictSearchQuery.toLowerCase();
-    return matchLvl && (!q || 
-      (w.en && w.en.toLowerCase().includes(q)) ||
-      (w.ru && w.ru.toLowerCase().includes(q)) ||
-      (w.uz && w.uz.toLowerCase().includes(q)) ||
-      (w.category && w.category.toLowerCase().includes(q)));
-  });
-
+  
   container.innerHTML = `
     <div style="display:flex; flex-direction:column; gap:1rem; width:100%; box-sizing:border-box;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
         <div>
           <h2 style="margin:0; font-size:1.4rem;">📖 Словарь</h2>
-          <span style="font-size:0.82rem; color:var(--text-muted);">Всего слов: ${words.length}</span>
+          <span id="dictCounter" style="font-size:0.82rem; color:var(--text-muted);">Всего слов: ${words.length}</span>
         </div>
         <div style="display:flex; gap:0.3rem; flex-wrap:wrap;">
           ${levels.map(l => `<button class="pill ${dictLevelFilter === l ? 'active' : ''}" onclick="setDictLevel('${l}')">${l}</button>`).join('')}
         </div>
       </div>
-
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-        <input type="text" class="input-text" placeholder="Поиск слова или категории..." 
+        <input type="text" id="dictSearchInput" class="input-text" placeholder="Поиск слова или категории..." 
                value="${escapeHtml(dictSearchQuery)}" oninput="handleDictSearch(this.value)" 
                style="flex:1; min-width:180px; box-sizing:border-box;" />
-
         <input type="file" id="dictCsvFileInput" accept=".csv" style="display:none;" onchange="handleCSVImport(event)" />
         <input type="file" id="dictJsonFileInput" accept=".json" style="display:none;" onchange="handleSmartJSONImport(event)" />
-
         <button class="btn btn-primary" onclick="document.getElementById('dictCsvFileInput').click()">Импорт CSV 📥</button>
         <button class="btn" onclick="document.getElementById('dictJsonFileInput').click()">Импорт JSON 📥</button>
         <button class="btn" onclick="exportWordsCSV()">Экспорт CSV 📤</button>
       </div>
-
       <div class="card" style="padding:0; width:100%; overflow:hidden; box-sizing:border-box;">
         <div style="overflow-x:auto; -webkit-overflow-scrolling:touch; width:100%;">
           <table style="width:100%; min-width:560px; border-collapse:collapse; font-size:0.88rem; text-align:left;">
@@ -1014,40 +1002,78 @@ function renderDictionary(container) {
                 <th style="padding:0.65rem 0.85rem;">Аудио</th>
               </tr>
             </thead>
-            <tbody>
-              ${filtered.slice(0, 150).map(w => {
-                const uzWord = toUzbek2026(w.uz);
-                return `
-                  <tr style="border-bottom:1px solid var(--border);">
-                    <td style="padding:0.55rem 0.85rem;"><span class="lesson-badge">${escapeHtml(w.level || 'A1')}</span></td>
-                    <td style="padding:0.55rem 0.85rem; font-weight:600;">${escapeHtml(w.en)}</td>
-                    <td style="padding:0.55rem 0.85rem;">${escapeHtml(w.ru)}</td>
-                    <td style="padding:0.55rem 0.85rem; color:var(--text-muted);">${escapeHtml(uzWord)}</td>
-                    <td style="padding:0.55rem 0.85rem; white-space:nowrap;">
-                      <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
-                              onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}')">🇬🇧</button>
-                      <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
-                              onclick="speak('${escapeHtml(uzWord.replace(/'/g, "\\'"))}', 'uz-UZ')">🇺🇿</button>
-                    </td>
-                  </tr>
-                `;
-              }).join('')}
+            <tbody id="dictTableBody">
+              <!-- Строки таблицы обновляются изолированно -->
             </tbody>
           </table>
         </div>
-        ${filtered.length > 150 ? `
-          <div style="text-align:center; padding:0.6rem; font-size:0.8rem; color:var(--text-muted);">
-            Показаны первые 150 слов. Уточните запрос в поиске для отображения остальных.
-          </div>
-        ` : ''}
+        <div id="dictTableNotice" style="text-align:center; padding:0.6rem; font-size:0.8rem; color:var(--text-muted);"></div>
       </div>
     </div>
   `;
+
+  // Отрисовываем строки после сборки скелета
+  updateDictRowsOnly();
+}
+
+// Функция обновляет ТОЛЬКО строки таблицы, не трогая поле ввода
+function updateDictRowsOnly() {
+  const tbody = document.getElementById('dictTableBody');
+  const counter = document.getElementById('dictCounter');
+  const notice = document.getElementById('dictTableNotice');
+  if (!tbody) return;
+
+  const words = loadWords();
+  const q = dictSearchQuery.toLowerCase().trim();
+  
+  const filtered = words.filter(w => {
+    const matchLvl = dictLevelFilter === 'ALL' || (w.level || '').toUpperCase() === dictLevelFilter;
+    return matchLvl && (!q || 
+      (w.en && w.en.toLowerCase().includes(q)) ||
+      (w.ru && w.ru.toLowerCase().includes(q)) ||
+      (w.uz && w.uz.toLowerCase().includes(q)) ||
+      (w.category && w.category.toLowerCase().includes(q)));
+  });
+
+  if (counter) {
+    counter.textContent = `Найдено: ${filtered.length} из ${words.length}`;
+  }
+
+  if (filtered.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:2rem; color:var(--text-muted);">Ничего не найдено</td></tr>`;
+    if (notice) notice.textContent = '';
+    return;
+  }
+
+  const slice = filtered.slice(0, 150);
+  tbody.innerHTML = slice.map(w => {
+    const uzWord = toUzbek2026(w.uz);
+    return `
+      <tr style="border-bottom:1px solid var(--border);">
+        <td style="padding:0.55rem 0.85rem;"><span class="lesson-badge">${escapeHtml(w.level || 'A1')}</span></td>
+        <td style="padding:0.55rem 0.85rem; font-weight:600;">${escapeHtml(w.en)}</td>
+        <td style="padding:0.55rem 0.85rem;">${escapeHtml(w.ru)}</td>
+        <td style="padding:0.55rem 0.85rem; color:var(--text-muted);">${escapeHtml(uzWord)}</td>
+        <td style="padding:0.55rem 0.85rem; white-space:nowrap;">
+          <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
+                  onclick="speak('${escapeHtml(w.en.replace(/'/g, "\\'"))}')">🇬🇧</button>
+          <button class="btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" 
+                  onclick="speak('${escapeHtml(uzWord.replace(/'/g, "\\'"))}', 'uz-UZ')">🇺🇿</button>
+        </td>
+      </tr>
+    `;
+  }).join('');
+
+  if (notice) {
+    notice.textContent = filtered.length > 150 
+      ? 'Показаны первые 150 совпадений. Уточните запрос в поиске для отображения остальных.' 
+      : '';
+  }
 }
 
 window.handleDictSearch = function(val) {
   dictSearchQuery = val;
-  renderDictionary(document.getElementById('view'));
+  updateDictRowsOnly(); // Больше нет сброса фокуса!
 };
 
 window.setDictLevel = function(lvl) {
@@ -1081,7 +1107,9 @@ function renderReview(container) {
   const cardPrompt = isUzMode ? toUzbek2026(srsCurrentCard.uz) : srsCurrentCard.en;
   const audioText = isUzMode ? srsCurrentCard.uz : srsCurrentCard.en;
   const audioLang = isUzMode ? 'uz-UZ' : 'en-US';
-  
+
+  // Буквы 2026 нужны ТОЛЬКО если карточка на английском, а вбивать можно на узбекском!
+  const showUzKeyboard = !isUzMode;
   const uzLetters = ['ö', 'ğ', 'ş', 'ç', 'Ö', 'Ğ', 'Ş', 'Ç'];
 
   container.innerHTML = `
@@ -1098,18 +1126,20 @@ function renderReview(container) {
         </div>
         <form onsubmit="handleReviewSubmit(event)">
           <label style="font-size:0.85rem; color:var(--text-muted); display:block; margin-bottom:0.4rem;">
-            ${isUzMode ? 'Введите перевод на русский или английский:' : 'Введите перевод на русский или узбекский:'}
+            ${isUzMode ? 'Введите перевод на русский или английский:' : 'Введите перевод на русский или узбекский (2026):'}
           </label>
           <input type="text" id="srsInput" class="input-text" autocomplete="off" autofocus 
-                 placeholder="Введите перевод..." style="width:100%; box-sizing:border-box; margin-bottom:0.5rem;" />
+                 placeholder="Введите перевод..." style="width:100%; box-sizing:border-box; margin-bottom:${showUzKeyboard ? '0.5rem' : '1rem'};" />
           
-          <!-- Панель букв реформы 2026 для удобного ввода на мобильных и ПК -->
-          <div style="display:flex; gap:4px; justify-content:center; flex-wrap:wrap; margin-bottom:1rem;">
-            ${uzLetters.map(ch => `
-              <button type="button" class="btn" style="padding:4px 10px; font-weight:700; font-size:1rem; border-radius:6px;" 
-                      onclick="insertCharSrs('${ch}')">${ch}</button>
-            `).join('')}
-          </div>
+          ${showUzKeyboard ? `
+            <!-- Панель букв 2026: отображается ТОЛЬКО если целевой перевод может быть на узбекском -->
+            <div style="display:flex; gap:5px; justify-content:center; flex-wrap:wrap; margin-bottom:1rem;">
+              ${uzLetters.map(ch => `
+                <button type="button" class="btn" style="padding:5px 12px; font-weight:700; font-size:1.05rem; border-radius:8px;" 
+                        onclick="insertCharSrs('${ch}')">${ch}</button>
+              `).join('')}
+            </div>
+          ` : ''}
 
           <div id="srsResult" style="display:none; padding:0.75rem; border-radius:0.5rem; margin-bottom:1rem; font-size:0.88rem;"></div>
           <div style="display:flex; justify-content:space-between; align-items:center;">
