@@ -171,9 +171,12 @@ function speakOfflineFallback(text, langCode, rate = 0.9) {
       if (spokenText.toLowerCase() === 'it') spokenText = 'ит';
     }    
 
-    if (langCode === 'uz' && voiceInfo) {
-      if (voiceInfo.mode === 'turkish') spokenText = prepareUzbekForTurkish(spokenText);
-      else if (voiceInfo.mode === 'cyrillic') spokenText = uzbekToCyrillic(spokenText);
+     if (langCode === 'uz') {
+      if (voiceInfo && voiceInfo.mode === 'turkish') {
+        spokenText = prepareUzbekForTurkish(spokenText);
+      } else {
+        spokenText = uzbekToCyrillic(spokenText);
+      }
     }
 
     const u = new SpeechSynthesisUtterance(spokenText);
@@ -194,23 +197,24 @@ function speakOfflineFallback(text, langCode, rate = 0.9) {
 
 function getUzbekAudioUrl(word) {
   let clean = String(word).split('/')[0].trim();
-
-  const acronymFixes = {
-    'suv': 'suvv',
-    'it': 'ит',
-    'va': 'ва',
-    'am': 'ам'
-  };
-
   const lower = clean.toLowerCase();
-  if (acronymFixes[lower]) {
-    clean = acronymFixes[lower];
+
+  // 1. Специфические слова: отправляем русскому диктору (говорит идеально чисто "сув" и "ит")
+  if (lower === 'suv') {
+    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent('сув');
+  }
+  if (lower === 'it') {
+    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent('ит');
   }
 
-  // Защита для словосочетаний (suv toşqini -> suvv toşqini)
-  clean = clean.replace(/\bsuv\b/gi, 'suvv');
+  // 2. Все остальные узбекские слова отправляем тюркскому диктору (tl=tr)
+  // Убираем английский акцент; ö, ğ, ş, ç звучат естественно
+  let trClean = clean
+    .replace(/\bsuv\b/gi, 'сув')
+    .replace(/q/gi, m => m === 'Q' ? 'K' : 'k')
+    .replace(/x/gi, m => m === 'X' ? 'H' : 'h');
 
-  return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=uz&client=tw-ob&q=' + encodeURIComponent(clean);
+  return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=tr&client=tw-ob&q=' + encodeURIComponent(trClean);
 }
 
 let currentAudioPlayer = null;
