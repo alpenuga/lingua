@@ -40179,5 +40179,614 @@ window.LINGUA_STARTER_WORDS = [
     "uz": "arzon yotoqxona/xostel",
     "level": "B1",
     "category": "путешествия"
+  },
+  {
+    "en": "panegyric",
+    "ru": "панегирик/восхваление",
+    "uz": "madhiya/maqtov nutqi",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "eulogy",
+    "ru": "торжественная надгробная речь",
+    "uz": "marsiya/xotira nutqi",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "vituperation",
+    "ru": "ругань/поношение",
+    "uz": "qattiq sökiş/qoralaş",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "litotes",
+    "ru": "литота/нарочитое преуменьшение",
+    "uz": "kiçraytiriş/kinoyali inkor",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "synecdoche",
+    "ru": "синекдоха",
+    "uz": "sinekdoxa/qism orqali butunni ifodalaş",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "metonymy",
+    "ru": "метонимия",
+    "uz": "metonimiya/ma‘nodoş söz qöllanişi",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "oxymoron",
+    "ru": "оксюморон/сочетание несочетаемого",
+    "uz": "oksyumoron/zid ma‘noli birikma",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "aphorism",
+    "ru": "афоризм/крылатая мысль",
+    "uz": "aforizm/hikmatli söz",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "periphrasis",
+    "ru": "перифраз/описательный оборот",
+    "uz": "tasviriy ifoda/aylanma gap",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "chiasmus",
+    "ru": "хиазм/крестообразная смена слов",
+    "uz": "xiazm/teskari tuzilgan gap",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "transcendence",
+    "ru": "трансцендентность/запредельность",
+    "uz": "tajribadan taşqari/transsendentlik",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "immanence",
+    "ru": "имманентность/внутренняя присущность",
+    "uz": "içki xususiyat/immanentlik",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "pusillanimous",
+    "ru": "малодушный/трусливый",
+    "uz": "qörqoq/irodasiz",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "perfidious",
+    "ru": "вероломный/предательский",
+    "uz": "xiyonatkor/sodatsiz",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "churlish",
+    "ru": "неотесанный/грубый по натуре",
+    "uz": "qöpol/tarbiyasiz",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "mercurial",
+    "ru": "непостоянный/крайне переменчивый",
+    "uz": "özgaruvçan/beqaror",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "phlegmatic",
+    "ru": "невозмутимый/хладнокровный",
+    "uz": "bosiq/hissiyotga berilmaydigan",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "choleric",
+    "ru": "вспыльчивый/желчный",
+    "uz": "tez ğazablanadigan/qiziqqon",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "melancholic",
+    "ru": "склонный к грусти/меланхоличный",
+    "uz": "ma‘yus/ğamgin",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "sanguine",
+    "ru": "неисправимый оптимист",
+    "uz": "umidbaxş/quvnoq",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "loquacious",
+    "ru": "говорливый/словоохотливый",
+    "uz": "ezma/gapdon",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "sycophantic",
+    "ru": "раболепный/подхалимский",
+    "uz": "xuşomadgöylik bilan yaltoqlanuvçi",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "supercilious",
+    "ru": "высокомерный/надменный",
+    "uz": "kibrli/dimoğdor",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "petulant",
+    "ru": "капризный/раздражительный",
+    "uz": "injiq/arzimasga xafa böluvçi",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "equanimous",
+    "ru": "хладнокровный в беде",
+    "uz": "oğir-vazmin/tinç",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "intrepid",
+    "ru": "бесстрашный/неустрашимый",
+    "uz": "yuraksiz emas/dovyurak",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "munificent",
+    "ru": "исключительно щедрый",
+    "uz": "saxiy/qöli oçiq",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "parsimonious",
+    "ru": "крайне скупой/прижимистый",
+    "uz": "xasis/qizğançiq",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "avaricious",
+    "ru": "алчный/жадный к богатству",
+    "uz": "oçköz/mol-dunyoga hirs qöygan",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "penurious",
+    "ru": "бедствующий/нищенствующий",
+    "uz": "juda qaşşoq/yöqsil",
+    "level": "C2",
+    "category": "социум"
+  },
+  {
+    "en": "realpolitik",
+    "ru": "реальная политика/прагматизм власти",
+    "uz": "real siyosat/amaliy manfaatdorlik",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "junta",
+    "ru": "военная хунта",
+    "uz": "harbiy xunta/töntarişçilar hukumati",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "interregnum",
+    "ru": "междуцарствие/период безвластия",
+    "uz": "hukumatsizlik davri/oraliq boşqaruv",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "insurrection",
+    "ru": "вооруженное восстание/мятеж",
+    "uz": "qurolli qözğolon/isyon",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "gerrymander",
+    "ru": "подтасовка границ округов",
+    "uz": "saylov okruglarini noxolis böliş",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "plutocracy",
+    "ru": "плутократия/власть богачей",
+    "uz": "plutokratiya/boylar hukmronligi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "turgid",
+    "ru": "напыщенный/высокопарный стиль",
+    "uz": "börtma/oğir uslubdagi",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "mellifluous",
+    "ru": "сладкозвучный/ласкающий слух",
+    "uz": "yoqimli ovozli/şirali",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "cacophonous",
+    "ru": "неблагозвучный/режущий слух",
+    "uz": "quloqqa yoqimsiz/badovoz",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "transient",
+    "ru": "преходящий/временный",
+    "uz": "vaqtinçalik/tez ötib ketuvçi",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "pervasive",
+    "ru": "всепроникающий/глубоко въевшийся",
+    "uz": "hamma narsaga singib ketgan",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "recondite",
+    "ru": "заумный/малодоступный пониманию",
+    "uz": "çuqur va murakkab/kam örganilgan",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "pellucid",
+    "ru": "кристально прозрачный по стилю",
+    "uz": "tiniq/ravşan",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "limpid",
+    "ru": "прозрачный/ясный",
+    "uz": "musaffo/tuşunarli",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "prosaic",
+    "ru": "прозаичный/лишенный поэтичности",
+    "uz": "oddiy/jön",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "florid",
+    "ru": "витиеватый/перегруженный украшениями",
+    "uz": "guldor/börttirilgan",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "pithy",
+    "ru": "содержательный/емкий по смыслу",
+    "uz": "ma‘nodor/keskin",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "sententious",
+    "ru": "назидательный/склонный к морали",
+    "uz": "nasihatomuz/pand-nasihatli",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "ruminate",
+    "ru": "подолгу обдумывать/смаковать мысль",
+    "uz": "çuqur öylamoq/muşohada qilmoq",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "amalgamate",
+    "ru": "органично объединять воедино",
+    "uz": "birlaştirmoq/qöşmoq",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "exonerate",
+    "ru": "снимать обвинения/оправдывать",
+    "uz": "aybsiz deb topmoq/oqlamoq",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "abnegate",
+    "ru": "отказываться от прав или комфорта",
+    "uz": "voz keçmoq/tiyilmoq",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "placate",
+    "ru": "умиротворять недовольных",
+    "uz": "könglini olmoq/ovutmoq",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "aggrandize",
+    "ru": "непомерно возвеличивать",
+    "uz": "martabasini oşirmoq/kuçaytirmoq",
+    "level": "C2",
+    "category": "социум"
+  },
+  {
+    "en": "galvanize",
+    "ru": "встряхивать/побуждать к действию",
+    "uz": "ruhlantirmoq/harakatga keltirmoq",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "resuscitate",
+    "ru": "возрождать к жизни/реанимировать",
+    "uz": "jonlantirmoq/qayta tiklamoq",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "laudatory",
+    "ru": "хвалебный/одобрительный",
+    "uz": "maqtovli/olqişlovçi",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "trenchant",
+    "ru": "язвительный/режущий правдой",
+    "uz": "ötkir/keskin tanqidiy",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "acerbic",
+    "ru": "едкий/саркастичный на язык",
+    "uz": "aççiq/zaharxanda",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "mordant",
+    "ru": "колкий/язвительный",
+    "uz": "istehzoli/çiquvçan",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "scathing",
+    "ru": "беспощадно критикующий",
+    "uz": "aççiq/ayovsiz",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "meticulous",
+    "ru": "скрупулезно дотошный",
+    "uz": "öta mayda-çuydagaça e‘tibor beruvçi",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "scrupulous",
+    "ru": "щепетильный/принципиальный",
+    "uz": "vijdonli/nihoyatda diqqatli",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "sedulous",
+    "ru": "неусыпный/прилежный",
+    "uz": "tirişqoq/ğayratli",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "punctilious",
+    "ru": "педантичный до мелочей",
+    "uz": "qoidalarga qat‘iy rioya qiluvçi",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "torpid",
+    "ru": "онемевший/вялый",
+    "uz": "uyqusiragan/harakatsiz",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "lethargic",
+    "ru": "апатичный/сонливый",
+    "uz": "mudroq/loqayd",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "decry",
+    "ru": "громогласно осуждать порок",
+    "uz": "oçiqdan-oçiq qoralamoq",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "censure",
+    "ru": "строго порицать/выносить порицание",
+    "uz": "rasmiy hayfsan bermoq/qoralaş",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "pillory",
+    "ru": "выставлять на всеобщее осмеяние",
+    "uz": "şarmanda qilmoq/elga körsatmoq",
+    "level": "C2",
+    "category": "критика"
+  },
+  {
+    "en": "pariah",
+    "ru": "изгой общества/пария",
+    "uz": "jamiyatdan çetlatilgan kişi/quvğindi",
+    "level": "C2",
+    "category": "социум"
+  },
+  {
+    "en": "dilettante",
+    "ru": "дилетант/поверхностный любитель",
+    "uz": "yuzaki havaskor/dilettant",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "virtuoso",
+    "ru": "виртуоз/непревзойденный мастер",
+    "uz": "öz işining ustasi/virtuoz",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "cognoscenti",
+    "ru": "знатоки и ценители искусства",
+    "uz": "nozik didli bilimdonlar/mutaxassislar",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "polymath",
+    "ru": "эрудит/универсальный гений",
+    "uz": "qomusiy olim/alloma",
+    "level": "C2",
+    "category": "социум"
+  },
+  {
+    "en": "sybarite",
+    "ru": "сибарит/изнеженный роскошью",
+    "uz": "rohat-faroğatga berilgan kişi",
+    "level": "C2",
+    "category": "социум"
+  },
+  {
+    "en": "misanthrope",
+    "ru": "мизантроп/человеконенавистник",
+    "uz": "odamlarni yoqtirmaydigan kişi",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "philanthropist",
+    "ru": "филантроп/благотворитель",
+    "uz": "saxovatpeşa/insonparvar homiy",
+    "level": "C2",
+    "category": "социум"
+  },
+  {
+    "en": "indemnification",
+    "ru": "возмещение понесенных убытков",
+    "uz": "zararni töliq qoplaş",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "sequester",
+    "ru": "налагать секвестр/изолировать",
+    "uz": "mulkni xatlamoq/alohida saqlamoq",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "apogee",
+    "ru": "апогей/кульминация успеха",
+    "uz": "kamolot çöqqisi/eng yuksak palla",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "chasm",
+    "ru": "бездонная пропасть/глубокий раскол",
+    "uz": "tubi yöq jarlik/çuqur kelişmovçilik",
+    "level": "C2",
+    "category": "социум"
+  },
+  {
+    "en": "maelstrom",
+    "ru": "водоворот разрушительных страстей",
+    "uz": "falokatli girdob/alğov-dalğovlik",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "penumbra",
+    "ru": "полутень/неясная граница",
+    "uz": "yarim soya/noaniq oraliq holat",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "clandestine",
+    "ru": "подпольный/конспиративный",
+    "uz": "yaşirin/fitnaona",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "dissimulate",
+    "ru": "лицемерно скрывать подлинные чувства",
+    "uz": "haqiqiy niyatni yaşirmoq",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "duplicity",
+    "ru": "двуличие/тайное коварство",
+    "uz": "ikkiyuzlamaçilik/xiyonat",
+    "level": "C2",
+    "category": "психология"
   }
 ];
