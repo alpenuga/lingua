@@ -1,8 +1,9 @@
 // situations-data.js — Диалоги и ситуации Lingua Master (A1–C2)
+// Полная база: 22 практические и академические ситуации
 // Стандарт узбекской латиницы 2026 года (ö, ğ, ş, ç) + EN + RU
 window.SITUATIONS_DATA = [
   // ==========================================
-  // УРОВЕНЬ A1
+  // УРОВЕНЬ A1 (ELEMENTARY)
   // ==========================================
   {
     id: "en-a1-1",
@@ -121,9 +122,44 @@ window.SITUATIONS_DATA = [
       }
     ]
   },
+  {
+    id: "en-a1-4",
+    level: "A1",
+    title: {
+      ru: "Вызов и поездка на такси",
+      uz: "Taksi chaqiriş va manzilga yetiş",
+      en: "Taking a Taxi"
+    },
+    dialog: [
+      {
+        speaker: "Driver",
+        en: "Hello! Where are we heading today?",
+        uz: "Assalomu alaykum! Bugun qayerga boramiz?",
+        ru: "Здравствуйте! Куда мы направляемся сегодня?"
+      },
+      {
+        speaker: "You",
+        en: "To the central railway station, please. I have a train in forty minutes.",
+        uz: "Markaziy temir yöl vokzaliga, iltimos. Qirq daqiqadan söng poyezdim jönaydi.",
+        ru: "На центральный вокзал, пожалуйста. У меня поезд через сорок минут."
+      },
+      {
+        speaker: "Driver",
+        en: "Do not worry, the traffic is light. We will be there in twenty minutes.",
+        uz: "Xavotir olmang, yöllar oçiq. Yigirma daqiqada yetib boramiz.",
+        ru: "Не волнуйтесь, пробок нет. Доедем за двадцать минут."
+      },
+      {
+        speaker: "You",
+        en: "Great. Can you please open the trunk for my luggage?",
+        uz: "Ajoyib. Yuklarim uçun yukxonani oçib yubora olasizmi?",
+        ru: "Отлично. Не могли бы вы открыть багажник для моих вещей?"
+      }
+    ]
+  },
 
   // ==========================================
-  // УРОВЕНЬ A2
+  // УРОВЕНЬ A2 (PRE-INTERMEDIATE)
   // ==========================================
   {
     id: "en-a2-1",
@@ -195,9 +231,79 @@ window.SITUATIONS_DATA = [
       }
     ]
   },
+  {
+    id: "en-a2-3",
+    level: "A2",
+    title: {
+      ru: "Аренда квартиры и коммунальные услуги",
+      uz: "Ijaraga xonadon qidiriş va şaroitlar",
+      en: "Renting an Apartment"
+    },
+    dialog: [
+      {
+        speaker: "Landlord",
+        en: "Welcome to the apartment. As you can see, it was renovated recently.",
+        uz: "Xonadonga xuş kelibsiz. Körganingizdek, yaqinda ta'mirdan çiqarilgan.",
+        ru: "Добро пожаловать в квартиру. Как видите, недавно здесь был ремонт."
+      },
+      {
+        speaker: "You",
+        en: "It looks very bright and clean. Are utility bills included in the monthly rent?",
+        uz: "Juda yoruğ va toza körinadi. Kommunal tölovlar oylik ijara narxiga kiritilganmi?",
+        ru: "Выглядит очень светлой и чистой. Коммунальные услуги включены в арендную плату?"
+      },
+      {
+        speaker: "Landlord",
+        en: "Water and heating are covered, but electricity and internet are billed separately.",
+        uz: "Suv va isitiş tizimi kiritilgan, ammo elektr va internet alohida hisoblanadi.",
+        ru: "Вода и отопление включены, но электричество и интернет оплачиваются отдельно."
+      },
+      {
+        speaker: "You",
+        en: "Understood. Is there a security deposit required upon signing?",
+        uz: "Tuşunarli. Şartnoma tuziş paytida kafolat puli (depozit) talab qilinadimi?",
+        ru: "Понятно. Требуется ли внести залог при подписании договора?"
+      }
+    ]
+  },
+  {
+    id: "en-a2-4",
+    level: "A2",
+    title: {
+      ru: "Ужин в ресторане и счет",
+      uz: "Restoranda keçki ovqat va hisob-kitob",
+      en: "Dining at a Restaurant"
+    },
+    dialog: [
+      {
+        speaker: "Waiter",
+        en: "Good evening. Are you ready to order, or would you like a few more minutes?",
+        uz: "Xayrli oqşom. Buyurtma berişga tayyormisiz yoki yana bir oz vaqt kerakmi?",
+        ru: "Добрый вечер. Вы готовы сделать заказ или вам нужно еще несколько минут?"
+      },
+      {
+        speaker: "You",
+        en: "We are ready. We would like traditional pilaf, grilled vegetables, and green tea.",
+        uz: "Biz tayyormiz. Bizga milliy palov, dimlangan sabzavotlar va kök çoy keltirsangiz.",
+        ru: "Мы готовы. Мы бы хотели традиционный плов, овощи на гриле и зеленый чай."
+      },
+      {
+        speaker: "Waiter",
+        en: "Excellent choice. Our chef prepares the finest pilaf in the city.",
+        uz: "Ajoyib tanlov. Bizning oshpazimiz şahardagi eng mazali palovni tayyorlaydi.",
+        ru: "Отличный выбор. Наш шеф готовит лучший плов в городе."
+      },
+      {
+        speaker: "You",
+        en: "Could we also have the bill, please? We would like to pay by card.",
+        uz: "Iltimos, hisobni ham keltirib bersangiz. Karta orqali tölamoqçi edik.",
+        ru: "Не могли бы вы также принести счет? Мы хотели бы оплатить картой."
+      }
+    ]
+  },
 
   // ==========================================
-  // УРОВЕНЬ B1
+  // УРОВЕНЬ B1 (INTERMEDIATE)
   // ==========================================
   {
     id: "en-b1-1",
@@ -269,9 +375,79 @@ window.SITUATIONS_DATA = [
       }
     ]
   },
+  {
+    id: "en-b1-3",
+    level: "B1",
+    title: {
+      ru: "Открытие банковского счета",
+      uz: "Bankda hisob raqam oçiş",
+      en: "Opening a Bank Account"
+    },
+    dialog: [
+      {
+        speaker: "Bank Clerk",
+        en: "Good morning. How can I assist you with financial services today?",
+        uz: "Xayrli tong. Bugun sizga qanday moliyaviy xizmatlar böyiça yordam bera olaman?",
+        ru: "Доброе утро. Чем я могу помочь вам в нашем банке сегодня?"
+      },
+      {
+        speaker: "You",
+        en: "I would like to open a multi-currency debit account for international transfers.",
+        uz: "Xalqaro pul ötkazmalari uçun köp valyutali debet hisob raqami oçmoqçi edim.",
+        ru: "Я хотел бы открыть мультивалютный дебетовый счет для международных переводов."
+      },
+      {
+        speaker: "Bank Clerk",
+        en: "We will need your passport and temporary residence registration.",
+        uz: "Bizga pasportingiz va vaqtinça yashash joyi böyiça röyxatdan ötganlik ma'lumotnomangiz kerak böladi.",
+        ru: "Нам понадобятся ваш паспорт и регистрация по месту пребывания."
+      },
+      {
+        speaker: "You",
+        en: "Here are all my official papers. How long does card issuance take?",
+        uz: "Mana barcha rasmiy hujjatlarim. Plastik karta qança vaqtda tayyor böladi?",
+        ru: "Вот все мои документы. Сколько времени занимает выпуск карты?"
+      }
+    ]
+  },
+  {
+    id: "en-b1-4",
+    level: "B1",
+    title: {
+      ru: "Аэропорт: регистрация и багаж",
+      uz: "Aeroportda röyxatdan ötiş va yuk muammosi",
+      en: "Airport Check-In & Luggage"
+    },
+    dialog: [
+      {
+        speaker: "Agent",
+        en: "Passport and boarding pass, please. Are you checking any baggage?",
+        uz: "Pasport va qöniş talonini bersangiz. Yuk topshirasizmi?",
+        ru: "Паспорт и посадочный талон, пожалуйста. Вы сдаете багаж?"
+      },
+      {
+        speaker: "You",
+        en: "Yes, I have one suitcase to check in and one small carry-on backpack.",
+        uz: "Ha, bitta topshiriladigan chamadonim va bitta kichik qöl yukim bor.",
+        ru: "Да, у меня один чемодан в багаж и один небольшой рюкзак ручной клади."
+      },
+      {
+        speaker: "Agent",
+        en: "Your suitcase weighs twenty-one kilograms, which is well within the allowance.",
+        uz: "Chamadoningiz yigirma bir kilogramm çiqdi, bu belgilangan me'yor doirasidadir.",
+        ru: "Ваш чемодан весит двадцать один килограмм, что вполне укладывается в норму."
+      },
+      {
+        speaker: "You",
+        en: "Thank you. Could you please assign me an aisle seat near the front?",
+        uz: "Rahmat. Iltimos, menga samolyot old qismidagi yölaq yonidagi örindiqni bersangiz?",
+        ru: "Спасибо. Не могли бы вы выделить мне место у прохода в передней части салона?"
+      }
+    ]
+  },
 
   // ==========================================
-  // УРОВЕНЬ B2
+  // УРОВЕНЬ B2 (UPPER-INTERMEDIATE)
   // ==========================================
   {
     id: "en-b2-1",
@@ -343,9 +519,44 @@ window.SITUATIONS_DATA = [
       }
     ]
   },
+  {
+    id: "en-b2-3",
+    level: "B2",
+    title: {
+      ru: "Деловые переговоры и контракт",
+      uz: "Biznes muzokaralari va şartnoma şartlari",
+      en: "Contract Negotiations"
+    },
+    dialog: [
+      {
+        speaker: "Partner",
+        en: "We propose a twelve-month exclusivity clause for distribution across the region.",
+        uz: "Biz mintaqa böylab mahsulot tarqatiş uçun ön ikki oylik eksklyuzivlik şartini taklif qilamiz.",
+        ru: "Мы предлагаем пункт об эксклюзивности дистрибуции в регионе сроком на двенадцать месяцев."
+      },
+      {
+        speaker: "You",
+        en: "We can agree to exclusivity provided that your firm guarantees minimum quarterly sales volumes.",
+        uz: "Kompaniyangiz har chorakda eng kam savdo hajmini kafolatlasa, biz eksklyuzivlikka rozi bölamiz.",
+        ru: "Мы можем согласиться на эксклюзивность при условии, что ваша фирма гарантирует минимальные квартальные объемы продаж."
+      },
+      {
+        speaker: "Partner",
+        en: "That is a reasonable compromise. What penalty clauses do you anticipate for non-compliance?",
+        uz: "Bu asosli murosali taklif. Majburiyat bajarilmagan taqdirda qanday jarima choralari köriladi?",
+        ru: "Это разумный компромисс. Какие штрафные санкции вы предусматриваете в случае невыполнения?"
+      },
+      {
+        speaker: "You",
+        en: "Failure to reach targets will result in the immediate forfeiture of exclusive rights.",
+        uz: "Reja bajarilmasa, eksklyuziv huquqlar darhol bekor qilinadi.",
+        ru: "Недостижение целевых показателей повлечет немедленную потерю эксклюзивных прав."
+      }
+    ]
+  },
 
   // ==========================================
-  // УРОВЕНЬ C1
+  // УРОВЕНЬ C1 (ADVANCED)
   // ==========================================
   {
     id: "en-c1-1",
@@ -408,6 +619,47 @@ window.SITUATIONS_DATA = [
         en: "How defensible is your intellectual property against emerging conglomerates?",
         uz: "Yangi yirik korporatsiyalar qarşisida intellektual mulkingiz qançalik himoyalangan?",
         ru: "Насколько ваша интеллектуальная собственность защищена от появляющихся конгломератов?"
+      },
+      {
+        speaker: "You",
+        en: "We have secured comprehensive utility patents across North America and Europe.",
+        uz: "Biz Şimoliy Amerika va Yevropada keng qamrovli patent himoyasini rasmiylashtirdik.",
+        ru: "Мы защитили свои разработки патентами на изобретение в Северной Америке и Европе."
+      }
+    ]
+  },
+  {
+    id: "en-c1-3",
+    level: "C1",
+    title: {
+      ru: "Антимонопольное регулирование и слияния",
+      uz: "Monopoliyaga qarşi nazorat va kompaniyalar birlashuvi",
+      en: "Antitrust Compliance & Mergers"
+    },
+    dialog: [
+      {
+        speaker: "Regulator",
+        en: "The proposed horizontal merger raises significant competition concerns regarding market concentration.",
+        uz: "Taklif etilayotgan korxonalar birlashuvi bozor monopoliyasi böyiça jiddiy xavotirlarni keltirib chiqarmoqda.",
+        ru: "Предлагаемое горизонтальное слияние вызывает серьезные опасения регуляторов относительно концентрации рынка."
+      },
+      {
+        speaker: "You",
+        en: "Our empirical econometric analysis demonstrates that consumer welfare will increase via logistical synergies.",
+        uz: "Ekonometrik tahlilimiz shuni körsatadiki, logistika samaradorligi hisobiga iste'molçilar manfaati ortadi.",
+        ru: "Наш эмпирический эконометрический анализ показывает, что благосостояние потребителей вырастет благодаря синергии."
+      },
+      {
+        speaker: "Regulator",
+        en: "Will you agree to structural divestitures of regional data infrastructure to preserve competitive equilibrium?",
+        uz: "Raqobat muvozanatini saqlash uçun hududiy ma'lumot markazlarini sotishga rozimisiz?",
+        ru: "Согласитесь ли вы на структурное отчуждение региональной инфраструктуры данных для сохранения конкуренции?"
+      },
+      {
+        speaker: "You",
+        en: "We are prepared to negotiate behavioral remedies, including open access for third-party competitors.",
+        uz: "Biz uçinçi tomon raqobatchilari uçun oçiq kirishni ta'minlash shartlarini muhokama qilishga tayyormiz.",
+        ru: "Мы готовы согласовать поведенческие предписания, включая открытый доступ для сторонних конкурентов."
       }
     ]
   },
@@ -470,6 +722,41 @@ window.SITUATIONS_DATA = [
         en: "Should the clinical trials validate these parameters, this paper will redefine the paradigm.",
         uz: "Klinik sinovlar bu körsatkiçlarni tasdiqlasa, ushbu ilmiy iş sohadagi qarashlarni butunlay yangilaydi.",
         ru: "Если клинические испытания подтвердят эти параметры, эта публикация переопределит научную парадигму."
+      }
+    ]
+  },
+  {
+    id: "en-c2-3",
+    level: "C2",
+    title: {
+      ru: "Конституционное право и Верховный Суд",
+      uz: "Konstitutsiyaviy huquq va Oliy Sud muhokamasi",
+      en: "Constitutional Jurisprudence & Amicus Curiae"
+    },
+    dialog: [
+      {
+        speaker: "Chief Justice",
+        en: "Does the petitioner contend that executive discretion supersedes explicit statutory mandates?",
+        uz: "Da'vogar ijro hokimiyatining vakolatlari qonun bilan belgilangan qat'iy me'yorlardan ustun deb hisoblaydimi?",
+        ru: "Утверждает ли истец, что дискреционные полномочия исполнительной власти превалируют над прямыми нормами закона?"
+      },
+      {
+        speaker: "You",
+        en: "On the contrary, Your Honor, we posit that separation of powers precludes arbitrary administrative overreach.",
+        uz: "Aksinça, Muhtaram Sudya, biz hokimiyatlar bölinishi tamoyili ma'muriy özboshimchalikka yöl qöymasligini ta'kidlaymiz.",
+        ru: "Напротив, Ваша Честь, мы утверждаем, что разделение властей исключает произвольное превышение административных полномочий."
+      },
+      {
+        speaker: "Chief Justice",
+        en: "How do you reconcile this stance with longstanding jurisprudential precedent regarding emergency decrees?",
+        uz: "Ushbu yondashuvni favqulodda farmonlar böyicha uzoq yillik sud amaliyoti bilan qanday muvofiqlashtirasiz?",
+        ru: "Как вы сопоставляете эту позицию с многолетними судебными прецедентами в отношении чрезвычайных указов?"
+      },
+      {
+        speaker: "You",
+        en: "Emergency prerogatives are strictly contextual and cannot abrogate fundamental constitutional immunities.",
+        uz: "Favqulodda vakolatlar vaqtinchalik xarakterga ega bölib, asosiy konstitutsiyaviy kafolatlarni bekor qila olmaydi.",
+        ru: "Чрезвычайные прерогативы строго контекстуальны и не могут отменять фундаментальные конституционные гарантии."
       }
     ]
   }
