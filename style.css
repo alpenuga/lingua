@@ -790,3 +790,29 @@ label {
   background: var(--accent);
   transition: width 0.3s ease;
 }
+
+/* Виртуальная клавиатура спецсимволов латиницы 2026 */
+.srs-char-bar {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.srs-char-bar .btn {
+  padding: 4px 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 6px;
+  background: var(--panel, #1e293b);
+  border: 1px solid var(--border, rgba(255,255,255,0.15));
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.srs-char-bar .btn:active {
+  transform: scale(0.92);
+  background: var(--accent, #2563eb);
+}
