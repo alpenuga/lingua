@@ -159,98 +159,133 @@ function getBestVoiceFor(langCode) {
   return { voice: v || null, lang: 'en-US', mode: 'native' };
 }
 
-function speakOfflineFallback(text, langCode, rate = 0.9) {
-  if (!('speechSynthesis' in window) || !text) return;
-  try {
-    window.speechSynthesis.cancel();
-    const voiceInfo = getBestVoiceFor(langCode);
-    let spokenText = String(text).replace(/\//g, ', ').trim();
+// ==================== ОЗВУЧКА (ФИКС "SUV" И ЯЗЫКОВ) ====================
 
-    if (langCode === 'uz') {
-      if (spokenText.toLowerCase() === 'suv') spokenText = 'сув';
-      if (spokenText.toLowerCase() === 'it') spokenText = 'ит';
-    }    
+function uzbekToCyrillic(text) {
+  if (!text) return '';
+  let s = String(text).toLowerCase().trim();
+  if (s === 'suv' || s === 'suv.') return 'сув';
+  if (s === 'it' || s === 'it.') return 'ит';
 
-     if (langCode === 'uz') {
-      if (voiceInfo && voiceInfo.mode === 'turkish') {
-        spokenText = prepareUzbekForTurkish(spokenText);
-      } else {
-        spokenText = uzbekToCyrillic(spokenText);
-      }
-    }
+  const map = {
+    'sh': 'ш', 'ch': 'ч', 'yo': 'ё', 'yu': 'ю', 'ya': 'я', 'ye': 'е',
+    'oʻ': 'ў', 'o‘': 'ў', 'o\'': 'ў', 'gʻ': 'ғ', 'g‘': 'ғ', 'g\'': 'ғ',
+    'ş': 'ш', 'ç': 'ч', 'ö': 'ў', 'ğ': 'ғ',
+    'a': 'а', 'b': 'б', 'd': 'д', 'e': 'э', 'f': 'ф', 'g': 'г',
+    'h': 'ҳ', 'i': 'и', 'j': 'ж', 'k': 'к', 'l': 'л', 'm': 'м',
+    'n': 'н', 'o': 'о', 'p': 'п', 'q': 'қ', 'r': 'р', 's': 'с',
+    't': 'т', 'u': 'у', 'v': 'в', 'x': 'х', 'y': 'й', 'z': 'з'
+  };
 
-    const u = new SpeechSynthesisUtterance(spokenText);
-    if (voiceInfo && voiceInfo.voice) {
-      u.voice = voiceInfo.voice;
-      u.lang = voiceInfo.lang;
-    } else if (voiceInfo) {
-      u.lang = voiceInfo.lang;
-    } else {
-      u.lang = langCode === 'uz' ? 'tr-TR' : (langCode === 'ru' ? 'ru-RU' : 'en-US');
-    }
-    u.rate = rate;
-    window.speechSynthesis.speak(u);
-  } catch (e) {
-    console.error('TTS error:', e);
-  }
+  s = s.replace(/sh|ch|yo|yu|ya|ye|oʻ|o‘|o\'|gʻ|g‘|g\'|ş|ç|ö|ğ/gi, m => map[m.toLowerCase()] || m);
+  s = s.replace(/[a-z]/gi, m => map[m.toLowerCase()] || m);
+  return s;
 }
 
 function getUzbekAudioUrl(word) {
-  let clean = String(word).split('/')[0].trim();
+  let clean = String(word).split('/')[0].split('(')[0].trim();
   const lower = clean.toLowerCase();
 
-  // 1. Специфические слова: отправляем русскому диктору (говорит идеально чисто "сув" и "ит")
-  if (lower === 'suv') {
+  // Принудительно отдаем слова suv и it русскому синтезатору Google в кириллице:
+  // он читает идеально чисто [сув] и [ит], исключая английскую аббревиатуру SUV
+  if (lower === 'suv' || lower === 'suv.') {
     return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent('сув');
   }
-  if (lower === 'it') {
+  if (lower === 'it' || lower === 'it.') {
     return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent('ит');
   }
 
-  // 2. Все остальные узбекские слова отправляем тюркскому диктору (tl=tr)
-  // Убираем английский акцент; ö, ğ, ş, ç звучат естественно
   let trClean = clean
     .replace(/\bsuv\b/gi, 'сув')
+    .replace(/\bit\b/gi, 'ит')
     .replace(/q/gi, m => m === 'Q' ? 'K' : 'k')
     .replace(/x/gi, m => m === 'X' ? 'H' : 'h');
 
   return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=tr&client=tw-ob&q=' + encodeURIComponent(trClean);
 }
 
+function speakOfflineFallback(text, langCode = 'uz', rate = 0.9) {
+  if (!('speechSynthesis' in window) || !text) return;
+  try {
+    window.speechSynthesis.cancel();
+    let clean = String(text).split('/')[0].split('(')[0].trim();
+    const lower = clean.toLowerCase();
+
+    const voices = window.speechSynthesis.getVoices() || [];
+    const uzVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('uz'));
+    const ruVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ru'));
+
+    const u = new SpeechSynthesisUtterance();
+    u.rate = rate || 0.88;
+
+    if (langCode === 'uz') {
+      // Если слово "suv", "it" или в системе нет узбекского голоса —
+      // читаем русским голосом по кириллице (на Android русский голос всегда есть)
+      if (lower === 'suv' || lower === 'it' || !uzVoice) {
+        u.text = uzbekToCyrillic(clean);
+        if (ruVoice) u.voice = ruVoice;
+        u.lang = 'ru-RU';
+      } else {
+        u.voice = uzVoice;
+        u.lang = uzVoice.lang;
+        u.text = clean;
+      }
+    } else if (langCode === 'ru') {
+      if (ruVoice) u.voice = ruVoice;
+      u.lang = 'ru-RU';
+      u.text = clean;
+    } else {
+      u.lang = 'en-US';
+      u.text = clean;
+    }
+
+    window.speechSynthesis.speak(u);
+  } catch (e) {
+    console.error('TTS error:', e);
+  }
+}
+
 let currentAudioPlayer = null;
 
-// === ОСНОВНАЯ ФУНКЦИЯ SPEAK (С ПОЛНОЙ СОВМЕСТИМОСТЬЮ) ===
-function speak(text, lang = 'en-US', rate = 0.9) {
+function speak(text, lang = 'uz', rate = 0.9) {
   if (!text) return;
-
-  const rawLang = String(lang || 'en').toLowerCase();
-  const isUz = rawLang.startsWith('uz');
+  const rawLang = String(lang || 'uz').toLowerCase();
   const isRu = rawLang.startsWith('ru');
-  const langCode = isUz ? 'uz' : (isRu ? 'ru' : 'en');
+  const isEn = rawLang.startsWith('en');
+  const isUz = !isRu && !isEn; // Если язык не русский и не английский — считаем узбекским!
 
-  // УЗБЕКСКИЙ: сначала пробуем живой звук диктора (из кэша или сети)
-  if (langCode === 'uz') {
-    const clean = String(text).split('/')[0].trim();
+  if (isUz) {
+    const clean = String(text).split('/')[0].split('(')[0].trim();
     if (currentAudioPlayer) {
-      currentAudioPlayer.pause();
+      try { currentAudioPlayer.pause(); } catch (e) {}
       currentAudioPlayer = null;
     }
-    const audio = new Audio(getUzbekAudioUrl(clean));
+
+    const audioUrl = getUzbekAudioUrl(clean);
+    const audio = new Audio(audioUrl);
     currentAudioPlayer = audio;
-    audio.play().catch(() => {
-      // Если сети нет и слово не закэшировано — офлайн синтез без английского акцента
-      speakOfflineFallback(clean, 'uz', rate);
-    });
+
+    let fallbackCalled = false;
+    const triggerFallback = () => {
+      if (!fallbackCalled) {
+        fallbackCalled = true;
+        speakOfflineFallback(clean, 'uz', rate);
+      }
+    };
+
+    audio.onerror = triggerFallback;
+    const playPromise = audio.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => triggerFallback());
+    }
     return;
   }
 
-  // АНГЛИЙСКИЙ И РУССКИЙ: работают как и раньше через системный SpeechSynthesis!
-  speakOfflineFallback(text, langCode, rate);
+  // Для английского и русского языков
+  speakOfflineFallback(text, isRu ? 'ru' : 'en', rate);
 }
 
-// Делаем функцию доступной глобально для всех onclick событий в HTML
 window.speak = speak;
-
 if ('speechSynthesis' in window) {
   window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
 }
