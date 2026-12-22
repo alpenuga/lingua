@@ -2,10 +2,10 @@
 window.LINGUA_STARTER_WORDS = [
   {
     "en": "water",
-    "ru": "вода",
+    "ru": "воды",
     "uz": "suv",
-    "level": "A1",
-    "category": "еда_напитки"
+    "level": "A2",
+    "category": "ресторан"
   },
   {
     "en": "bread",
@@ -31,9 +31,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "decision",
     "ru": "решение",
-    "uz": "qaror",
-    "level": "A2",
-    "category": "Общение"
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "Коллокации"
   },
   {
     "en": "advantage",
@@ -51,7 +51,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sustainable",
-    "ru": "устойчивый (экологичный/стабильный)",
+    "ru": "(экологичный/стабильный)",
     "uz": "barqaror",
     "level": "B2",
     "category": "дипломатия_бизнес_B2"
@@ -66,9 +66,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "ubiquitous",
     "ru": "вездесущий/повсеместный",
-    "uz": "har yerda uçraydiğan",
+    "uz": "tarqalgan",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "академическое"
   },
   {
     "en": "to mitigate",
@@ -100,10 +100,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "serendipity",
-    "ru": "счастливая случайность / интуитивная прозорливость",
-    "uz": "kutilmagan qutluğ tasodif",
+    "ru": "находка",
+    "uz": "kaşfiyot/farosat",
     "level": "C2",
-    "category": "Идиомы и философия"
+    "category": "наука"
   },
   {
     "en": "quintessential",
@@ -114,17 +114,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "juxtaposition",
-    "ru": "сопоставление контрастов",
-    "uz": "qarama-qarşi qöyib qiyoslaş",
-    "level": "C2",
-    "category": "Искусство и литература"
+    "ru": "контрастов",
+    "uz": "qöyiş",
+    "level": "C1",
+    "category": "риторика"
   },
   {
     "en": "equivocal",
-    "ru": "двусмысленный / допускающий двоякое толкование",
-    "uz": "ikkiyozlama / noaniq",
-    "level": "C2",
-    "category": "Дипломатия"
+    "ru": "двусмысленный/уклончивый",
+    "uz": "ma'noli",
+    "level": "C1",
+    "category": "академическое"
   },
   {
     "en": "perfunctory",
@@ -135,10 +135,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "ineffable",
-    "ru": "невыразимый словами",
-    "uz": "til bilan ta’riflab bölmas",
+    "ru": "невыразимый/неописуемый",
+    "uz": "bölmas/ta'rifsiz",
     "level": "C2",
-    "category": "Искусство и литература"
+    "category": "литература"
   },
   {
     "en": "to exacerbate",
@@ -149,10 +149,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "obsequious",
-    "ru": "подобострастный / раболепный",
-    "uz": "xuşomadgöy / laganbardor",
+    "ru": "подобострастный/угодливый",
+    "uz": "laganbardor/xuşomadgöy",
     "level": "C2",
-    "category": "Психология"
+    "category": "формальное"
   },
   {
     "en": "a blessing in disguise",
@@ -177,7 +177,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "goodbye",
-    "ru": "до свидания",
+    "ru": "свидания",
     "uz": "xayr",
     "level": "A1",
     "category": "приветствия"
@@ -193,8 +193,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "please",
     "ru": "пожалуйста",
     "uz": "iltimos",
-    "level": "A1",
-    "category": "приветствия"
+    "level": "A2",
+    "category": "ресторан"
   },
   {
     "en": "yes",
@@ -219,10 +219,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "help",
-    "ru": "помогать",
-    "uz": "yordam bermoq",
+    "ru": "помощь",
+    "uz": "kerak",
     "level": "A1",
-    "category": "глаголы"
+    "category": "фразы_выживания"
   },
   {
     "en": "tea",
@@ -247,10 +247,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "meat",
-    "ru": "мясо",
-    "uz": "göşt",
-    "level": "A1",
-    "category": "еда_напитки"
+    "ru": "фарш",
+    "uz": "qiyma",
+    "level": "A2",
+    "category": "еда"
   },
   {
     "en": "rice",
@@ -268,24 +268,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "milk",
-    "ru": "молоко",
-    "uz": "sut",
+    "ru": "молоком",
+    "uz": "çoy",
     "level": "A1",
     "category": "еда_напитки"
   },
   {
     "en": "salt",
-    "ru": "соль",
-    "uz": "tuz",
-    "level": "A1",
-    "category": "еда_напитки"
+    "ru": "скепсиса",
+    "uz": "qaramoq",
+    "level": "B2",
+    "category": "доверие"
   },
   {
     "en": "food",
-    "ru": "еда / пища",
-    "uz": "ovqat",
-    "level": "A1",
-    "category": "Еда"
+    "ru": "консервы",
+    "uz": "konserva",
+    "level": "A2",
+    "category": "еда"
   },
   {
     "en": "house",
@@ -296,10 +296,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "room",
-    "ru": "комната",
-    "uz": "xona",
-    "level": "A1",
-    "category": "дом"
+    "ru": "замалчивают",
+    "uz": "muammo",
+    "level": "B2",
+    "category": "общение"
   },
   {
     "en": "door",
@@ -310,17 +310,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "window",
-    "ru": "окно",
-    "uz": "deraza",
+    "ru": "вокзале)",
+    "uz": "çiptaxona",
     "level": "A1",
-    "category": "дом"
+    "category": "поездки"
   },
   {
     "en": "key",
     "ru": "ключ",
     "uz": "kalit",
-    "level": "A1",
-    "category": "дом"
+    "level": "B2",
+    "category": "криптография"
   },
   {
     "en": "bed",
@@ -331,10 +331,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "table",
-    "ru": "стол",
-    "uz": "stol",
-    "level": "A1",
-    "category": "дом"
+    "ru": "полы",
+    "uz": "bilan",
+    "level": "B2",
+    "category": "право"
   },
   {
     "en": "street",
@@ -345,24 +345,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shop",
-    "ru": "магазин",
-    "uz": "dökon",
-    "level": "A1",
-    "category": "покупки"
+    "ru": "торговли",
+    "uz": "dökoni",
+    "level": "A2",
+    "category": "поездки"
   },
   {
     "en": "market",
-    "ru": "рынок",
-    "uz": "bozor",
-    "level": "A1",
-    "category": "покупки"
+    "ru": "сделок",
+    "uz": "bozori",
+    "level": "C1",
+    "category": "торговля"
   },
   {
     "en": "pharmacy",
     "ru": "аптека",
     "uz": "dorixona",
-    "level": "A1",
-    "category": "здоровье"
+    "level": "A2",
+    "category": "город"
   },
   {
     "en": "hospital",
@@ -422,10 +422,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "person",
-    "ru": "человек",
-    "uz": "inson",
-    "level": "A1",
-    "category": "люди_базовое"
+    "ru": "лицо",
+    "uz": "şaxs",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "name",
@@ -443,17 +443,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tomorrow",
-    "ru": "завтра",
-    "uz": "ertaga",
+    "ru": "послезавтра",
+    "uz": "indinga",
     "level": "A1",
-    "category": "время"
+    "category": "периоды"
   },
   {
     "en": "yesterday",
-    "ru": "вчера",
-    "uz": "keça",
+    "ru": "позавчера",
+    "uz": "kun",
     "level": "A1",
-    "category": "время"
+    "category": "периоды"
   },
   {
     "en": "morning",
@@ -479,16 +479,16 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "time",
     "ru": "время",
-    "uz": "vaqt",
-    "level": "A1",
-    "category": "Время"
+    "uz": "ötkazmoq",
+    "level": "A2",
+    "category": "хобби"
   },
   {
     "en": "one",
-    "ru": "один",
-    "uz": "bir",
-    "level": "A1",
-    "category": "числа"
+    "ru": "началу",
+    "uz": "qaytmoq",
+    "level": "B2",
+    "category": "решений"
   },
   {
     "en": "two",
@@ -604,10 +604,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "good",
-    "ru": "хороший",
+    "ru": "хорошо",
     "uz": "yaxşi",
-    "level": "A1",
-    "category": "прилагательные"
+    "level": "B1",
+    "category": "идиомы_фразы_B1"
   },
   {
     "en": "bad",
@@ -632,24 +632,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hot",
-    "ru": "горячий",
-    "uz": "issiq",
-    "level": "A1",
-    "category": "прилагательные"
+    "ru": "горячо",
+    "uz": "qilmoq",
+    "level": "B2",
+    "category": "возможности"
   },
   {
     "en": "cold",
-    "ru": "холодный",
-    "uz": "sovuq",
-    "level": "A1",
-    "category": "прилагательные"
+    "ru": "простуду",
+    "uz": "qolmoq",
+    "level": "B1",
+    "category": "Коллокации"
   },
   {
     "en": "ticket",
-    "ru": "билет",
+    "ru": "сторону",
     "uz": "çipta",
     "level": "A1",
-    "category": "транспорт"
+    "category": "поездки"
   },
   {
     "en": "bus",
@@ -660,10 +660,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "train",
-    "ru": "поезд",
-    "uz": "poezd",
-    "level": "A1",
-    "category": "транспорт"
+    "ru": "тренироваться",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "спорт_активность"
   },
   {
     "en": "car",
@@ -688,10 +688,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "station",
-    "ru": "станция",
-    "uz": "stansiya",
-    "level": "A1",
-    "category": "транспорт"
+    "ru": "(АЗС)",
+    "uz": "stansiyasi",
+    "level": "A2",
+    "category": "город_A2"
   },
   {
     "en": "hotel",
@@ -709,17 +709,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "baggage",
-    "ru": "багаж",
-    "uz": "bagaj",
+    "ru": "багажа",
+    "uz": "yuk",
     "level": "A2",
-    "category": "Путешествия"
+    "category": "поездки"
   },
   {
     "en": "money",
-    "ru": "деньги",
-    "uz": "pul",
-    "level": "A1",
-    "category": "покупки"
+    "ru": "конкуренцию",
+    "uz": "körsatmoq",
+    "level": "C1",
+    "category": "общение"
   },
   {
     "en": "price",
@@ -744,21 +744,21 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "card",
-    "ru": "карта",
-    "uz": "karta",
-    "level": "A1",
-    "category": "покупки"
+    "ru": "ключ",
+    "uz": "kalit",
+    "level": "A2",
+    "category": "отель"
   },
   {
     "en": "cash",
-    "ru": "наличные",
-    "uz": "naqd pul",
-    "level": "A1",
-    "category": "покупки"
+    "ru": "расходов",
+    "uz": "pul",
+    "level": "B2",
+    "category": "бухгалтерия"
   },
   {
     "en": "receipt",
-    "ru": "чек (квитанция)",
+    "ru": "(квитанция)",
     "uz": "kvitansiya",
     "level": "A2",
     "category": "покупки_A2"
@@ -835,17 +835,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "work",
-    "ru": "работать",
-    "uz": "işlamoq",
-    "level": "A1",
-    "category": "глаголы"
+    "ru": "работы",
+    "uz": "tartibi",
+    "level": "B2",
+    "category": "офис"
   },
   {
     "en": "doctor",
-    "ru": "врач",
-    "uz": "şifokor",
+    "ru": "врача",
+    "uz": "çaqiring",
     "level": "A1",
-    "category": "профессии"
+    "category": "фразы_выживания"
   },
   {
     "en": "medicine",
@@ -863,17 +863,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "headache",
-    "ru": "головная боль",
-    "uz": "boş oğriği",
+    "ru": "боль",
+    "uz": "oğriği",
     "level": "A2",
     "category": "здоровье_A2"
   },
   {
     "en": "weather",
-    "ru": "погода",
-    "uz": "ob-havo",
-    "level": "A1",
-    "category": "погода"
+    "ru": "духе",
+    "uz": "betob",
+    "level": "B2",
+    "category": "здоровье"
   },
   {
     "en": "rain",
@@ -905,10 +905,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "easy",
-    "ru": "лёгкий",
-    "uz": "oson",
-    "level": "A1",
-    "category": "ощущения"
+    "ru": "сердцу",
+    "uz": "böl",
+    "level": "B1",
+    "category": "идиомы_фразы_B1"
   },
   {
     "en": "important",
@@ -961,10 +961,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "you",
-    "ru": "ты/вы",
-    "uz": "sen/siz",
+    "ru": "познакомиться",
+    "uz": "xursandman",
     "level": "A1",
-    "category": "местоимения"
+    "category": "фразы_выживания"
   },
   {
     "en": "he",
@@ -1003,10 +1003,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "that",
-    "ru": "то",
-    "uz": "şu",
-    "level": "A1",
-    "category": "местоимения"
+    "ru": "только",
+    "uz": "modomiki",
+    "level": "B2",
+    "category": "речи"
   },
   {
     "en": "my",
@@ -1052,10 +1052,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "me",
-    "ru": "мне/меня",
-    "uz": "menga/meni",
+    "ru": "мне",
+    "uz": "bering",
     "level": "A1",
-    "category": "местоимения"
+    "category": "фразы_выживания"
   },
   {
     "en": "him",
@@ -1157,10 +1157,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "quarter",
-    "ru": "четверть",
-    "uz": "çorak",
-    "level": "A1",
-    "category": "числа"
+    "ru": "(учебная)",
+    "uz": "çoragi",
+    "level": "A2",
+    "category": "учёба"
   },
   {
     "en": "brother",
@@ -1248,7 +1248,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "cousin",
-    "ru": "двоюродный брат/сестра",
+    "ru": "брат/сестра",
     "uz": "amakivaçça",
     "level": "A1",
     "category": "семья"
@@ -1305,16 +1305,16 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "dinner",
     "ru": "ужин",
-    "uz": "keçki ovqat",
+    "uz": "ovqat",
     "level": "A1",
     "category": "еда_напитки"
   },
   {
     "en": "oil",
-    "ru": "масло",
-    "uz": "yoğ",
-    "level": "A1",
-    "category": "еда_напитки"
+    "ru": "работой",
+    "uz": "ulamoq",
+    "level": "B2",
+    "category": "работа"
   },
   {
     "en": "soup",
@@ -1356,7 +1356,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "лук",
     "uz": "piyoz",
     "level": "A1",
-    "category": "еда_напитки"
+    "category": "бакалея"
   },
   {
     "en": "carrot",
@@ -1416,10 +1416,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "chair",
-    "ru": "стул",
-    "uz": "stul",
-    "level": "A1",
-    "category": "дом"
+    "ru": "кормления",
+    "uz": "stulçasi",
+    "level": "A2",
+    "category": "уход"
   },
   {
     "en": "kitchen",
@@ -1437,10 +1437,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "plate",
-    "ru": "тарелка",
-    "uz": "tarelka",
-    "level": "A1",
-    "category": "дом"
+    "ru": "плита",
+    "uz": "plita",
+    "level": "C1",
+    "category": "геология"
   },
   {
     "en": "cup",
@@ -1459,15 +1459,15 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "fork",
     "ru": "вилка",
-    "uz": "sançqi",
-    "level": "A1",
-    "category": "дом"
+    "uz": "ayrisi",
+    "level": "C1",
+    "category": "генетика"
   },
   {
     "en": "knife",
-    "ru": "нож",
-    "uz": "piçoq",
-    "level": "A1",
+    "ru": "шпатель",
+    "uz": "şpatel",
+    "level": "A2",
     "category": "дом"
   },
   {
@@ -1493,10 +1493,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "towel",
-    "ru": "полотенце",
-    "uz": "soçiq",
-    "level": "A1",
-    "category": "дом"
+    "ru": "поражение",
+    "uz": "urmoq",
+    "level": "B2",
+    "category": "поражение"
   },
   {
     "en": "blanket",
@@ -1514,10 +1514,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "floor",
-    "ru": "пол",
-    "uz": "pol",
-    "level": "A1",
-    "category": "дом"
+    "ru": "этаж",
+    "uz": "qavat",
+    "level": "A2",
+    "category": "жильё_A2"
   },
   {
     "en": "wall",
@@ -1529,8 +1529,8 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "roof",
     "ru": "крыша",
-    "uz": "tom",
-    "level": "A1",
+    "uz": "oqişi",
+    "level": "A2",
     "category": "дом"
   },
   {
@@ -1549,10 +1549,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "book",
-    "ru": "книга",
-    "uz": "kitob",
-    "level": "A1",
-    "category": "школа"
+    "ru": "бронировать",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "путешествия"
   },
   {
     "en": "pen",
@@ -1584,24 +1584,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "notebook",
-    "ru": "тетрадь",
+    "ru": "блокнот",
     "uz": "daftar",
     "level": "A1",
-    "category": "школа"
+    "category": "Канцелярия"
   },
   {
     "en": "eraser",
-    "ru": "ластик",
+    "ru": "стёрка",
     "uz": "öçirğiç",
     "level": "A1",
-    "category": "школа"
+    "category": "Канцелярия"
   },
   {
     "en": "ruler",
     "ru": "линейка",
     "uz": "çizğiç",
     "level": "A1",
-    "category": "школа"
+    "category": "Канцелярия"
   },
   {
     "en": "lesson",
@@ -1612,8 +1612,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "homework",
-    "ru": "домашнее задание",
-    "uz": "uy vazifasi",
+    "ru": "задание",
+    "uz": "vazifasi",
     "level": "A1",
     "category": "школа"
   },
@@ -1627,30 +1627,30 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "answer",
     "ru": "отвечать",
-    "uz": "javob bermoq",
+    "uz": "bermoq",
     "level": "A1",
     "category": "глаголы"
   },
   {
     "en": "word",
-    "ru": "слово",
-    "uz": "söz",
-    "level": "A1",
-    "category": "школа"
+    "ru": "обещание",
+    "uz": "buzmoq",
+    "level": "B2",
+    "category": "доверие"
   },
   {
     "en": "letter",
-    "ru": "буква",
-    "uz": "harf",
-    "level": "A1",
-    "category": "школа"
+    "ru": "письмо",
+    "uz": "xati",
+    "level": "B1",
+    "category": "карьера_труд_B1"
   },
   {
     "en": "number",
-    "ru": "число",
+    "ru": "запятой",
     "uz": "son",
-    "level": "A1",
-    "category": "школа"
+    "level": "B2",
+    "category": "программирование"
   },
   {
     "en": "class",
@@ -1661,10 +1661,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "board",
-    "ru": "доска",
-    "uz": "doska",
-    "level": "A1",
-    "category": "школа"
+    "ru": "неудачи",
+    "uz": "boşlaş",
+    "level": "B2",
+    "category": "работа"
   },
   {
     "en": "map",
@@ -1676,9 +1676,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "exam",
     "ru": "экзамен",
-    "uz": "imtihon",
-    "level": "A1",
-    "category": "школа"
+    "uz": "yiqilmoq",
+    "level": "A2",
+    "category": "образование"
   },
   {
     "en": "teacher",
@@ -1718,7 +1718,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "shoe",
     "ru": "обувь",
-    "uz": "oyoq kiyim",
+    "uz": "kiyim",
     "level": "A1",
     "category": "одежда"
   },
@@ -1731,24 +1731,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hat",
-    "ru": "шапка",
-    "uz": "şapka",
-    "level": "A1",
-    "category": "одежда"
+    "ru": "зову",
+    "uz": "zumda",
+    "level": "B2",
+    "category": "решений"
   },
   {
     "en": "jacket",
-    "ru": "куртка",
-    "uz": "kurtka",
-    "level": "A1",
-    "category": "одежда"
+    "ru": "жилет",
+    "uz": "nimçasi",
+    "level": "A2",
+    "category": "ЧС"
   },
   {
     "en": "bag",
-    "ru": "сумка",
-    "uz": "sumka",
-    "level": "A1",
-    "category": "одежда"
+    "ru": "секрет",
+    "uz": "gullamoq",
+    "level": "B2",
+    "category": "общение"
   },
   {
     "en": "glasses",
@@ -1801,31 +1801,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "scarf",
-    "ru": "шарф",
+    "ru": "кашне",
     "uz": "şarf",
     "level": "A1",
-    "category": "одежда"
+    "category": "аксессуары"
   },
   {
     "en": "ring",
-    "ru": "кольцо",
+    "ru": "перстень",
     "uz": "uzuk",
     "level": "A1",
-    "category": "одежда"
+    "category": "аксессуары"
   },
   {
     "en": "watch",
     "ru": "часы",
-    "uz": "soat",
+    "uz": "soati",
     "level": "A1",
-    "category": "одежда"
+    "category": "аксессуары"
   },
   {
     "en": "umbrella",
-    "ru": "зонт",
+    "ru": "зонтик",
     "uz": "soyabon",
     "level": "A1",
-    "category": "одежда"
+    "category": "аксессуары"
   },
   {
     "en": "plane",
@@ -1850,10 +1850,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "walk",
-    "ru": "идти пешком",
-    "uz": "piyoda yuriş",
+    "ru": "гулять",
+    "uz": "qilmoq",
     "level": "A1",
-    "category": "транспорт"
+    "category": "повседневные_действия"
   },
   {
     "en": "road",
@@ -1871,10 +1871,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "boat",
-    "ru": "лодка",
-    "uz": "qayiq",
-    "level": "A1",
-    "category": "транспорт"
+    "ru": "возможность",
+    "uz": "bermoq",
+    "level": "B2",
+    "category": "возможности"
   },
   {
     "en": "motorcycle",
@@ -1899,10 +1899,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stop",
-    "ru": "остановка",
-    "uz": "töxtaş joyi",
+    "ru": "останавливаться",
+    "uz": "töxtamoq",
     "level": "A1",
-    "category": "транспорт"
+    "category": "повседневные_действия"
   },
   {
     "en": "left",
@@ -1920,17 +1920,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "straight",
-    "ru": "прямо",
-    "uz": "töğri",
+    "ru": "волосах)",
+    "uz": "silliq",
     "level": "A1",
-    "category": "транспорт"
+    "category": "тело"
   },
   {
     "en": "far",
     "ru": "далеко",
     "uz": "uzoq",
     "level": "A1",
-    "category": "транспорт"
+    "category": "вопросительные_базовое"
   },
   {
     "en": "near",
@@ -1941,24 +1941,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "head",
-    "ru": "голова",
-    "uz": "boş",
-    "level": "A1",
-    "category": "тело"
+    "ru": "подметить",
+    "uz": "topmoq",
+    "level": "B2",
+    "category": "общение"
   },
   {
     "en": "eye",
-    "ru": "глаз",
-    "uz": "köz",
-    "level": "A1",
-    "category": "тело"
+    "ru": "нарушения",
+    "uz": "qoldirmoq",
+    "level": "B2",
+    "category": "поведение"
   },
   {
     "en": "ear",
-    "ru": "ухо",
-    "uz": "quloq",
-    "level": "A1",
-    "category": "тело"
+    "ru": "обстоятельствам",
+    "uz": "tutmoq",
+    "level": "B2",
+    "category": "решений"
   },
   {
     "en": "nose",
@@ -1976,24 +1976,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hand",
-    "ru": "рука",
-    "uz": "qöl",
-    "level": "A1",
-    "category": "тело"
+    "ru": "контроля",
+    "uz": "ketmoq",
+    "level": "B2",
+    "category": "контроль"
   },
   {
     "en": "foot",
-    "ru": "нога",
-    "uz": "oyoq",
-    "level": "A1",
-    "category": "тело"
+    "ru": "себе",
+    "uz": "urmoq",
+    "level": "B2",
+    "category": "поведение"
   },
   {
     "en": "hair",
     "ru": "волосы",
     "uz": "soç",
-    "level": "A1",
-    "category": "тело"
+    "level": "A2",
+    "category": "внешность"
   },
   {
     "en": "tooth",
@@ -2011,17 +2011,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "arm",
-    "ru": "рука (от плеча)",
+    "ru": "плеча)",
     "uz": "qöl",
     "level": "A1",
     "category": "тело"
   },
   {
     "en": "leg",
-    "ru": "нога",
-    "uz": "oyoq",
-    "level": "A1",
-    "category": "тело"
+    "ru": "голову/подшучивать",
+    "uz": "tuşirmoq",
+    "level": "B2",
+    "category": "общение"
   },
   {
     "en": "finger",
@@ -2039,10 +2039,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "back",
-    "ru": "спина",
-    "uz": "orqa",
-    "level": "A1",
-    "category": "тело"
+    "ru": "расходы",
+    "uz": "qisqartirmoq/kamaytirmoq",
+    "level": "C1",
+    "category": "общение"
   },
   {
     "en": "stomach",
@@ -2088,17 +2088,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "moon",
-    "ru": "луна",
-    "uz": "oy",
-    "level": "A1",
-    "category": "природа"
+    "ru": "веки",
+    "uz": "bir",
+    "level": "B2",
+    "category": "время"
   },
   {
     "en": "star",
     "ru": "звезда",
-    "uz": "yulduz",
-    "level": "A1",
-    "category": "природа"
+    "uz": "yulduzi",
+    "level": "C1",
+    "category": "астрофизика"
   },
   {
     "en": "sky",
@@ -2123,10 +2123,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tree",
-    "ru": "дерево",
-    "uz": "daraxt",
-    "level": "A1",
-    "category": "природа"
+    "ru": "следу/ошибаться",
+    "uz": "qiliş",
+    "level": "B2",
+    "category": "идиомы"
   },
   {
     "en": "flower",
@@ -2186,10 +2186,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stone",
-    "ru": "камень",
-    "uz": "toş",
-    "level": "A1",
-    "category": "природа"
+    "ru": "выстрелом",
+    "uz": "urmoq",
+    "level": "B2",
+    "category": "идиомы"
   },
   {
     "en": "sand",
@@ -2201,16 +2201,16 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "fire",
     "ru": "огонь",
-    "uz": "olov",
-    "level": "A1",
-    "category": "природа"
+    "uz": "qiliş",
+    "level": "B2",
+    "category": "конфликт"
   },
   {
     "en": "air",
-    "ru": "воздух",
-    "uz": "havo",
-    "level": "A1",
-    "category": "природа"
+    "ru": "решено",
+    "uz": "turgan",
+    "level": "B2",
+    "category": "решений"
   },
   {
     "en": "earth",
@@ -2230,8 +2230,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "animal",
     "ru": "животное",
     "uz": "hayvon",
-    "level": "A1",
-    "category": "природа"
+    "level": "A2",
+    "category": "экология"
   },
   {
     "en": "bird",
@@ -2256,17 +2256,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "horse",
-    "ru": "лошадь",
-    "uz": "ot",
-    "level": "A1",
-    "category": "природа"
+    "ru": "программа",
+    "uz": "dasturi",
+    "level": "B2",
+    "category": "кибербезопасность"
   },
   {
     "en": "cow",
-    "ru": "корова",
-    "uz": "sigir",
-    "level": "A1",
-    "category": "природа"
+    "ru": "актив",
+    "uz": "manba",
+    "level": "B2",
+    "category": "маркетинг"
   },
   {
     "en": "sheep",
@@ -2347,10 +2347,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "run",
-    "ru": "бежать",
-    "uz": "yugurmoq",
-    "level": "A1",
-    "category": "глаголы"
+    "ru": "перспективе",
+    "uz": "muddatda",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
   },
   {
     "en": "sit",
@@ -2383,7 +2383,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "buy",
     "ru": "покупать",
-    "uz": "sotib olmoq",
+    "uz": "olmoq",
     "level": "A1",
     "category": "глаголы"
   },
@@ -2466,10 +2466,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "understand",
-    "ru": "понимать",
-    "uz": "tuşunmoq",
+    "ru": "понимаю",
+    "uz": "tuşunmayapman",
     "level": "A1",
-    "category": "глаголы"
+    "category": "фразы_выживания"
   },
   {
     "en": "remember",
@@ -2487,14 +2487,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "learn",
-    "ru": "учить (что-то)",
+    "ru": "(что-то)",
     "uz": "örganmoq",
     "level": "A1",
     "category": "глаголы"
   },
   {
     "en": "teach",
-    "ru": "учить (кого-то)",
+    "ru": "(кого-то)",
     "uz": "örgatmoq",
     "level": "A1",
     "category": "глаголы"
@@ -2515,10 +2515,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "clean",
-    "ru": "чистый",
-    "uz": "toza",
+    "ru": "убирать",
+    "uz": "tozalamoq",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "повседневные_действия"
   },
   {
     "en": "dirty",
@@ -2550,17 +2550,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "long",
-    "ru": "длинный",
-    "uz": "uzun",
+    "ru": "времени",
+    "uz": "vaqt",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "вопросительные_базовое"
   },
   {
     "en": "short",
-    "ru": "короткий",
-    "uz": "qisqa",
-    "level": "A1",
-    "category": "прилагательные"
+    "ru": "роста",
+    "uz": "pakana",
+    "level": "A2",
+    "category": "внешность"
   },
   {
     "en": "wide",
@@ -2578,10 +2578,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tall",
-    "ru": "высокий",
-    "uz": "baland",
-    "level": "A1",
-    "category": "прилагательные"
+    "ru": "роста",
+    "uz": "böyli",
+    "level": "A2",
+    "category": "внешность"
   },
   {
     "en": "low",
@@ -2613,10 +2613,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "light",
-    "ru": "лёгкий (по весу)",
-    "uz": "yengil",
+    "ru": "светофор",
+    "uz": "svetofor",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "транспорт"
   },
   {
     "en": "strong",
@@ -2679,35 +2679,35 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "сладкий",
     "uz": "şirin",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "ощущения"
   },
   {
     "en": "sour",
     "ru": "кислый",
     "uz": "nordon",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "ощущения"
   },
   {
     "en": "bitter",
     "ru": "горький",
     "uz": "aççiq",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "ощущения"
   },
   {
     "en": "salty",
     "ru": "солёный",
     "uz": "şör",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "ощущения"
   },
   {
     "en": "spicy",
-    "ru": "острый",
-    "uz": "aççiq ta'mli",
+    "ru": "пряный",
+    "uz": "ötkir",
     "level": "A1",
-    "category": "прилагательные"
+    "category": "ощущения"
   },
   {
     "en": "red",
@@ -2718,10 +2718,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "blue",
-    "ru": "синий",
-    "uz": "kök",
-    "level": "A1",
-    "category": "цвета"
+    "ru": "неба/неожиданно",
+    "uz": "tösatdan/kutilmaganda",
+    "level": "B2",
+    "category": "идиомы"
   },
   {
     "en": "green",
@@ -2775,7 +2775,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "orange",
     "ru": "оранжевый",
-    "uz": "apelsin rang",
+    "uz": "rang",
     "level": "A1",
     "category": "цвета"
   },
@@ -2851,10 +2851,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "week",
-    "ru": "неделя",
+    "ru": "неделе",
     "uz": "hafta",
     "level": "A1",
-    "category": "время"
+    "category": "время_доп"
   },
   {
     "en": "month",
@@ -2872,10 +2872,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "day",
-    "ru": "день",
-    "uz": "kun",
-    "level": "A1",
-    "category": "время"
+    "ru": "сегодня",
+    "uz": "töxtatmoq",
+    "level": "B2",
+    "category": "работа"
   },
   {
     "en": "January",
@@ -2964,51 +2964,51 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "noon",
     "ru": "полдень",
-    "uz": "tuş payti",
+    "uz": "payti",
     "level": "A1",
-    "category": "время_доп"
+    "category": "периоды"
   },
   {
     "en": "midnight",
     "ru": "полночь",
-    "uz": "yarim tun",
+    "uz": "tun",
     "level": "A1",
-    "category": "время_доп"
+    "category": "периоды"
   },
   {
     "en": "dawn",
-    "ru": "рассвет",
-    "uz": "tong",
-    "level": "A1",
-    "category": "время_доп"
+    "ru": "заря",
+    "uz": "sahar",
+    "level": "A2",
+    "category": "периоды"
   },
   {
     "en": "dusk",
-    "ru": "сумерки",
-    "uz": "şom",
-    "level": "A1",
-    "category": "время_доп"
+    "ru": "заря",
+    "uz": "ğira-şira",
+    "level": "A2",
+    "category": "периоды"
   },
   {
     "en": "sunrise",
-    "ru": "восход",
-    "uz": "quyoş çiqişi",
+    "ru": "солнца",
+    "uz": "çiqişi",
     "level": "A1",
-    "category": "время_доп"
+    "category": "периоды"
   },
   {
     "en": "sunset",
-    "ru": "закат",
-    "uz": "quyoş botişi",
+    "ru": "солнца",
+    "uz": "botişi",
     "level": "A1",
-    "category": "время_доп"
+    "category": "периоды"
   },
   {
     "en": "weekend",
-    "ru": "выходные",
-    "uz": "dam oliş kunlari",
+    "ru": "уик-энд",
+    "uz": "kuni",
     "level": "A1",
-    "category": "время_доп"
+    "category": "периоды"
   },
   {
     "en": "holiday",
@@ -3019,38 +3019,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "birthday",
-    "ru": "день рождения",
-    "uz": "tuğilgan kun",
+    "ru": "рождения",
+    "uz": "kun",
     "level": "A1",
     "category": "время_доп"
   },
   {
     "en": "date",
-    "ru": "дата",
-    "uz": "sana",
-    "level": "A1",
-    "category": "время_доп"
+    "ru": "погашения",
+    "uz": "muddati",
+    "level": "B2",
+    "category": "банкинг"
   },
   {
     "en": "century",
-    "ru": "век",
+    "ru": "столетие",
     "uz": "asr",
     "level": "A1",
-    "category": "время_доп"
+    "category": "периоды"
   },
   {
     "en": "moment",
-    "ru": "момент",
-    "uz": "lahza",
-    "level": "A1",
-    "category": "время_доп"
+    "ru": "момента",
+    "uz": "berilib",
+    "level": "B2",
+    "category": "эмоции"
   },
   {
     "en": "period",
     "ru": "период",
     "uz": "davr",
-    "level": "A1",
-    "category": "время_доп"
+    "level": "B2",
+    "category": "банкинг"
   },
   {
     "en": "future",
@@ -3061,17 +3061,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "past",
-    "ru": "прошлое",
-    "uz": "ötmiş",
-    "level": "A1",
-    "category": "время_доп"
+    "ru": "мимо)",
+    "uz": "ötib",
+    "level": "A2",
+    "category": "предлоги_движение"
   },
   {
     "en": "present",
-    "ru": "настоящее",
-    "uz": "hozirgi zamon",
+    "ru": "уроке)",
+    "uz": "bor",
     "level": "A1",
-    "category": "время_доп"
+    "category": "учёба"
   },
   {
     "en": "daily",
@@ -3160,7 +3160,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "why",
     "ru": "почему",
-    "uz": "nima uçun",
+    "uz": "uçun",
     "level": "A1",
     "category": "вопросительные"
   },
@@ -3187,24 +3187,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "in",
-    "ru": "в",
-    "uz": "içida",
-    "level": "A1",
-    "category": "предлоги"
+    "ru": "мнение",
+    "uz": "bildirmoq",
+    "level": "C1",
+    "category": "общение"
   },
   {
     "en": "on",
-    "ru": "на",
-    "uz": "ustida",
-    "level": "A1",
-    "category": "предлоги"
+    "ru": "цели",
+    "uz": "qaratmoq",
+    "level": "C1",
+    "category": "внимание"
   },
   {
     "en": "under",
-    "ru": "под",
-    "uz": "ostida",
-    "level": "A1",
-    "category": "предлоги"
+    "ru": "работой",
+    "uz": "ketgan",
+    "level": "B2",
+    "category": "работа"
   },
   {
     "en": "behind",
@@ -3229,10 +3229,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "with",
-    "ru": "с",
-    "uz": "bilan",
-    "level": "A1",
-    "category": "предлоги"
+    "ru": "улики",
+    "uz": "teginmoq/buzmoq",
+    "level": "C1",
+    "category": "право"
   },
   {
     "en": "without",
@@ -3250,17 +3250,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "to",
-    "ru": "к",
-    "uz": "ga",
-    "level": "A1",
-    "category": "предлоги"
+    "ru": "нетерпением",
+    "uz": "kutmoq",
+    "level": "B2",
+    "category": "эмоции"
   },
   {
     "en": "for",
-    "ru": "для",
-    "uz": "uçun",
-    "level": "A1",
-    "category": "предлоги"
+    "ru": "качество",
+    "uz": "bildirmoq",
+    "level": "B2",
+    "category": "доверие"
   },
   {
     "en": "and",
@@ -3285,7 +3285,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "because",
-    "ru": "потому что",
+    "ru": "что",
     "uz": "çunki",
     "level": "A1",
     "category": "союзы"
@@ -3328,16 +3328,16 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "here",
     "ru": "здесь",
-    "uz": "bu yerda",
+    "uz": "yerda",
     "level": "A1",
     "category": "наречия"
   },
   {
     "en": "there",
-    "ru": "там",
-    "uz": "u yerda",
-    "level": "A1",
-    "category": "наречия"
+    "ru": "духом",
+    "uz": "bölmaslik",
+    "level": "B2",
+    "category": "эмоции"
   },
   {
     "en": "now",
@@ -3356,9 +3356,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "never",
     "ru": "никогда",
-    "uz": "heç qaçon",
-    "level": "A1",
-    "category": "наречия"
+    "uz": "yaxşi",
+    "level": "B1",
+    "category": "идиомы_фразы_B1"
   },
   {
     "en": "sometimes",
@@ -3372,7 +3372,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "часто",
     "uz": "tez-tez",
     "level": "A1",
-    "category": "наречия"
+    "category": "вопросительные_базовое"
   },
   {
     "en": "quickly",
@@ -3390,10 +3390,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "well",
-    "ru": "хорошо",
-    "uz": "yaxşi",
-    "level": "A1",
-    "category": "наречия"
+    "ru": "колодец",
+    "uz": "quduq",
+    "level": "A2",
+    "category": "дача_ферма"
   },
   {
     "en": "badly",
@@ -3495,10 +3495,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "change",
-    "ru": "сдача",
+    "ru": "мелочь",
     "uz": "qaytim",
     "level": "A1",
-    "category": "покупки"
+    "category": "деньги"
   },
   {
     "en": "healthy",
@@ -3530,38 +3530,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tired",
-    "ru": "усталый",
-    "uz": "çarçagan",
+    "ru": "уставать",
+    "uz": "çarçamoq",
     "level": "A1",
-    "category": "здоровье"
+    "category": "ощущения"
   },
   {
     "en": "hungry",
-    "ru": "голодный",
-    "uz": "oç",
+    "ru": "голодным",
+    "uz": "qolmoq",
     "level": "A1",
-    "category": "здоровье"
+    "category": "ощущения"
   },
   {
     "en": "thirsty",
-    "ru": "испытывающий жажду",
-    "uz": "çanqagan",
+    "ru": "пить",
+    "uz": "çanqamoq",
     "level": "A1",
-    "category": "здоровье"
+    "category": "ощущения"
   },
   {
     "en": "driver",
-    "ru": "водитель",
-    "uz": "şofyor",
-    "level": "A1",
-    "category": "профессии"
+    "ru": "устройства",
+    "uz": "drayveri",
+    "level": "B2",
+    "category": "обеспечение"
   },
   {
     "en": "cook",
-    "ru": "повар",
-    "uz": "oşpaz",
+    "ru": "готовить",
+    "uz": "tayyorlamoq",
     "level": "A1",
-    "category": "профессии"
+    "category": "повседневные_действия"
   },
   {
     "en": "farmer",
@@ -3607,10 +3607,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "cleaner",
-    "ru": "уборщик",
-    "uz": "tozalovçi",
-    "level": "A1",
-    "category": "профессии_доп"
+    "ru": "пылесос",
+    "uz": "çangyutgiç",
+    "level": "A2",
+    "category": "быт_дом"
   },
   {
     "en": "police officer",
@@ -3656,10 +3656,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "lawyer",
-    "ru": "юрист",
-    "uz": "yurist",
-    "level": "A1",
-    "category": "профессии_доп2"
+    "ru": "адвокат/юрист",
+    "uz": "advokat",
+    "level": "B1",
+    "category": "закон_право_B1"
   },
   {
     "en": "economist",
@@ -3706,7 +3706,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "dentist",
     "ru": "стоматолог",
-    "uz": "tiş şifokori",
+    "uz": "şifokori",
     "level": "A1",
     "category": "профессии_доп2"
   },
@@ -3735,8 +3735,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "plumber",
     "ru": "сантехник",
     "uz": "santexnik",
-    "level": "A1",
-    "category": "профессии_доп2"
+    "level": "A2",
+    "category": "дом"
   },
   {
     "en": "security guard",
@@ -3747,10 +3747,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "firefighter",
-    "ru": "пожарный",
-    "uz": "öt öçiruvçi",
+    "ru": "огнеборец",
+    "uz": "öçiruvçi",
     "level": "A1",
-    "category": "профессии_доп2"
+    "category": "ЧС"
   },
   {
     "en": "soldier",
@@ -3831,10 +3831,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shoemaker",
-    "ru": "сапожник",
+    "ru": "обуви",
     "uz": "etikdöz",
-    "level": "A1",
-    "category": "профессии_доп2"
+    "level": "A2",
+    "category": "уход"
   },
   {
     "en": "butcher",
@@ -3847,22 +3847,22 @@ window.LINGUA_STARTER_WORDS = [
     "en": "waiter",
     "ru": "официант",
     "uz": "ofitsiant",
-    "level": "A1",
-    "category": "профессии_доп2"
+    "level": "A2",
+    "category": "ресторан"
   },
   {
     "en": "flour",
     "ru": "мука",
     "uz": "un",
     "level": "A1",
-    "category": "еда_доп2"
+    "category": "бакалея"
   },
   {
     "en": "dough",
     "ru": "тесто",
     "uz": "xamir",
-    "level": "A1",
-    "category": "еда_доп2"
+    "level": "A2",
+    "category": "еда"
   },
   {
     "en": "noodles",
@@ -3909,16 +3909,16 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "beef",
     "ru": "говядина",
-    "uz": "mol göşti",
+    "uz": "göşti",
     "level": "A1",
     "category": "еда_доп2"
   },
   {
     "en": "lamb",
-    "ru": "баранина",
-    "uz": "qöy göşti",
+    "ru": "ягнёнок",
+    "uz": "qöziçoq",
     "level": "A1",
-    "category": "еда_доп2"
+    "category": "фауна"
   },
   {
     "en": "turkey",
@@ -3936,17 +3936,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "cake",
-    "ru": "торт",
-    "uz": "tort",
-    "level": "A1",
-    "category": "еда_доп2"
+    "ru": "дело",
+    "uz": "iş",
+    "level": "B2",
+    "category": "речь"
   },
   {
     "en": "cookie",
-    "ru": "печенье",
-    "uz": "peçene",
-    "level": "A1",
-    "category": "еда_доп2"
+    "ru": "куки-файл",
+    "uz": "kuki-fayl",
+    "level": "B2",
+    "category": "веб-разработка"
   },
   {
     "en": "candy",
@@ -3971,17 +3971,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "jam",
-    "ru": "варенье",
-    "uz": "murabbo",
+    "ru": "затор",
+    "uz": "tirbandlik",
     "level": "A1",
-    "category": "еда_доп2"
+    "category": "транспорт"
   },
   {
     "en": "vinegar",
     "ru": "уксус",
     "uz": "sirka",
-    "level": "A1",
-    "category": "еда_доп2"
+    "level": "A2",
+    "category": "бакалея"
   },
   {
     "en": "sauce",
@@ -3992,24 +3992,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bottle",
-    "ru": "бутылка",
-    "uz": "şişa",
-    "level": "A1",
-    "category": "еда_доп2"
+    "ru": "кормления",
+    "uz": "idiş",
+    "level": "A2",
+    "category": "уход"
   },
   {
     "en": "glass",
-    "ru": "стакан",
-    "uz": "stakan",
-    "level": "A1",
-    "category": "еда_доп2"
+    "ru": "стекло",
+    "uz": "oyna",
+    "level": "A2",
+    "category": "бытовые_мелочи"
   },
   {
     "en": "kettle",
-    "ru": "чайник",
+    "ru": "кипячения)",
     "uz": "çoynak",
     "level": "A1",
-    "category": "еда_доп2"
+    "category": "приборы"
   },
   {
     "en": "frying pan",
@@ -4030,21 +4030,21 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "мёд",
     "uz": "asal",
     "level": "A1",
-    "category": "еда_доп"
+    "category": "бакалея"
   },
   {
     "en": "butter",
-    "ru": "сливочное масло",
+    "ru": "масло",
     "uz": "sariyoğ",
     "level": "A1",
     "category": "еда_доп"
   },
   {
     "en": "cheese",
-    "ru": "сыр",
-    "uz": "pişloq",
+    "ru": "творог",
+    "uz": "tvorog",
     "level": "A1",
-    "category": "еда_доп"
+    "category": "бакалея"
   },
   {
     "en": "yogurt",
@@ -4070,16 +4070,16 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "pepper",
     "ru": "перец",
-    "uz": "qalampir",
+    "uz": "murç",
     "level": "A1",
-    "category": "еда_доп"
+    "category": "еда"
   },
   {
     "en": "garlic",
     "ru": "чеснок",
     "uz": "sarimsoq",
     "level": "A1",
-    "category": "еда_доп"
+    "category": "бакалея"
   },
   {
     "en": "cabbage",
@@ -4104,10 +4104,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "apricot",
-    "ru": "абрикос",
-    "uz": "örik",
-    "level": "A1",
-    "category": "еда_доп"
+    "ru": "урюк",
+    "uz": "turşak",
+    "level": "A2",
+    "category": "бакалея"
   },
   {
     "en": "pomegranate",
@@ -4132,10 +4132,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shelf",
-    "ru": "полка",
-    "uz": "javon",
+    "ru": "(магазинная)",
+    "uz": "tokça",
     "level": "A1",
-    "category": "дом_доп"
+    "category": "деньги"
   },
   {
     "en": "cupboard",
@@ -4153,24 +4153,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "cushion",
-    "ru": "подушка (декор.)",
+    "ru": "(декор.)",
     "uz": "yostiqça",
     "level": "A1",
     "category": "дом_доп"
   },
   {
     "en": "clock",
-    "ru": "часы (настенные)",
-    "uz": "devor soati",
-    "level": "A1",
-    "category": "дом_доп"
+    "ru": "временем",
+    "uz": "boylamoq/şoşiliñç",
+    "level": "B2",
+    "category": "время"
   },
   {
     "en": "picture",
-    "ru": "картина",
-    "uz": "rasm",
-    "level": "A1",
-    "category": "дом_доп"
+    "ru": "целиком",
+    "uz": "olmoq",
+    "level": "B2",
+    "category": "мышление"
   },
   {
     "en": "vase",
@@ -4198,14 +4198,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "ведро",
     "uz": "çelak",
     "level": "A1",
-    "category": "дом_доп"
+    "category": "уборка"
   },
   {
     "en": "broom",
-    "ru": "метла",
+    "ru": "веник",
     "uz": "supurgi",
     "level": "A1",
-    "category": "дом_доп"
+    "category": "уборка"
   },
   {
     "en": "iron",
@@ -4223,31 +4223,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "heater",
-    "ru": "обогреватель",
+    "ru": "бойлер",
     "uz": "isitgiç",
-    "level": "A1",
-    "category": "дом_доп"
+    "level": "A2",
+    "category": "дом"
   },
   {
     "en": "fan",
-    "ru": "вентилятор",
-    "uz": "ventilyator",
+    "ru": "фанат",
+    "uz": "muxlis",
     "level": "A1",
-    "category": "дом_доп"
+    "category": "досуг"
   },
   {
     "en": "socket",
     "ru": "розетка",
     "uz": "rozetka",
-    "level": "A1",
-    "category": "дом_доп"
+    "level": "A2",
+    "category": "свет"
   },
   {
     "en": "switch",
     "ru": "выключатель",
-    "uz": "vklyuçatel",
+    "uz": "öçirib-yoqgiç",
     "level": "A1",
-    "category": "дом_доп"
+    "category": "свет"
   },
   {
     "en": "fridge",
@@ -4258,17 +4258,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stove",
-    "ru": "плита",
-    "uz": "peçka",
-    "level": "A1",
-    "category": "дом_доп"
+    "ru": "примус",
+    "uz": "pripasi",
+    "level": "B1",
+    "category": "досуг"
   },
   {
     "en": "sink",
-    "ru": "раковина",
-    "uz": "rakovina",
-    "level": "A1",
-    "category": "дом_доп"
+    "ru": "тонуть/погружаться",
+    "uz": "çökmoq",
+    "level": "B1",
+    "category": "физические_процессы"
   },
   {
     "en": "bath",
@@ -4310,21 +4310,21 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "пуговица",
     "uz": "tugma",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "аксессуары"
   },
   {
     "en": "zipper",
-    "ru": "молния",
+    "ru": "(застёжка)",
     "uz": "zamok",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "аксессуары"
   },
   {
     "en": "pocket",
     "ru": "карман",
     "uz": "çöntak",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "аксессуары"
   },
   {
     "en": "sleeve",
@@ -4342,38 +4342,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "belt",
-    "ru": "ремень",
+    "ru": "пояс",
     "uz": "kamar",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "аксессуары"
   },
   {
     "en": "tie",
     "ru": "галстук",
-    "uz": "galstuk",
+    "uz": "böyinboğ",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "аксессуары"
   },
   {
     "en": "boots",
     "ru": "ботинки",
     "uz": "botinka",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "уход"
   },
   {
     "en": "slippers",
     "ru": "тапочки",
     "uz": "şippak",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "уход"
   },
   {
     "en": "sandals",
     "ru": "сандалии",
     "uz": "sandal",
     "level": "A1",
-    "category": "одежда_доп"
+    "category": "уход"
   },
   {
     "en": "suit",
@@ -4391,8 +4391,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "underwear",
-    "ru": "нижнее бельё",
-    "uz": "içki kiyim",
+    "ru": "бельё",
+    "uz": "kiyim",
     "level": "A1",
     "category": "одежда_доп"
   },
@@ -4405,8 +4405,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tracksuit",
-    "ru": "спортивный костюм",
-    "uz": "sport kiyimi",
+    "ru": "костюм",
+    "uz": "kiyimi",
     "level": "A1",
     "category": "одежда_доп"
   },
@@ -4440,17 +4440,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "crosswalk",
-    "ru": "пешеходный переход",
-    "uz": "piyodalar ötiş joyi",
+    "ru": "переход",
+    "uz": "joyi",
     "level": "A1",
-    "category": "транспорт_доп"
+    "category": "транспорт"
   },
   {
     "en": "bridge",
-    "ru": "мост",
-    "uz": "köprik",
-    "level": "A1",
-    "category": "транспорт_доп"
+    "ru": "прошлое",
+    "uz": "böldi",
+    "level": "B2",
+    "category": "время"
   },
   {
     "en": "tunnel",
@@ -4461,22 +4461,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "corner",
-    "ru": "угол",
+    "ru": "внешний)",
     "uz": "burçak",
     "level": "A1",
-    "category": "транспорт_доп"
+    "category": "положение"
   },
   {
     "en": "square",
-    "ru": "площадь",
-    "uz": "maydon",
-    "level": "A1",
-    "category": "транспорт_доп"
+    "ru": "квадрат",
+    "uz": "kvadrat",
+    "level": "A2",
+    "category": "формы_размеры"
   },
   {
     "en": "parking",
     "ru": "парковка",
-    "uz": "töxtaş joyi",
+    "uz": "joyi",
     "level": "A1",
     "category": "транспорт_доп"
   },
@@ -4484,15 +4484,15 @@ window.LINGUA_STARTER_WORDS = [
     "en": "fuel",
     "ru": "топливо",
     "uz": "yoqilği",
-    "level": "A1",
-    "category": "транспорт_доп"
+    "level": "B2",
+    "category": "общество"
   },
   {
     "en": "seat",
-    "ru": "сиденье",
+    "ru": "окна",
     "uz": "örindiq",
-    "level": "A1",
-    "category": "транспорт_доп"
+    "level": "A2",
+    "category": "поездки"
   },
   {
     "en": "driver's license",
@@ -4505,22 +4505,22 @@ window.LINGUA_STARTER_WORDS = [
     "en": "passenger",
     "ru": "пассажир",
     "uz": "yölovçi",
-    "level": "A1",
-    "category": "транспорт_доп"
+    "level": "A2",
+    "category": "путешествия"
   },
   {
     "en": "delay",
-    "ru": "задержка",
-    "uz": "keçikiş",
-    "level": "A1",
-    "category": "транспорт_доп"
+    "ru": "авиарейса",
+    "uz": "keçikişi",
+    "level": "B1",
+    "category": "путешествия_визы_B1"
   },
   {
     "en": "schedule",
-    "ru": "расписание",
-    "uz": "jadval",
-    "level": "A1",
-    "category": "транспорт_доп"
+    "ru": "графику",
+    "uz": "rejalaştirmoq",
+    "level": "B1",
+    "category": "бизнес_этикет_B1"
   },
   {
     "en": "route",
@@ -4547,8 +4547,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "valley",
     "ru": "долина",
     "uz": "vodiy",
-    "level": "A1",
-    "category": "природа_доп"
+    "level": "A2",
+    "category": "местность"
   },
   {
     "en": "hill",
@@ -4560,44 +4560,44 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "cave",
     "ru": "пещера",
-    "uz": "gor",
-    "level": "A1",
-    "category": "природа_доп"
+    "uz": "ğor",
+    "level": "A2",
+    "category": "местность"
   },
   {
     "en": "waterfall",
     "ru": "водопад",
     "uz": "şarşara",
     "level": "A1",
-    "category": "природа_доп"
+    "category": "местность"
   },
   {
     "en": "pond",
-    "ru": "пруд",
+    "ru": "водоём",
     "uz": "hovuz",
     "level": "A1",
-    "category": "природа_доп"
+    "category": "местность"
   },
   {
     "en": "stream",
-    "ru": "ручей",
-    "uz": "soy",
-    "level": "A1",
-    "category": "природа_доп"
+    "ru": "стрим",
+    "uz": "efir",
+    "level": "B1",
+    "category": "информация"
   },
   {
     "en": "bush",
-    "ru": "куст",
-    "uz": "buta",
-    "level": "A1",
-    "category": "природа_доп"
+    "ru": "около",
+    "uz": "qoçiş",
+    "level": "B2",
+    "category": "общение"
   },
   {
     "en": "leaf",
     "ru": "лист",
-    "uz": "barg",
-    "level": "A1",
-    "category": "природа_доп"
+    "uz": "yaproği",
+    "level": "A2",
+    "category": "еда"
   },
   {
     "en": "root",
@@ -4615,10 +4615,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "branch",
-    "ru": "ветка",
-    "uz": "şox",
-    "level": "A1",
-    "category": "природа_доп"
+    "ru": "власть",
+    "uz": "hokimiyat",
+    "level": "C1",
+    "category": "управление"
   },
   {
     "en": "wood",
@@ -4629,10 +4629,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "soil",
-    "ru": "почва",
+    "ru": "земля",
     "uz": "tuproq",
-    "level": "A1",
-    "category": "природа_доп"
+    "level": "A2",
+    "category": "огород"
   },
   {
     "en": "fog",
@@ -5287,7 +5287,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "maybe",
-    "ru": "может быть",
+    "ru": "быть",
     "uz": "balki",
     "level": "A1",
     "category": "фразы_выживания"
@@ -5301,8 +5301,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "welcome",
-    "ru": "добро пожаловать",
-    "uz": "xuş kelibsiz",
+    "ru": "пожаловать",
+    "uz": "kelibsiz",
     "level": "A1",
     "category": "фразы_выживания"
   },
@@ -5350,7 +5350,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "reception",
-    "ru": "стойка регистрации",
+    "ru": "регистрации",
     "uz": "qabulxona",
     "level": "A2",
     "category": "отель"
@@ -5358,7 +5358,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "reservation",
     "ru": "бронирование",
-    "uz": "band qiliş",
+    "uz": "qiliş",
     "level": "A2",
     "category": "отель"
   },
@@ -5386,14 +5386,14 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "check-in",
     "ru": "заселение",
-    "uz": "röyxatdan ötiş",
+    "uz": "ötiş",
     "level": "A2",
     "category": "отель"
   },
   {
     "en": "check-out",
-    "ru": "выезд из отеля",
-    "uz": "mehmonxonadan çiqiş",
+    "ru": "отеля",
+    "uz": "çiqiş",
     "level": "A2",
     "category": "отель"
   },
@@ -5413,7 +5413,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bill",
-    "ru": "счёт (к оплате)",
+    "ru": "оплате)",
     "uz": "hisob",
     "level": "A2",
     "category": "отель"
@@ -5434,10 +5434,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "flight",
-    "ru": "авиарейс",
-    "uz": "reys",
-    "level": "A2",
-    "category": "путешествия"
+    "ru": "капитала",
+    "uz": "qoçişi",
+    "level": "C1",
+    "category": "экономика"
   },
   {
     "en": "boarding pass",
@@ -5567,10 +5567,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "order",
-    "ru": "заказ",
-    "uz": "buyurtma",
-    "level": "A2",
-    "category": "ресторан"
+    "ru": "(сломано)",
+    "uz": "işlamayapti",
+    "level": "B1",
+    "category": "идиомы_фразы_B1"
   },
   {
     "en": "to order",
@@ -5652,30 +5652,30 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "salary",
     "ru": "зарплата",
-    "uz": "oylik maoş",
+    "uz": "maoş",
     "level": "A2",
     "category": "работа"
   },
   {
     "en": "contract",
-    "ru": "договор/контракт",
-    "uz": "şartnoma",
-    "level": "A2",
-    "category": "работа"
+    "ru": "договора",
+    "uz": "buziş",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "interview",
-    "ru": "собеседование",
-    "uz": "suhbat",
-    "level": "A2",
-    "category": "работа"
+    "ru": "интервью",
+    "uz": "olmoq",
+    "level": "B1",
+    "category": "сми_новости_B1"
   },
   {
     "en": "company",
     "ru": "компания",
-    "uz": "kompaniya",
-    "level": "A2",
-    "category": "работа"
+    "uz": "kompaniyasi",
+    "level": "B2",
+    "category": "менеджмент"
   },
   {
     "en": "project",
@@ -5715,7 +5715,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "appearance",
     "ru": "внешность",
-    "uz": "taşqi köriniş",
+    "uz": "köriniş",
     "level": "A2",
     "category": "внешность"
   },
@@ -5896,7 +5896,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "photography",
-    "ru": "фотография (дело)",
+    "ru": "(дело)",
     "uz": "fotosurat",
     "level": "A2",
     "category": "хобби"
@@ -5904,7 +5904,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "drawing",
     "ru": "рисование",
-    "uz": "rasm çiziş",
+    "uz": "çiziş",
     "level": "A2",
     "category": "хобби"
   },
@@ -6099,8 +6099,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "cough",
-    "ru": "кашель",
-    "uz": "yötal",
+    "ru": "кашлять",
+    "uz": "yötalmoq",
     "level": "A2",
     "category": "здоровье_A2"
   },
@@ -6120,7 +6120,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "prescription",
-    "ru": "рецепт врача",
+    "ru": "врача",
     "uz": "retsept",
     "level": "A2",
     "category": "здоровье_A2"
@@ -6128,7 +6128,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "pill",
     "ru": "таблетка",
-    "uz": "dori tabletkasi",
+    "uz": "tabletkasi",
     "level": "A2",
     "category": "здоровье_A2"
   },
@@ -6155,15 +6155,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "ambulance",
-    "ru": "скорая помощь",
-    "uz": "tez yordam",
+    "ru": "помощь",
+    "uz": "yordam",
     "level": "A2",
     "category": "здоровье_A2"
   },
   {
     "en": "appointment",
-    "ru": "запись на приём",
-    "uz": "qabulga yoziliş",
+    "ru": "приём",
+    "uz": "yoziliş",
     "level": "A2",
     "category": "здоровье_A2"
   },
@@ -6218,8 +6218,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "refund",
-    "ru": "возврат денег",
-    "uz": "pulni qaytariş",
+    "ru": "денег",
+    "uz": "qaytariş",
     "level": "A2",
     "category": "покупки_A2"
   },
@@ -6248,8 +6248,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "queue",
     "ru": "очередь",
     "uz": "navbat",
-    "level": "A2",
-    "category": "покупки_A2"
+    "level": "B2",
+    "category": "данных"
   },
   {
     "en": "apartment",
@@ -6267,15 +6267,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "rent",
-    "ru": "арендная плата",
-    "uz": "ijara haqi",
+    "ru": "плата",
+    "uz": "haqi",
     "level": "A2",
     "category": "жильё_A2"
   },
   {
     "en": "landlord",
-    "ru": "хозяин жилья",
-    "uz": "uy egasi",
+    "ru": "жилья",
+    "uz": "egasi",
     "level": "A2",
     "category": "жильё_A2"
   },
@@ -6303,7 +6303,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "heating",
     "ru": "отопление",
-    "uz": "isitiş tizimi",
+    "uz": "tizimi",
     "level": "A2",
     "category": "жильё_A2"
   },
@@ -6317,7 +6317,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "microwave",
     "ru": "микроволновка",
-    "uz": "mikrotölqinli peç",
+    "uz": "peç",
     "level": "A2",
     "category": "жильё_A2"
   },
@@ -6331,7 +6331,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "electricity",
     "ru": "электричество",
-    "uz": "elektr energiyasi",
+    "uz": "energiyasi",
     "level": "A2",
     "category": "жильё_A2"
   },
@@ -6344,8 +6344,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "forecast",
-    "ru": "прогноз погоды",
-    "uz": "ob-havo ma'lumoti",
+    "ru": "погоды",
+    "uz": "ma'lumoti",
     "level": "A2",
     "category": "погода_A2"
   },
@@ -6373,14 +6373,14 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "thunderstorm",
     "ru": "гроза",
-    "uz": "momaqaldiroqli böron",
+    "uz": "böron",
     "level": "A2",
     "category": "погода_A2"
   },
   {
     "en": "flood",
     "ru": "наводнение",
-    "uz": "suv toşqini",
+    "uz": "toşqini",
     "level": "A2",
     "category": "погода_A2"
   },
@@ -6400,8 +6400,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "emergency",
-    "ru": "чрезвычайная ситуация",
-    "uz": "favqulodda vaziyat",
+    "ru": "ситуация",
+    "uz": "vaziyat",
     "level": "A2",
     "category": "город_A2"
   },
@@ -6429,9 +6429,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "opinion",
     "ru": "мнение",
-    "uz": "fikr",
-    "level": "A2",
-    "category": "чувства_A2"
+    "uz": "fikri",
+    "level": "C1",
+    "category": "социология"
   },
   {
     "en": "advice",
@@ -6456,10 +6456,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "secret",
-    "ru": "секрет",
-    "uz": "sir",
-    "level": "A2",
-    "category": "чувства_A2"
+    "ru": "тайна",
+    "uz": "siri",
+    "level": "B2",
+    "category": "юриспруденция"
   },
   {
     "en": "truth",
@@ -6506,7 +6506,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "disappointed",
     "ru": "разочарованный",
-    "uz": "hafsalasi pir bölgan",
+    "uz": "bölgan",
     "level": "A2",
     "category": "чувства_A2"
   },
@@ -6576,7 +6576,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "carefully",
     "ru": "осторожно/внимательно",
-    "uz": "ehtiyotkorlik bilan",
+    "uz": "bilan",
     "level": "A2",
     "category": "наречия_A2"
   },
@@ -6603,7 +6603,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "fluently",
-    "ru": "бегло (о речи)",
+    "ru": "речи)",
     "uz": "ravon",
     "level": "A2",
     "category": "наречия_A2"
@@ -6771,7 +6771,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "charger",
-    "ru": "зарядное устройство",
+    "ru": "устройство",
     "uz": "quvvatlagiç",
     "level": "A2",
     "category": "гаджеты_интернет"
@@ -6841,10 +6841,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "network",
-    "ru": "сеть",
-    "uz": "tarmoq",
-    "level": "A2",
-    "category": "гаджеты_интернет"
+    "ru": "сеть/vpn",
+    "uz": "tarmoq/vpn",
+    "level": "B2",
+    "category": "сети"
   },
   {
     "en": "wireless",
@@ -6855,7 +6855,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "recipe",
-    "ru": "рецепт (кулинарный)",
+    "ru": "(кулинарный)",
     "uz": "retsept",
     "level": "A2",
     "category": "кулинария"
@@ -6960,7 +6960,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "leather",
-    "ru": "кожа (материал)",
+    "ru": "(материал)",
     "uz": "çarm",
     "level": "A2",
     "category": "материалы"
@@ -6988,7 +6988,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "jewelry",
-    "ru": "ювелирные изделия",
+    "ru": "изделия",
     "uz": "taqinçoq",
     "level": "A2",
     "category": "материалы"
@@ -7030,7 +7030,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "loose",
-    "ru": "свободный (об одежде)",
+    "ru": "одежде)",
     "uz": "keng",
     "level": "A2",
     "category": "материалы"
@@ -7058,7 +7058,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "subject",
-    "ru": "предмет (учебный)",
+    "ru": "(учебный)",
     "uz": "fan",
     "level": "A2",
     "category": "образование"
@@ -7107,10 +7107,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "environment",
-    "ru": "окружающая среда",
-    "uz": "atrof-muhit",
-    "level": "A2",
-    "category": "экология"
+    "ru": "выполнения",
+    "uz": "muhiti/runtime",
+    "level": "C1",
+    "category": "программирование"
   },
   {
     "en": "pollution",
@@ -7199,7 +7199,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "stranger",
     "ru": "незнакомец",
-    "uz": "notaniş odam",
+    "uz": "odam",
     "level": "A2",
     "category": "отношения"
   },
@@ -7373,10 +7373,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "evidence",
-    "ru": "доказательство/улика",
-    "uz": "isbot",
-    "level": "B1",
-    "category": "дискуссия_B1"
+    "ru": "данные",
+    "uz": "dalillar",
+    "level": "C1",
+    "category": "методология"
   },
   {
     "en": "conclusion",
@@ -7387,17 +7387,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "issue",
-    "ru": "спорный вопрос/проблема",
+    "ru": "вопрос/проблема",
     "uz": "masala",
     "level": "B1",
     "category": "дискуссия_B1"
   },
   {
     "en": "solution",
-    "ru": "решение проблемы",
-    "uz": "yeçim",
-    "level": "B1",
-    "category": "дискуссия_B1"
+    "ru": "раствор",
+    "uz": "eritmasi",
+    "level": "C1",
+    "category": "химия"
   },
   {
     "en": "to convince",
@@ -7466,8 +7466,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "justice",
     "ru": "справедливость",
     "uz": "adolat",
-    "level": "B1",
-    "category": "абстрактное_B1"
+    "level": "C1",
+    "category": "социология"
   },
   {
     "en": "equality",
@@ -7499,10 +7499,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "experience",
-    "ru": "жизненный опыт",
-    "uz": "tajriba",
-    "level": "B1",
-    "category": "абстрактное_B1"
+    "ru": "опыт/ux",
+    "uz": "tajribasi/ux",
+    "level": "B2",
+    "category": "интерфейсов"
   },
   {
     "en": "success",
@@ -7527,10 +7527,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "value",
-    "ru": "ценность (жизненная)",
-    "uz": "qadriyat",
-    "level": "B1",
-    "category": "абстрактное_B1"
+    "ru": "ценность/самоценность",
+    "uz": "qadr",
+    "level": "C1",
+    "category": "этика"
   },
   {
     "en": "society",
@@ -7548,10 +7548,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "development",
-    "ru": "развитие/прогресс",
-    "uz": "rivojlaniş",
-    "level": "B1",
-    "category": "абстрактное_B1"
+    "ru": "разработки",
+    "uz": "metodologiyasi",
+    "level": "B2",
+    "category": "разработкой"
   },
   {
     "en": "influence",
@@ -7576,10 +7576,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "generation",
-    "ru": "поколение",
-    "uz": "avlod",
-    "level": "B1",
-    "category": "абстрактное_B1"
+    "ru": "клиентов",
+    "uz": "qiliş/lidogeneratsiya",
+    "level": "B2",
+    "category": "маркетинг"
   },
   {
     "en": "anxiety",
@@ -7590,7 +7590,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "confidence",
-    "ru": "уверенность в себе",
+    "ru": "себе",
     "uz": "işonç",
     "level": "B1",
     "category": "эмоции_B1"
@@ -7654,14 +7654,14 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "embarrassed",
     "ru": "смущённый/неловкий",
-    "uz": "xijolat bölgan",
+    "uz": "bölgan",
     "level": "B1",
     "category": "эмоции_B1"
   },
   {
     "en": "exhausted",
     "ru": "истощённый/обессиленный",
-    "uz": "holdan toygan",
+    "uz": "toygan",
     "level": "B1",
     "category": "эмоции_B1"
   },
@@ -7681,7 +7681,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "furious",
-    "ru": "яростный/в бешенстве",
+    "ru": "бешенстве",
     "uz": "ğazablangan",
     "level": "B1",
     "category": "эмоции_B1"
@@ -7709,22 +7709,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "agreement",
-    "ru": "соглашение/договорённость",
-    "uz": "kelişuv",
-    "level": "B1",
-    "category": "бизнес_этикет_B1"
+    "ru": "неразглашении/nda",
+    "uz": "şartnomasi",
+    "level": "B2",
+    "category": "юриспруденция"
   },
   {
     "en": "proposal",
-    "ru": "деловое предложение",
+    "ru": "предложение",
     "uz": "taklif",
     "level": "B1",
     "category": "бизнес_этикет_B1"
   },
   {
     "en": "deadline",
-    "ru": "крайний срок (дедлайн)",
-    "uz": "oxirgi muddat",
+    "ru": "(дедлайн)",
+    "uz": "muddat",
     "level": "B1",
     "category": "бизнес_этикет_B1"
   },
@@ -7758,7 +7758,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "reputation",
-    "ru": "деловая репутация",
+    "ru": "репутация",
     "uz": "obrö",
     "level": "B1",
     "category": "бизнес_этикет_B1"
@@ -7821,7 +7821,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "however",
-    "ru": "однако/тем не менее",
+    "ru": "менее",
     "uz": "biroq",
     "level": "B1",
     "category": "связующие_слова_B1"
@@ -7829,14 +7829,14 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "therefore",
     "ru": "следовательно/поэтому",
-    "uz": "şuning uçun",
+    "uz": "uçun",
     "level": "B1",
     "category": "связующие_слова_B1"
   },
   {
     "en": "furthermore",
-    "ru": "более того/к тому же",
-    "uz": "bundan taşqari",
+    "ru": "же",
+    "uz": "taşqari",
     "level": "B1",
     "category": "связующие_слова_B1"
   },
@@ -7891,7 +7891,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "although",
-    "ru": "хотя/несмотря на то что",
+    "ru": "что",
     "uz": "garçi",
     "level": "B1",
     "category": "связующие_слова_B1"
@@ -7905,17 +7905,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "headline",
-    "ru": "заголовок новости",
+    "ru": "новости",
     "uz": "sarlavha",
     "level": "B1",
     "category": "сми_новости_B1"
   },
   {
     "en": "source",
-    "ru": "источник информации",
-    "uz": "manba",
-    "level": "B1",
-    "category": "сми_новости_B1"
+    "ru": "код",
+    "uz": "kod",
+    "level": "B2",
+    "category": "по"
   },
   {
     "en": "fake news",
@@ -7933,31 +7933,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "article",
-    "ru": "статья (в прессе)",
+    "ru": "прессе)",
     "uz": "maqola",
     "level": "B1",
     "category": "сми_новости_B1"
   },
   {
     "en": "censorship",
-    "ru": "цензура",
-    "uz": "tsenzura",
-    "level": "B1",
-    "category": "сми_новости_B1"
+    "ru": "слова",
+    "uz": "senzura/çatlaş",
+    "level": "C1",
+    "category": "общество"
   },
   {
     "en": "broadcasting",
     "ru": "телерадиовещание/эфир",
-    "uz": "efirga uzatiş",
+    "uz": "uzatiş",
     "level": "B1",
     "category": "сми_новости_B1"
   },
   {
     "en": "audience",
-    "ru": "аудитория/публика",
+    "ru": "аудитория",
     "uz": "auditoriya",
-    "level": "B1",
-    "category": "сми_новости_B1"
+    "level": "B2",
+    "category": "маркетинг"
   },
   {
     "en": "to publish",
@@ -7998,8 +7998,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "algorithm",
     "ru": "алгоритм",
     "uz": "algoritm",
-    "level": "B1",
-    "category": "технологии_B1"
+    "level": "B2",
+    "category": "программирование"
   },
   {
     "en": "cloud storage",
@@ -8045,10 +8045,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "database",
-    "ru": "база данных",
-    "uz": "ma'lumotlar bazasi",
-    "level": "B1",
-    "category": "технологии_B1"
+    "ru": "данных",
+    "uz": "bazasi",
+    "level": "B2",
+    "category": "данных"
   },
   {
     "en": "automation",
@@ -8087,10 +8087,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "law",
-    "ru": "закон/правовая норма",
-    "uz": "qonun",
-    "level": "B1",
-    "category": "закон_право_B1"
+    "ru": "права",
+    "uz": "ustuvorligi",
+    "level": "C1",
+    "category": "право"
   },
   {
     "en": "crime",
@@ -8101,10 +8101,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "court",
-    "ru": "суд",
-    "uz": "sud",
-    "level": "B1",
-    "category": "закон_право_B1"
+    "ru": "решать",
+    "uz": "zimmangda",
+    "level": "B2",
+    "category": "общение"
   },
   {
     "en": "judge",
@@ -8199,8 +8199,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "vacancy",
-    "ru": "свободная вакансия",
-    "uz": "böş iş örni",
+    "ru": "вакансия",
+    "uz": "örni",
     "level": "B1",
     "category": "карьера_труд_B1"
   },
@@ -8213,14 +8213,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "promotion",
-    "ru": "повышение в должности",
-    "uz": "lavozimni kötariş",
+    "ru": "должности",
+    "uz": "kötariş",
     "level": "B1",
     "category": "карьера_труд_B1"
   },
   {
     "en": "resignation",
-    "ru": "увольнение по собственному желанию",
+    "ru": "желанию",
     "uz": "iste'fo",
     "level": "B1",
     "category": "карьера_труд_B1"
@@ -8255,17 +8255,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shift",
-    "ru": "рабочая смена",
-    "uz": "iş smenasi",
-    "level": "B1",
-    "category": "карьера_труд_B1"
+    "ru": "сдвиг",
+    "uz": "köçişi",
+    "level": "C1",
+    "category": "лингвистика"
   },
   {
     "en": "overtime",
-    "ru": "сверхурочная работа",
-    "uz": "qöşimça iş vaqti",
-    "level": "B1",
-    "category": "карьера_труд_B1"
+    "ru": "работа",
+    "uz": "vaqti",
+    "level": "B2",
+    "category": "кадры"
   },
   {
     "en": "trade union",
@@ -8346,7 +8346,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "symptom",
-    "ru": "симптом/признак болезни",
+    "ru": "болезни",
     "uz": "alomat",
     "level": "B1",
     "category": "медицина_психология_B1"
@@ -8360,17 +8360,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "surgery",
-    "ru": "хирургическая операция",
+    "ru": "операция",
     "uz": "jarrohlik",
     "level": "B1",
     "category": "медицина_психология_B1"
   },
   {
     "en": "recovery",
-    "ru": "выздоровление/восстановление",
-    "uz": "tuzaliş",
-    "level": "B1",
-    "category": "медицина_психология_B1"
+    "ru": "восстановление",
+    "uz": "tiklaş",
+    "level": "C1",
+    "category": "администрирование"
   },
   {
     "en": "side effect",
@@ -8389,13 +8389,13 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "infection",
     "ru": "инфекция",
-    "uz": "yuqumli kasallik",
+    "uz": "kasallik",
     "level": "B1",
     "category": "медицина_психология_B1"
   },
   {
     "en": "exhaustion",
-    "ru": "переутомление/истощение сил",
+    "ru": "сил",
     "uz": "toliqiş",
     "level": "B1",
     "category": "медицина_психология_B1"
@@ -8465,8 +8465,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "expired",
-    "ru": "просроченный (о документе)",
-    "uz": "muddati ötgan",
+    "ru": "документе)",
+    "uz": "ötgan",
     "level": "B1",
     "category": "путешествия_визы_B1"
   },
@@ -8500,10 +8500,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "investment",
-    "ru": "инвестиция/вложение",
-    "uz": "sarmoya",
-    "level": "B1",
-    "category": "финансы_экономика_B1"
+    "ru": "инвестиций/roi",
+    "uz": "rentabelligi/roi",
+    "level": "B2",
+    "category": "инвестиции"
   },
   {
     "en": "to invest",
@@ -8514,17 +8514,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tax",
-    "ru": "налог",
-    "uz": "soliq",
-    "level": "B1",
-    "category": "финансы_экономика_B1"
+    "ru": "имущество/богатство",
+    "uz": "soliği",
+    "level": "B2",
+    "category": "налоги"
   },
   {
     "en": "loan",
-    "ru": "банковский кредит/заём",
-    "uz": "kredit",
-    "level": "B1",
-    "category": "финансы_экономика_B1"
+    "ru": "кредит",
+    "uz": "qarz",
+    "level": "C1",
+    "category": "банкинг"
   },
   {
     "en": "interest rate",
@@ -8535,10 +8535,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "debt",
-    "ru": "долг (денежный)",
+    "ru": "долг",
     "uz": "qarz",
-    "level": "B1",
-    "category": "финансы_экономика_B1"
+    "level": "C1",
+    "category": "экономика"
   },
   {
     "en": "budget",
@@ -8549,10 +8549,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "income",
-    "ru": "доход/прибыль",
+    "ru": "доход",
     "uz": "daromad",
-    "level": "B1",
-    "category": "финансы_экономика_B1"
+    "level": "C1",
+    "category": "бухгалтерия"
   },
   {
     "en": "expenses",
@@ -8563,17 +8563,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "mortgage",
-    "ru": "ипотека",
-    "uz": "ipoteka",
-    "level": "B1",
-    "category": "финансы_экономика_B1"
+    "ru": "кредит",
+    "uz": "krediti",
+    "level": "B2",
+    "category": "банкинг"
   },
   {
     "en": "bankruptcy",
-    "ru": "банкротство",
-    "uz": "bankrotlik",
-    "level": "B1",
-    "category": "финансы_экономика_B1"
+    "ru": "банкротство/несостоятельность",
+    "uz": "qobiliyatsizligi",
+    "level": "B2",
+    "category": "юриспруденция"
   },
   {
     "en": "break the ice",
@@ -8661,21 +8661,21 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "eventually",
-    "ru": "в конце концов",
+    "ru": "концов",
     "uz": "oxir-oqibat",
     "level": "B1",
     "category": "наречия_связки_B1"
   },
   {
     "en": "meanwhile",
-    "ru": "тем временем/между тем",
-    "uz": "şu paytda",
+    "ru": "тем",
+    "uz": "paytda",
     "level": "B1",
     "category": "наречия_связки_B1"
   },
   {
     "en": "gradually",
-    "ru": "постепенно/шаг за шагом",
+    "ru": "шагом",
     "uz": "asta-sekin",
     "level": "B1",
     "category": "наречия_связки_B1"
@@ -8696,14 +8696,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "fortunately",
-    "ru": "к счастью",
+    "ru": "счастью",
     "uz": "xayriyatki",
     "level": "B1",
     "category": "наречия_связки_B1"
   },
   {
     "en": "unfortunately",
-    "ru": "к сожалению",
+    "ru": "сожалению",
     "uz": "afsuski",
     "level": "B1",
     "category": "наречия_связки_B1"
@@ -8738,7 +8738,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "implication",
-    "ru": "скрытый смысл/последствие",
+    "ru": "смысл/последствие",
     "uz": "oqibat",
     "level": "B2",
     "category": "аналитика_наука_B2"
@@ -8766,21 +8766,21 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bias",
-    "ru": "предвзятость/предубеждение",
-    "uz": "tarafkaşlik",
-    "level": "B2",
-    "category": "аналитика_наука_B2"
+    "ru": "искажение",
+    "uz": "adaşişi",
+    "level": "C1",
+    "category": "психология"
   },
   {
     "en": "consensus",
-    "ru": "консенсус/общее согласие",
+    "ru": "согласие",
     "uz": "hamfikrlik",
     "level": "B2",
     "category": "дипломатия_бизнес_B2"
   },
   {
     "en": "compromise",
-    "ru": "компромисс/взаимная уступка",
+    "ru": "уступка",
     "uz": "murosa",
     "level": "B2",
     "category": "дипломатия_бизнес_B2"
@@ -8801,7 +8801,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "transparency",
-    "ru": "прозрачность (процессов)",
+    "ru": "(процессов)",
     "uz": "şaffoflik",
     "level": "B2",
     "category": "дипломатия_бизнес_B2"
@@ -8809,7 +8809,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "implementation",
     "ru": "внедрение/реализация",
-    "uz": "amalga oşiriş",
+    "uz": "oşiriş",
     "level": "B2",
     "category": "дипломатия_бизнес_B2"
   },
@@ -8822,14 +8822,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sanction",
-    "ru": "санкция/ограничительная мера",
-    "uz": "sanksiya",
-    "level": "B2",
-    "category": "дипломатия_бизнес_B2"
+    "ru": "мера",
+    "uz": "çorasi",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "negotiator",
-    "ru": "участник переговоров/дипломат",
+    "ru": "переговоров/дипломат",
     "uz": "muzokaraçi",
     "level": "B2",
     "category": "дипломатия_бизнес_B2"
@@ -8850,7 +8850,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "discrimination",
-    "ru": "дискриминация/ущемление прав",
+    "ru": "прав",
     "uz": "kamsitiş",
     "level": "B2",
     "category": "общество_социум_B2"
@@ -8864,31 +8864,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stereotype",
-    "ru": "стереотип/шаблонное мышление",
+    "ru": "мышление",
     "uz": "qolip",
     "level": "B2",
     "category": "общество_социум_B2"
   },
   {
     "en": "conformity",
-    "ru": "конформизм/подчинение большинству",
-    "uz": "köpçilikka ergaşiş",
-    "level": "B2",
-    "category": "общество_социум_B2"
+    "ru": "конформизм/соглашательство",
+    "uz": "ergaşiş",
+    "level": "C1",
+    "category": "психология"
   },
   {
     "en": "resilience",
-    "ru": "жизнестойкость/стрессоустойчивость",
-    "uz": "bardoşlilik",
-    "level": "B2",
-    "category": "общество_социум_B2"
+    "ru": "устойчивость/жизнестойкость",
+    "uz": "barqarorlik/çidamlilik",
+    "level": "C1",
+    "category": "психология"
   },
   {
     "en": "empathy",
     "ru": "эмпатия/сопереживание",
-    "uz": "hamdardlik",
-    "level": "B2",
-    "category": "общество_социум_B2"
+    "uz": "hamdardlik/empatiya",
+    "level": "C1",
+    "category": "психология"
   },
   {
     "en": "well-being",
@@ -8997,8 +8997,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "crucial",
-    "ru": "решающий/критически важный",
-    "uz": "hal qiluvçi",
+    "ru": "важный",
+    "uz": "qiluvçi",
     "level": "B2",
     "category": "прилагательные_B2"
   },
@@ -9047,23 +9047,23 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "feasible",
     "ru": "выполнимый/осуществимый",
-    "uz": "amalga oşirsa böladiğan",
+    "uz": "böladiğan",
     "level": "B2",
     "category": "прилагательные_B2"
   },
   {
     "en": "versatile",
     "ru": "разносторонний/универсальный",
-    "uz": "köp qirrali",
+    "uz": "qirrali",
     "level": "B2",
     "category": "прилагательные_B2"
   },
   {
     "en": "arbitrary",
-    "ru": "произвольный/случайный",
-    "uz": "ixtiyoriy",
-    "level": "B2",
-    "category": "прилагательные_B2"
+    "ru": "произвольный/своевольный",
+    "uz": "ixtiyoriy/özboşimça",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "devil's advocate",
@@ -9137,8 +9137,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "deforestation",
-    "ru": "вырубка лесов",
-    "uz": "örmonlarning qisqarişi",
+    "ru": "лесов",
+    "uz": "qisqarişi",
     "level": "B2",
     "category": "экология_B2"
   },
@@ -9159,7 +9159,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "biodiversity",
     "ru": "биоразнообразие",
-    "uz": "biologik xilma-xillik",
+    "uz": "xilma-xillik",
     "level": "B2",
     "category": "экология_B2"
   },
@@ -9179,14 +9179,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "conservation",
-    "ru": "охрана природы/сохранение",
-    "uz": "tabiatni muhofaza qiliş",
+    "ru": "природы/сохранение",
+    "uz": "qiliş",
     "level": "B2",
     "category": "экология_B2"
   },
   {
     "en": "contamination",
-    "ru": "загрязнение/заражение среды",
+    "ru": "среды",
     "uz": "ifloslaniş",
     "level": "B2",
     "category": "экология_B2"
@@ -9235,29 +9235,29 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "recession",
-    "ru": "экономический спад/рецессия",
-    "uz": "iqtisodiy pasayiş",
+    "ru": "спад/рецессия",
+    "uz": "pasayiş",
     "level": "B2",
     "category": "экономика_рынки_B2"
   },
   {
     "en": "merger",
-    "ru": "слияние компаний",
-    "uz": "kompaniyalarning qöşilişi",
+    "ru": "компаний",
+    "uz": "qöşilişi",
     "level": "B2",
     "category": "экономика_рынки_B2"
   },
   {
     "en": "acquisition",
-    "ru": "поглощение/приобретение бизнеса",
-    "uz": "sotib oliş",
+    "ru": "бизнеса",
+    "uz": "oliş",
     "level": "B2",
     "category": "экономика_рынки_B2"
   },
   {
     "en": "subsidy",
-    "ru": "государственная субсидия",
-    "uz": "davlat subsidiyasi",
+    "ru": "субсидия",
+    "uz": "subsidiyasi",
     "level": "B2",
     "category": "экономика_рынки_B2"
   },
@@ -9277,15 +9277,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "verdict",
-    "ru": "вердикт/приговор суда",
-    "uz": "sud hukmi",
+    "ru": "суда",
+    "uz": "hukmi",
     "level": "B2",
     "category": "право_суд_B2"
   },
   {
     "en": "prosecution",
-    "ru": "сторона обвинения",
-    "uz": "ayblov tomoni",
+    "ru": "обвинения",
+    "uz": "tomoni",
     "level": "B2",
     "category": "право_суд_B2"
   },
@@ -9293,8 +9293,8 @@ window.LINGUA_STARTER_WORDS = [
     "en": "plaintiff",
     "ru": "истец",
     "uz": "da'vogar",
-    "level": "B2",
-    "category": "право_суд_B2"
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "defendant",
@@ -9305,8 +9305,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "litigation",
-    "ru": "судебная тяжба/процесс",
-    "uz": "sud jarayoni",
+    "ru": "тяжба/процесс",
+    "uz": "jarayoni",
     "level": "B2",
     "category": "право_суд_B2"
   },
@@ -9319,10 +9319,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "negligence",
-    "ru": "преступная халатность",
-    "uz": "sovuqqonlik",
-    "level": "B2",
-    "category": "право_суд_B2"
+    "ru": "халатность/неосторожность",
+    "uz": "beparvolik/ehtiyotsizlik",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "legal liability",
@@ -9333,10 +9333,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "jurisdiction",
-    "ru": "юрисдикция/подсудность",
-    "uz": "sud vakolati",
-    "level": "B2",
-    "category": "право_суд_B2"
+    "ru": "подсудность/юрисдикция",
+    "uz": "huquqi",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "breach of contract",
@@ -9431,42 +9431,42 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "consequently",
-    "ru": "как следствие/в результате",
+    "ru": "результате",
     "uz": "oqibatda",
     "level": "B2",
     "category": "дискурсивные_связки_B2"
   },
   {
     "en": "nevertheless",
-    "ru": "тем не менее/несмотря на это",
-    "uz": "şunga qaramay",
+    "ru": "это",
+    "uz": "qaramay",
     "level": "B2",
     "category": "дискурсивные_связки_B2"
   },
   {
     "en": "conversely",
-    "ru": "напротив/в противоположность",
-    "uz": "aksinça",
-    "level": "B2",
-    "category": "дискурсивные_связки_B2"
+    "ru": "наоборот/напротив",
+    "uz": "aksinça/teskarisiga",
+    "level": "C1",
+    "category": "академическое"
   },
   {
     "en": "subsequently",
-    "ru": "впоследствии/в дальнейшем",
+    "ru": "дальнейшем",
     "uz": "keyinçalik",
     "level": "B2",
     "category": "дискурсивные_связки_B2"
   },
   {
     "en": "namely",
-    "ru": "а именно/то есть",
+    "ru": "есть",
     "uz": "xususan",
     "level": "B2",
     "category": "дискурсивные_связки_B2"
   },
   {
     "en": "predominantly",
-    "ru": "преимущественно/в основном",
+    "ru": "основном",
     "uz": "asosan",
     "level": "B2",
     "category": "дискурсивные_связки_B2"
@@ -9487,15 +9487,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "female",
-    "ru": "женский пол/женщина/самка",
-    "uz": "ayol jinsi",
+    "ru": "пол/женщина/самка",
+    "uz": "jinsi",
     "level": "A2",
     "category": "демография_анкета"
   },
   {
     "en": "male",
-    "ru": "мужской пол/мужчина/самец",
-    "uz": "erkak jinsi",
+    "ru": "пол/мужчина/самец",
+    "uz": "jinsi",
     "level": "A2",
     "category": "демография_анкета"
   },
@@ -9508,8 +9508,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sex",
-    "ru": "биологический пол",
-    "uz": "biologik jins",
+    "ru": "пол",
+    "uz": "jins",
     "level": "A2",
     "category": "демография_анкета"
   },
@@ -9522,17 +9522,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "single",
-    "ru": "холост/не замужем",
+    "ru": "замужем",
     "uz": "böydoq",
     "level": "A2",
     "category": "демография_анкета"
   },
   {
     "en": "married",
-    "ru": "женат/замужем",
-    "uz": "oilali",
+    "ru": "замуж",
+    "uz": "qurmoq",
     "level": "A2",
-    "category": "демография_анкета"
+    "category": "отношения"
   },
   {
     "en": "divorced",
@@ -9544,23 +9544,23 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "widow",
     "ru": "вдова",
-    "uz": "beva ayol",
+    "uz": "ayol",
     "level": "B1",
     "category": "демография_анкета"
   },
   {
     "en": "widower",
     "ru": "вдовец",
-    "uz": "beva erkak",
+    "uz": "erkak",
     "level": "B1",
     "category": "демография_анкета"
   },
   {
     "en": "citizenship",
-    "ru": "гражданство / подданство",
+    "ru": "гражданство",
     "uz": "fuqarolik",
-    "level": "A2",
-    "category": "Право и государство"
+    "level": "C1",
+    "category": "право"
   },
   {
     "en": "nationality",
@@ -9571,8 +9571,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "birthplace",
-    "ru": "место рождения",
-    "uz": "tuğilgan joy",
+    "ru": "рождения",
+    "uz": "joy",
     "level": "A2",
     "category": "демография_анкета"
   },
@@ -9599,17 +9599,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "applicant",
-    "ru": "соискатель / кандидат на должность",
-    "uz": "nomzod / da’vogar",
+    "ru": "должность",
+    "uz": "da’vogar",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "signature",
-    "ru": "личная подпись",
+    "ru": "подпись",
     "uz": "imzo",
-    "level": "A1",
-    "category": "Документы и анкеты"
+    "level": "B2",
+    "category": "криптография"
   },
   {
     "en": "identity card",
@@ -9620,14 +9620,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "adult",
-    "ru": "взрослый человек",
-    "uz": "katta yoşdagi odam",
+    "ru": "человек",
+    "uz": "odam",
     "level": "A2",
     "category": "возраст_этапы"
   },
   {
     "en": "teenager",
-    "ru": "подросток (13-19 лет)",
+    "ru": "лет)",
     "uz": "öspirim",
     "level": "A2",
     "category": "возраст_этапы"
@@ -9635,7 +9635,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "adolescent",
     "ru": "подросток/юноша",
-    "uz": "baloğat yoşidagi",
+    "uz": "yoşidagi",
     "level": "B2",
     "category": "возраст_этапы"
   },
@@ -9648,15 +9648,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "elderly",
-    "ru": "пожилой человек",
+    "ru": "человек",
     "uz": "keksa",
     "level": "A2",
     "category": "возраст_этапы"
   },
   {
     "en": "middle-aged",
-    "ru": "средних лет",
-    "uz": "örta yoşli",
+    "ru": "лет",
+    "uz": "yoşli",
     "level": "B1",
     "category": "возраст_этапы"
   },
@@ -9669,15 +9669,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "adulthood",
-    "ru": "взрослая жизнь/зрелость",
-    "uz": "baloğat davri",
+    "ru": "жизнь/зрелость",
+    "uz": "davri",
     "level": "B2",
     "category": "возраст_этапы"
   },
   {
     "en": "retirement",
-    "ru": "выход на пенсию",
-    "uz": "nafaqaga çiqiş",
+    "ru": "пенсию",
+    "uz": "çiqiş",
     "level": "B1",
     "category": "возраст_этапы"
   },
@@ -9746,22 +9746,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "godfather",
-    "ru": "крёстный отец",
-    "uz": "çöqintirgan ota",
+    "ru": "отец",
+    "uz": "ota",
     "level": "B2",
     "category": "семья_статус"
   },
   {
     "en": "godmother",
-    "ru": "крёстная мать",
-    "uz": "çöqintirgan ona",
+    "ru": "мать",
+    "uz": "ona",
     "level": "B2",
     "category": "семья_статус"
   },
   {
     "en": "minor",
     "ru": "несовершеннолетний",
-    "uz": "voyaga yetmagan",
+    "uz": "yetmagan",
     "level": "B2",
     "category": "право_статус"
   },
@@ -9782,7 +9782,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "spouse",
     "ru": "супруг/супруга",
-    "uz": "turmuş örtoği",
+    "uz": "örtoği",
     "level": "B2",
     "category": "семья_статус"
   },
@@ -9798,35 +9798,35 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "молоток",
     "uz": "bolğa",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "nail",
     "ru": "гвоздь",
     "uz": "mix",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "screw",
-    "ru": "шуруп / винт",
-    "uz": "burama mix / vint",
+    "ru": "винт",
+    "uz": "vint",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "screwdriver",
     "ru": "отвёртка",
-    "uz": "otvyortka / buragiç",
+    "uz": "buragiç",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "saw",
-    "ru": "пила / пилить",
-    "uz": "arra / arralamoq",
+    "ru": "пилить",
+    "uz": "arralamoq",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "scissors",
@@ -9837,31 +9837,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "needle",
-    "ru": "иголка / швейная игла",
+    "ru": "игла",
     "uz": "nina",
     "level": "A1",
-    "category": "Шитьё и текстиль"
+    "category": "текстиль"
   },
   {
     "en": "thread",
-    "ru": "нитка / швейная нить",
+    "ru": "нить",
     "uz": "ip",
     "level": "A1",
-    "category": "Шитьё и текстиль"
+    "category": "текстиль"
   },
   {
     "en": "glue",
-    "ru": "клей / клеить",
-    "uz": "yelim / yelimlamoq",
+    "ru": "клеить",
+    "uz": "yelimlamoq",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "tape",
-    "ru": "скотч / клейкая лента",
-    "uz": "yopişqoq lenta",
+    "ru": "изолента",
+    "uz": "izolenta",
     "level": "A2",
-    "category": "Канцелярия"
+    "category": "дом"
   },
   {
     "en": "rope",
@@ -9872,24 +9872,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "ladder",
-    "ru": "стремянка / приставная лестница",
-    "uz": "narvon",
-    "level": "A1",
-    "category": "Ремонт и дом"
+    "ru": "карьеру",
+    "uz": "kötarilmoq",
+    "level": "B2",
+    "category": "работа"
   },
   {
     "en": "pipe",
-    "ru": "труба (водопроводная)",
+    "ru": "(водопроводная)",
     "uz": "quvur",
     "level": "A2",
-    "category": "Сантехника и дом"
+    "category": "дом"
   },
   {
     "en": "wire",
-    "ru": "электрический провод",
+    "ru": "провод",
     "uz": "sim",
     "level": "A2",
-    "category": "Электрика и свет"
+    "category": "свет"
   },
   {
     "en": "light bulb",
@@ -9915,7 +9915,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "rectangle",
     "ru": "прямоугольник",
-    "uz": "töğri törtburçak",
+    "uz": "törtburçak",
     "level": "A2",
     "category": "формы_размеры"
   },
@@ -9956,7 +9956,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "angle",
-    "ru": "угол (геометрический)",
+    "ru": "(геометрический)",
     "uz": "burçak",
     "level": "B1",
     "category": "формы_размеры"
@@ -9970,31 +9970,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "surface",
-    "ru": "поверхность",
-    "uz": "sirt",
-    "level": "B1",
-    "category": "формы_размеры"
+    "ru": "темы",
+    "uz": "kirmaslik",
+    "level": "B2",
+    "category": "исследование"
   },
   {
     "en": "volume",
-    "ru": "объём (вместимость)",
+    "ru": "(вместимость)",
     "uz": "hajm",
     "level": "B1",
     "category": "формы_размеры"
   },
   {
     "en": "edge",
-    "ru": "край / кромка",
-    "uz": "çet / qirra",
+    "ru": "кромка",
+    "uz": "qirra",
     "level": "A1",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "center",
-    "ru": "центр / середина",
-    "uz": "markaz / örta",
+    "ru": "середина",
+    "uz": "örta",
     "level": "A1",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "liquid",
@@ -10005,8 +10005,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "solid",
-    "ru": "твёрдое тело/твёрдый",
-    "uz": "qattiq modda",
+    "ru": "тело/твёрдый",
+    "uz": "modda",
     "level": "B1",
     "category": "свойства_материалы"
   },
@@ -10019,17 +10019,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "rough",
-    "ru": "шероховатый / неровный",
+    "ru": "неровный",
     "uz": "ğadir-budur",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "smooth",
-    "ru": "гладкий / ровный",
+    "ru": "ровный",
     "uz": "silliq",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "sharp",
@@ -10040,7 +10040,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "dull",
-    "ru": "тупой (не острый)",
+    "ru": "острый)",
     "uz": "töntoq",
     "level": "A2",
     "category": "свойства_материалы"
@@ -10050,14 +10050,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "прозрачный",
     "uz": "şaffof",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "fragile",
-    "ru": "хрупкий (груз)",
-    "uz": "nozik / oson sinuvçan",
+    "ru": "(груз)",
+    "uz": "sinuvçan",
     "level": "A2",
-    "category": "Почта и доставка"
+    "category": "доставка"
   },
   {
     "en": "flexible",
@@ -10068,17 +10068,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "elastic",
-    "ru": "упругий / эластичный",
-    "uz": "qayişqoq / elastik",
+    "ru": "эластичный",
+    "uz": "elastik",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "sticky",
     "ru": "липкий",
     "uz": "yopişqoq",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "dense",
@@ -10089,8 +10089,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hollow",
-    "ru": "полый/пустой внутри",
-    "uz": "içi böş",
+    "ru": "внутри",
+    "uz": "böş",
     "level": "B2",
     "category": "свойства_материалы"
   },
@@ -10397,38 +10397,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "clockwise",
-    "ru": "по часовой стрелке",
-    "uz": "soat mili böyiça",
+    "ru": "стрелке",
+    "uz": "böyiça",
     "level": "B1",
     "category": "пространство_направление"
   },
   {
     "en": "counterclockwise",
-    "ru": "против часовой стрелки",
-    "uz": "soat miliga teskari",
+    "ru": "стрелки",
+    "uz": "teskari",
     "level": "B1",
     "category": "пространство_направление"
   },
   {
     "en": "backwards",
-    "ru": "задом наперёд / назад",
-    "uz": "orqaga / teskari",
-    "level": "A2",
-    "category": "Пространство и положение"
+    "ru": "возможное",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "работа"
   },
   {
     "en": "forwards",
     "ru": "вперёд",
-    "uz": "oldinga qarab",
+    "uz": "qarab",
     "level": "B1",
     "category": "пространство_направление"
   },
   {
     "en": "sideways",
-    "ru": "боком / в сторону",
-    "uz": "yonboşga / yon tomonga",
+    "ru": "сторону",
+    "uz": "tomonga",
     "level": "A2",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "beneath",
@@ -10439,15 +10439,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "beyond",
-    "ru": "за пределами/по ту сторону",
+    "ru": "сторону",
     "uz": "narisida",
     "level": "B2",
     "category": "пространство_направление"
   },
   {
     "en": "throughout",
-    "ru": "на протяжении всего/повсюду",
-    "uz": "butun davomida",
+    "ru": "всего/повсюду",
+    "uz": "davomida",
     "level": "B2",
     "category": "пространство_направление"
   },
@@ -10463,7 +10463,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "хирург",
     "uz": "jarroh",
     "level": "B1",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "investigator",
@@ -10502,10 +10502,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "editor",
-    "ru": "редактор издания",
+    "ru": "издания",
     "uz": "muharrir",
     "level": "B1",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "entrepreneur",
@@ -10516,10 +10516,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "supervisor",
-    "ru": "непосредственный начальник / куратор",
-    "uz": "bevosita rahbar / nazoratçi",
+    "ru": "куратор",
+    "uz": "nazoratçi",
     "level": "B1",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "intern",
@@ -10607,10 +10607,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "liver",
-    "ru": "печень (продукт)",
+    "ru": "(продукт)",
     "uz": "jigar",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "lungs",
@@ -10621,7 +10621,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "kidney",
-    "ru": "почка (орган)",
+    "ru": "(орган)",
     "uz": "buyrak",
     "level": "B1",
     "category": "анатомия_тело"
@@ -10656,8 +10656,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "vein",
-    "ru": "вена/кровеносный сосуд",
-    "uz": "qon tomiri",
+    "ru": "сосуд",
+    "uz": "tomiri",
     "level": "B1",
     "category": "анатомия_тело"
   },
@@ -10671,7 +10671,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "spine",
     "ru": "позвоночник",
-    "uz": "umurtqa poğonasi",
+    "uz": "poğonasi",
     "level": "B2",
     "category": "анатомия_тело"
   },
@@ -10685,7 +10685,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "skull",
     "ru": "череп",
-    "uz": "kalla suyagi",
+    "uz": "suyagi",
     "level": "B2",
     "category": "анатомия_тело"
   },
@@ -10698,10 +10698,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "chest",
-    "ru": "грудная клетка/грудь",
-    "uz": "kökrak",
-    "level": "A2",
-    "category": "анатомия_тело"
+    "ru": "тайне",
+    "uz": "saqlamoq",
+    "level": "C1",
+    "category": "общение"
   },
   {
     "en": "forehead",
@@ -10750,19 +10750,19 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "каблук",
     "uz": "poşna",
     "level": "A2",
-    "category": "Обувь и уход"
+    "category": "уход"
   },
   {
     "en": "digestion",
     "ru": "пищеварение",
-    "uz": "hazm qiliş",
+    "uz": "qiliş",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "pulse",
     "ru": "пульс",
-    "uz": "tomir urişi",
+    "uz": "urişi",
     "level": "B1",
     "category": "анатомия_тело"
   },
@@ -10776,7 +10776,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "skyscraper",
     "ru": "небоскрёб",
-    "uz": "osmonöpar bino",
+    "uz": "bino",
     "level": "B1",
     "category": "здания_город"
   },
@@ -10789,14 +10789,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "ceiling",
-    "ru": "потолок",
-    "uz": "şift",
-    "level": "A2",
-    "category": "здания_город"
+    "ru": "злости",
+    "uz": "minmoq",
+    "level": "B2",
+    "category": "эмоции"
   },
   {
     "en": "basement",
-    "ru": "подвал/цокольный этаж",
+    "ru": "этаж",
     "uz": "yertöla",
     "level": "B1",
     "category": "здания_город"
@@ -10824,22 +10824,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "facade",
-    "ru": "фасад здания",
-    "uz": "bino old qismi",
+    "ru": "здания",
+    "uz": "qismi",
     "level": "B2",
     "category": "здания_город"
   },
   {
     "en": "suburb",
     "ru": "пригород",
-    "uz": "şahar atrofi",
+    "uz": "atrofi",
     "level": "B1",
     "category": "здания_город"
   },
   {
     "en": "downtown",
-    "ru": "центр города",
-    "uz": "şahar markazi",
+    "ru": "города",
+    "uz": "markazi",
     "level": "B1",
     "category": "здания_город"
   },
@@ -10852,22 +10852,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "roundabout",
-    "ru": "кольцевая развязка",
-    "uz": "aylanma yöl",
+    "ru": "развязка",
+    "uz": "yöl",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "pedestrian",
     "ru": "пешеход",
     "uz": "piyoda",
     "level": "A1",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "alley",
     "ru": "переулок/аллея",
-    "uz": "tor köça",
+    "uz": "köça",
     "level": "B1",
     "category": "здания_город"
   },
@@ -10894,17 +10894,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "harbor",
-    "ru": "морской порт/гавань",
+    "ru": "порт/гавань",
     "uz": "bandargoh",
     "level": "B1",
     "category": "здания_город"
   },
   {
     "en": "dormitory",
-    "ru": "студенческое общежитие",
-    "uz": "talabalar yotoqxonasi",
+    "ru": "общежитие",
+    "uz": "yotoqxonasi",
     "level": "A2",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "stadium",
@@ -10923,7 +10923,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "predator",
     "ru": "хищник",
-    "uz": "yirtqiç hayvon",
+    "uz": "hayvon",
     "level": "B1",
     "category": "природа_биология"
   },
@@ -10944,7 +10944,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "reptile",
     "ru": "пресмыкающееся/рептилия",
-    "uz": "sudralib yuruvçi",
+    "uz": "yuruvçi",
     "level": "B2",
     "category": "природа_биология"
   },
@@ -10957,28 +10957,28 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "species",
-    "ru": "биологический вид",
-    "uz": "tur",
+    "ru": "растений",
+    "uz": "turlar",
     "level": "B2",
-    "category": "природа_биология"
+    "category": "общество"
   },
   {
     "en": "bark",
-    "ru": "лаять / лай",
+    "ru": "лай",
     "uz": "vovullamoq",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "trunk",
-    "ru": "багажник автомобиля",
+    "ru": "автомобиля",
     "uz": "yukxona",
     "level": "A1",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "petal",
-    "ru": "лепесток цветка",
+    "ru": "цветка",
     "uz": "gulbarg",
     "level": "B1",
     "category": "природа_биология"
@@ -11002,53 +11002,53 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "перо",
     "uz": "pat",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "fur",
-    "ru": "мех / шерсть животного",
-    "uz": "möyna / jun",
+    "ru": "животного",
+    "uz": "jun",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "tail",
     "ru": "хвост",
     "uz": "dum",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "claw",
     "ru": "коготь",
     "uz": "tirnoq",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "beak",
     "ru": "клюв",
     "uz": "tumşuq",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "horn",
-    "ru": "рог (животного)",
+    "ru": "(животного)",
     "uz": "şox",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "wing",
     "ru": "крыло",
     "uz": "qanot",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "nest",
-    "ru": "гнездо птицы",
+    "ru": "птицы",
     "uz": "uya",
     "level": "A2",
     "category": "природа_биология"
@@ -11056,7 +11056,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "hive",
     "ru": "улей",
-    "uz": "asalari uyasi",
+    "uz": "uyasi",
     "level": "B1",
     "category": "природа_биология"
   },
@@ -11065,11 +11065,11 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "засуха",
     "uz": "qurğoqçilik",
     "level": "B1",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "famine",
-    "ru": "голод (массовое бедствие)",
+    "ru": "бедствие)",
     "uz": "oçarçilik",
     "level": "B2",
     "category": "природа_биология"
@@ -11084,7 +11084,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "peninsula",
     "ru": "полуостров",
-    "uz": "yarim orol",
+    "uz": "orol",
     "level": "B1",
     "category": "природа_биология"
   },
@@ -11111,45 +11111,45 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "testimony",
-    "ru": "свидетельские показания",
-    "uz": "guvohlik körsatmasi",
+    "ru": "показания",
+    "uz": "körsatmasi",
     "level": "B2",
     "category": "право_закон"
   },
   {
     "en": "amnesty",
-    "ru": "амнистия",
-    "uz": "amnistiya",
-    "level": "B2",
-    "category": "право_закон"
+    "ru": "амнистия/помилование",
+    "uz": "etiş",
+    "level": "C1",
+    "category": "право"
   },
   {
     "en": "bail",
-    "ru": "денежный залог (в суде)",
-    "uz": "garov puli",
+    "ru": "суде)",
+    "uz": "puli",
     "level": "B1",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "attorney",
-    "ru": "адвокат/поверенный",
-    "uz": "himoyaçi advokat",
+    "ru": "доверенность",
+    "uz": "işonçnoma",
     "level": "B1",
-    "category": "право_закон"
+    "category": "анкеты"
   },
   {
     "en": "lawsuit",
-    "ru": "судебный иск",
-    "uz": "da'vo arizasi",
+    "ru": "иск",
+    "uz": "arizasi",
     "level": "B2",
     "category": "право_закон"
   },
   {
     "en": "guilt",
-    "ru": "вина / чувство вины",
+    "ru": "вины",
     "uz": "aybdorlik",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "innocence",
@@ -11160,17 +11160,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "custody",
-    "ru": "содержание под стражей",
-    "uz": "hibsda saqlaş",
-    "level": "B2",
-    "category": "право_закон"
+    "ru": "стражей/опека",
+    "uz": "saqlaş/vasiylik",
+    "level": "C1",
+    "category": "право"
   },
   {
     "en": "interrogation",
     "ru": "допрос",
-    "uz": "söroq / söroq qiliş",
-    "level": "B1",
-    "category": "Право и государство"
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "право"
   },
   {
     "en": "bribery",
@@ -11184,28 +11184,28 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "коррупция",
     "uz": "korrupsiya",
     "level": "B1",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "fraud",
-    "ru": "мошенничество / афера",
+    "ru": "афера",
     "uz": "firibgarlik",
     "level": "B1",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "theft",
-    "ru": "кража / хищение",
+    "ru": "хищение",
     "uz": "öğirlik",
     "level": "A2",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "robbery",
-    "ru": "грабёж / разбойное нападение",
-    "uz": "talonçilik / bosqinçilik",
+    "ru": "нападение",
+    "uz": "bosqinçilik",
     "level": "B1",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "smuggling",
@@ -11216,17 +11216,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "treaty",
-    "ru": "международный договор",
-    "uz": "xalqaro şartnoma",
-    "level": "B2",
-    "category": "право_закон"
+    "ru": "договор",
+    "uz": "şartnoma",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "constitution",
-    "ru": "конституция государства",
+    "ru": "государства",
     "uz": "konstitutsiya",
     "level": "A2",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "human rights",
@@ -11244,31 +11244,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "compensation",
-    "ru": "компенсация ущерба",
-    "uz": "tovon puli",
+    "ru": "компенсация/вознаграждение",
+    "uz": "tovon/kompensatsiya",
     "level": "B2",
-    "category": "право_закон"
+    "category": "кадры"
   },
   {
     "en": "pardon",
-    "ru": "помилование / амнистия",
-    "uz": "afv etiş / amnistiya",
+    "ru": "амнистия",
+    "uz": "amnistiya",
     "level": "B1",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "tournament",
-    "ru": "турнир / соревнование",
-    "uz": "musobaqa / turnir",
+    "ru": "соревнование",
+    "uz": "turnir",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "championship",
-    "ru": "чемпионат / первенство",
+    "ru": "первенство",
     "uz": "çempionat",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "coach",
@@ -11279,10 +11279,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "referee",
-    "ru": "спортивный судья / арбитр",
+    "ru": "арбитр",
     "uz": "hakam",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "opponent",
@@ -11293,36 +11293,36 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "victory",
-    "ru": "победа / выигрыш",
+    "ru": "выборах",
     "uz": "ğalaba",
-    "level": "A2",
-    "category": "Спорт и досуг"
+    "level": "C1",
+    "category": "выборы"
   },
   {
     "en": "defeat",
-    "ru": "поражение / проигрыш",
+    "ru": "проигрыш",
     "uz": "mağlubiyat",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "draw",
-    "ru": "ничья (в игре / матче)",
+    "ru": "матче)",
     "uz": "durang",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "equipment",
     "ru": "экипировка/снаряжение",
-    "uz": "sport anjomlari",
+    "uz": "anjomlari",
     "level": "B1",
     "category": "спорт_активность"
   },
   {
     "en": "helmet",
-    "ru": "защитный шлем",
-    "uz": "himoya şlemi",
+    "ru": "шлем",
+    "uz": "şlemi",
     "level": "A2",
     "category": "спорт_активность"
   },
@@ -11371,7 +11371,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "warm-up",
     "ru": "разминка",
-    "uz": "qizdiriş maşqlari",
+    "uz": "maşqlari",
     "level": "B1",
     "category": "спорт_активность"
   },
@@ -11391,31 +11391,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "gym",
-    "ru": "тренажёрный зал",
-    "uz": "sport zali",
+    "ru": "зал",
+    "uz": "zali",
     "level": "A2",
     "category": "спорт_активность"
   },
   {
     "en": "hiking",
-    "ru": "пеший поход / туризм",
-    "uz": "piyoda sayohat / yuriş",
+    "ru": "туризм",
+    "uz": "yuriş",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "climbing",
     "ru": "скалолазание/альпинизм",
-    "uz": "toqqa çiqiş",
+    "uz": "çiqiş",
     "level": "B1",
     "category": "спорт_активность"
   },
   {
     "en": "tent",
-    "ru": "туристическая палатка",
+    "ru": "палатка",
     "uz": "çodir",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "sleeping bag",
@@ -11426,10 +11426,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "campfire",
-    "ru": "лагерный костёр",
+    "ru": "костёр",
     "uz": "gulxan",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "compass",
@@ -11440,17 +11440,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stubborn",
-    "ru": "упрямый / несговорчивый",
+    "ru": "несговорчивый",
     "uz": "öjar",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "generous",
-    "ru": "щедрый / великодушный",
+    "ru": "великодушный",
     "uz": "saxiy",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "selfish",
@@ -11471,28 +11471,28 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "скромный",
     "uz": "kamtar",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "arrogant",
-    "ru": "высокомерный / надменный",
-    "uz": "kibrli / dimoğdor",
+    "ru": "надменный",
+    "uz": "dimoğdor",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "greedy",
-    "ru": "жадный / скупой",
-    "uz": "oçköz / xasis",
+    "ru": "скупой",
+    "uz": "xasis",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "ambitious",
-    "ru": "амбициозный / целеустремлённый",
-    "uz": "şijoatli / intiluvçan",
+    "ru": "целеустремлённый",
+    "uz": "intiluvçan",
     "level": "B1",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "jealous",
@@ -11503,38 +11503,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "optimistic",
-    "ru": "оптимистичный / жизнеутверждающий",
-    "uz": "optimistik / nekbin",
+    "ru": "жизнеутверждающий",
+    "uz": "nekbin",
     "level": "B1",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "pessimistic",
     "ru": "пессимистичный",
-    "uz": "pessimistik / tuşkun",
+    "uz": "tuşkun",
     "level": "B1",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "curious",
-    "ru": "любопытный / любознательный",
+    "ru": "любознательный",
     "uz": "qiziquvçan",
     "level": "A1",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "cautious",
-    "ru": "осторожный / осмотрительный",
+    "ru": "осмотрительный",
     "uz": "ehtiyotkor",
     "level": "B1",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "decisive",
     "ru": "решительный",
     "uz": "qat’iyatli",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "hesitant",
@@ -11545,17 +11545,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sincere",
-    "ru": "искренний / чистосердечный",
+    "ru": "чистосердечный",
     "uz": "samimiy",
     "level": "B1",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "hypocritical",
-    "ru": "лицемерный / двуличный",
+    "ru": "двуличный",
     "uz": "ikkiyuzlamaçi",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "hostile",
@@ -11587,10 +11587,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "naive",
-    "ru": "наивный / простодушный",
-    "uz": "soddadil / göl",
+    "ru": "простодушный",
+    "uz": "göl",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "mature",
@@ -11602,7 +11602,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "reckless",
     "ru": "безрассудный/опрометчивый",
-    "uz": "öylamasdan iş qiluvçi",
+    "uz": "qiluvçi",
     "level": "B2",
     "category": "характер_личность"
   },
@@ -11622,8 +11622,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "appliance",
-    "ru": "бытовая техника",
-    "uz": "maişiy texnika",
+    "ru": "техника",
+    "uz": "texnika",
     "level": "B1",
     "category": "быт_дом"
   },
@@ -11650,28 +11650,28 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "dishwasher",
-    "ru": "посудомоечная машина",
-    "uz": "idiş yuviş maşinasi",
+    "ru": "машина",
+    "uz": "maşinasi",
     "level": "A2",
     "category": "быт_дом"
   },
   {
     "en": "detergent",
-    "ru": "моющее средство / стиральный порошок",
-    "uz": "yuviş vositasi",
+    "ru": "порошок",
+    "uz": "vositasi",
     "level": "A2",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "bleach",
     "ru": "отбеливатель",
     "uz": "oqartirğiç",
     "level": "B1",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "stain",
-    "ru": "пятно (грязи/жира)",
+    "ru": "(грязи/жира)",
     "uz": "doğ",
     "level": "B1",
     "category": "быт_дом"
@@ -11699,17 +11699,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "clogged",
-    "ru": "засорённый (о трубе)",
-    "uz": "tiqilib qolgan",
+    "ru": "трубе)",
+    "uz": "qolgan",
     "level": "B1",
     "category": "быт_дом"
   },
   {
     "en": "leak",
-    "ru": "утечка / протекать",
-    "uz": "sizib çiqiş",
+    "ru": "газа",
+    "uz": "çiqişi",
     "level": "A2",
-    "category": "Сантехника и дом"
+    "category": "ЧС"
   },
   {
     "en": "to assemble",
@@ -11748,7 +11748,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "plot",
-    "ru": "сюжет (произведения)",
+    "ru": "(произведения)",
     "uz": "syujet",
     "level": "B2",
     "category": "искусство_кино_B2"
@@ -11762,10 +11762,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "review",
-    "ru": "рецензия/критический отзыв",
-    "uz": "taqriz",
-    "level": "B2",
-    "category": "искусство_кино_B2"
+    "ru": "надзор",
+    "uz": "nazorati",
+    "level": "C1",
+    "category": "суд"
   },
   {
     "en": "sculpture",
@@ -11776,22 +11776,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "canvas",
-    "ru": "холст/живописное полотно",
+    "ru": "полотно",
     "uz": "polotno",
     "level": "B2",
     "category": "искусство_кино_B2"
   },
   {
     "en": "protagonist",
-    "ru": "главный герой/протагонист",
-    "uz": "boş qahramon",
+    "ru": "герой/протагонист",
+    "uz": "qahramon",
     "level": "B2",
     "category": "искусство_кино_B2"
   },
   {
     "en": "antagonist",
-    "ru": "антагонист/отрицательный персонаж",
-    "uz": "salbiy qahramon",
+    "ru": "персонаж",
+    "uz": "qahramon",
     "level": "B2",
     "category": "искусство_кино_B2"
   },
@@ -11812,14 +11812,14 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "aesthetic",
     "ru": "эстетический",
-    "uz": "estetik",
-    "level": "B2",
-    "category": "искусство_кино_B2"
+    "uz": "oid",
+    "level": "C1",
+    "category": "эстетика"
   },
   {
     "en": "heritage",
-    "ru": "культурное наследие",
-    "uz": "madaniy meros",
+    "ru": "наследие",
+    "uz": "meros",
     "level": "B2",
     "category": "искусство_кино_B2"
   },
@@ -11853,7 +11853,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "climax",
-    "ru": "кульминация (сюжета)",
+    "ru": "(сюжета)",
     "uz": "kulminatsiya",
     "level": "B2",
     "category": "искусство_кино_B2"
@@ -11861,9 +11861,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "metaphor",
     "ru": "метафора",
-    "uz": "istiora",
-    "level": "B2",
-    "category": "искусство_кино_B2"
+    "uz": "istiora/metafora",
+    "level": "C1",
+    "category": "риторика"
   },
   {
     "en": "rehearsal",
@@ -11874,14 +11874,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "premiere",
-    "ru": "премьера/первый показ",
+    "ru": "показ",
     "uz": "premyera",
     "level": "B2",
     "category": "искусство_кино_B2"
   },
   {
     "en": "specimen",
-    "ru": "научный образец/проба",
+    "ru": "образец/проба",
     "uz": "namuna",
     "level": "B2",
     "category": "наука_исследования_B2"
@@ -11895,17 +11895,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "gravity",
-    "ru": "гравитация/сила тяжести",
-    "uz": "tortiş kuçi",
+    "ru": "тяжести",
+    "uz": "kuçi",
     "level": "B2",
     "category": "наука_исследования_B2"
   },
   {
     "en": "compound",
-    "ru": "химическое соединение",
-    "uz": "kimyoviy birikma",
-    "level": "B2",
-    "category": "наука_исследования_B2"
+    "ru": "соединение",
+    "uz": "birikma",
+    "level": "C1",
+    "category": "химия"
   },
   {
     "en": "atom",
@@ -11924,77 +11924,77 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "radiation",
     "ru": "радиация/излучение",
-    "uz": "radiatsiya",
-    "level": "B2",
-    "category": "наука_исследования_B2"
+    "uz": "radiatsiya/nurlaniş",
+    "level": "C1",
+    "category": "физика"
   },
   {
     "en": "empirical",
     "ru": "эмпирический/опытный",
-    "uz": "empirik",
-    "level": "B2",
-    "category": "наука_исследования_B2"
+    "uz": "tajribaviy/empirik",
+    "level": "C1",
+    "category": "методология"
   },
   {
     "en": "observation",
-    "ru": "научное наблюдение",
+    "ru": "наблюдение",
     "uz": "kuzatuv",
     "level": "B2",
     "category": "наука_исследования_B2"
   },
   {
     "en": "variable",
-    "ru": "переменная величина",
-    "uz": "özgaruvçi miqdor",
+    "ru": "переменная",
+    "uz": "özgaruvçi",
     "level": "B2",
-    "category": "наука_исследования_B2"
+    "category": "программирование"
   },
   {
     "en": "synthesis",
-    "ru": "синтез/обобщение",
-    "uz": "sintez",
-    "level": "B2",
-    "category": "наука_исследования_B2"
+    "ru": "частей",
+    "uz": "sintez/birlaştiriş",
+    "level": "C1",
+    "category": "методология"
   },
   {
     "en": "catalyst",
-    "ru": "катализатор/ускоритель",
-    "uz": "katalizator",
-    "level": "B2",
-    "category": "наука_исследования_B2"
+    "ru": "катализатор/стимул",
+    "uz": "omil",
+    "level": "C1",
+    "category": "наука"
   },
   {
     "en": "breakthrough",
-    "ru": "научный прорыв",
-    "uz": "ilmiy yutuq",
+    "ru": "прорыв",
+    "uz": "yutuq",
     "level": "B2",
     "category": "наука_исследования_B2"
   },
   {
     "en": "patent",
-    "ru": "патент на изобретение",
+    "ru": "патент",
     "uz": "patent",
     "level": "B2",
-    "category": "наука_исследования_B2"
+    "category": "юриспруденция"
   },
   {
     "en": "simulation",
-    "ru": "компьютерное моделирование",
+    "ru": "моделирование",
     "uz": "simulyatsiya",
     "level": "B2",
     "category": "наука_исследования_B2"
   },
   {
     "en": "velocity",
-    "ru": "скорость (векторная)",
+    "ru": "скорость",
     "uz": "tezlik",
-    "level": "B2",
-    "category": "наука_исследования_B2"
+    "level": "C1",
+    "category": "механика"
   },
   {
     "en": "friction",
-    "ru": "сила трения",
-    "uz": "işqalaniş kuçi",
+    "ru": "трения",
+    "uz": "kuçi",
     "level": "B2",
     "category": "наука_исследования_B2"
   },
@@ -12007,64 +12007,64 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "paradigm",
-    "ru": "парадигма/система взглядов",
-    "uz": "paradigma",
+    "ru": "парадигма/модель",
+    "uz": "paradigma/namuna",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "наука"
   },
   {
     "en": "discrepancy",
-    "ru": "несоответствие/расхождение в данных",
+    "ru": "данных",
     "uz": "tafovut",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
   {
     "en": "rhetoric",
-    "ru": "риторика/красноречие",
-    "uz": "ritorika",
+    "ru": "искусство",
+    "uz": "san'ati/ritorika",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "риторика"
   },
   {
     "en": "intrinsic",
-    "ru": "внутренний/неотъемлемо присущий",
-    "uz": "içki xususiyat",
+    "ru": "присущий",
+    "uz": "xususiyat",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
   {
     "en": "extrinsic",
     "ru": "внешний/привходящий",
-    "uz": "taşqi omil",
+    "uz": "omil",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
   {
     "en": "imminent",
-    "ru": "неминуемо надвигающийся",
-    "uz": "muqarrar yaqinlaşgan",
+    "ru": "надвигающийся",
+    "uz": "yaqinlaşgan",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
   {
     "en": "detrimental",
     "ru": "пагубный/губительный",
-    "uz": "halokatli darajada zararli",
+    "uz": "zararli",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
   {
     "en": "volatile",
-    "ru": "изменчивый/крайне нестабильный",
+    "ru": "нестабильный",
     "uz": "beqaror",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
   {
     "en": "obsolete",
-    "ru": "устаревший/вышедший из обихода",
-    "uz": "eskirib qolgan",
+    "ru": "обихода",
+    "uz": "qolgan",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
@@ -12077,43 +12077,43 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hegemony",
-    "ru": "гегемония/господство",
-    "uz": "gegemoniya",
+    "ru": "господство",
+    "uz": "gegemoniya/hukmronlik",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "дипломатия"
   },
   {
     "en": "dichotomy",
-    "ru": "дихотомия/разделение надвое",
-    "uz": "dixotomiya",
+    "ru": "дихотомия/разделение",
+    "uz": "böliniş",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "философия"
   },
   {
     "en": "nuance",
-    "ru": "нюанс/тончайшее различие",
-    "uz": "nozik farq",
+    "ru": "различие",
+    "uz": "farq/jilo",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "лингвистика"
   },
   {
     "en": "pragmatism",
     "ru": "прагматизм/практицизм",
-    "uz": "pragmatizm",
+    "uz": "tayanuvçilik",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "философия"
   },
   {
     "en": "dogmatic",
-    "ru": "догматичный/закостенелый",
-    "uz": "aqidaparast",
+    "ru": "догматический/безапелляционный",
+    "uz": "qolipdagi/munozarasiz",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "философия"
   },
   {
     "en": "plausible",
     "ru": "правдоподобный/вероятный",
-    "uz": "haqiqatga yaqin",
+    "uz": "yaqin",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
@@ -12127,44 +12127,44 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "eloquent",
     "ru": "красноречивый/выразительный",
-    "uz": "ta'sirçan notiq",
+    "uz": "ega/fasohatli",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "академическое"
   },
   {
     "en": "anomaly",
-    "ru": "аномалия/отклонение от нормы",
-    "uz": "anomaliya",
+    "ru": "аномалия",
+    "uz": "çiqiş",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "наука"
   },
   {
     "en": "caveat",
-    "ru": "предостережение/существенная оговорка",
-    "uz": "muhim ogohlantiriş",
+    "ru": "оговорка/предостережение",
+    "uz": "ogohlantiriş/eslatma",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "риторика"
   },
   {
     "en": "epitome",
-    "ru": "воплощение/квинтэссенция",
-    "uz": "timsol",
+    "ru": "воплощение/олицетворение",
+    "uz": "timsol/xulosa",
     "level": "C1",
-    "category": "академический_дискурс_C1"
+    "category": "академическое"
   },
   {
     "en": "zenith",
-    "ru": "зенит/высшая точка расцвета",
+    "ru": "расцвета",
     "uz": "çöqqi",
     "level": "C1",
     "category": "академический_дискурс_C1"
   },
   {
     "en": "nadir",
-    "ru": "глубочайший упадок/низшая точка",
-    "uz": "eng quyi nuqta",
-    "level": "C1",
-    "category": "академический_дискурс_C1"
+    "ru": "точка",
+    "uz": "nuqta/tanazzul",
+    "level": "C2",
+    "category": "наука"
   },
   {
     "en": "to scrutinize",
@@ -12260,14 +12260,14 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "boy",
     "ru": "мальчик",
-    "uz": "öğil bola",
+    "uz": "bola",
     "level": "A1",
     "category": "люди_базовое"
   },
   {
     "en": "girl",
     "ru": "девочка",
-    "uz": "qiz bola",
+    "uz": "bola",
     "level": "A1",
     "category": "люди_базовое"
   },
@@ -12294,24 +12294,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "human",
-    "ru": "человек (как вид)",
+    "ru": "вид)",
     "uz": "odam",
     "level": "A1",
     "category": "люди_базовое"
   },
   {
     "en": "box",
-    "ru": "коробка/ящик",
-    "uz": "quti",
-    "level": "A1",
-    "category": "предметы_базовое"
+    "ru": "нестандартно/творчески",
+    "uz": "yondaşmoq",
+    "level": "B2",
+    "category": "мышление"
   },
   {
     "en": "paper",
-    "ru": "бумага",
-    "uz": "qoğoz",
-    "level": "A1",
-    "category": "предметы_базовое"
+    "ru": "доклад",
+    "uz": "hisoboti",
+    "level": "C1",
+    "category": "управление"
   },
   {
     "en": "newspaper",
@@ -12332,14 +12332,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "монета",
     "uz": "tanga",
     "level": "A1",
-    "category": "Торговля и деньги"
+    "category": "деньги"
   },
   {
     "en": "banknote",
-    "ru": "банкнота / купюра",
-    "uz": "banknota / qoğoz pul",
+    "ru": "купюра",
+    "uz": "pul",
     "level": "A2",
-    "category": "Торговля и деньги"
+    "category": "деньги"
   },
   {
     "en": "trash bin",
@@ -12350,10 +12350,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bowl",
-    "ru": "глубокая миска/чаша",
-    "uz": "kosa",
+    "ru": "унитаз",
+    "uz": "unitaz",
     "level": "A1",
-    "category": "предметы_базовое"
+    "category": "дом"
   },
   {
     "en": "mug",
@@ -12365,9 +12365,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "mouse",
     "ru": "мышь",
-    "uz": "siçqon",
+    "uz": "siçqonçasi",
     "level": "A1",
-    "category": "животные_базовое"
+    "category": "IT"
   },
   {
     "en": "rat",
@@ -12465,28 +12465,28 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "паук",
     "uz": "örgimçak",
     "level": "A1",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "fly",
     "ru": "муха",
     "uz": "paşşa",
     "level": "A1",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "bee",
     "ru": "пчела",
     "uz": "asalari",
     "level": "A1",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "ant",
     "ru": "муравей",
     "uz": "çumoli",
     "level": "A1",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "lip",
@@ -12497,38 +12497,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tongue",
-    "ru": "язык (орган)",
+    "ru": "(орган)",
     "uz": "til",
     "level": "A1",
     "category": "тело_базовое"
   },
   {
     "en": "throat",
-    "ru": "горло",
-    "uz": "tomoq",
-    "level": "A1",
-    "category": "тело_базовое"
+    "ru": "горле",
+    "uz": "oğriği",
+    "level": "A2",
+    "category": "здоровье_A2"
   },
   {
     "en": "belly",
-    "ru": "живот (разговорное)",
+    "ru": "(разговорное)",
     "uz": "qorin",
     "level": "A1",
     "category": "тело_базовое"
   },
   {
     "en": "toe",
-    "ru": "палец ноги",
-    "uz": "oyoq barmoği",
+    "ru": "ноги",
+    "uz": "barmoği",
     "level": "A1",
     "category": "тело_базовое"
   },
   {
     "en": "tear",
-    "ru": "рвать / разрывать (бумагу или ткань)",
+    "ru": "ткань)",
     "uz": "yirtmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "to make",
@@ -12680,7 +12680,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "loud",
     "ru": "громкий",
-    "uz": "baland ovozli",
+    "uz": "ovozli",
     "level": "A1",
     "category": "прилагательные_базовое"
   },
@@ -12700,8 +12700,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "same",
-    "ru": "одинаковый/такой же",
-    "uz": "bir xil",
+    "ru": "же",
+    "uz": "xil",
     "level": "A1",
     "category": "прилагательные_базовое"
   },
@@ -12714,14 +12714,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "afternoon",
-    "ru": "день (время после полудня)",
-    "uz": "peşin payti",
+    "ru": "полудня)",
+    "uz": "payti",
     "level": "A1",
     "category": "время_базовое"
   },
   {
     "en": "season",
-    "ru": "время года/сезон",
+    "ru": "года/сезон",
     "uz": "fasl",
     "level": "A1",
     "category": "время_базовое"
@@ -12743,14 +12743,14 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "nothing",
     "ru": "ничего",
-    "uz": "heç narsa",
+    "uz": "narsa",
     "level": "A1",
     "category": "местоимения_базовое"
   },
   {
     "en": "everything",
     "ru": "всё",
-    "uz": "hamma narsa",
+    "uz": "narsa",
     "level": "A1",
     "category": "местоимения_базовое"
   },
@@ -12764,7 +12764,7 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "nobody",
     "ru": "никто",
-    "uz": "heç kim",
+    "uz": "kim",
     "level": "A1",
     "category": "местоимения_базовое"
   },
@@ -12785,51 +12785,51 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "nowhere",
     "ru": "нигде/никуда",
-    "uz": "heç qayerda",
+    "uz": "qayerda",
     "level": "A1",
     "category": "местоимения_базовое"
   },
   {
     "en": "everywhere",
     "ru": "везде/повсюду",
-    "uz": "hamma joyda",
+    "uz": "joyda",
     "level": "A1",
     "category": "местоимения_базовое"
   },
   {
     "en": "each",
-    "ru": "каждый (по отдельности)",
-    "uz": "har bir",
+    "ru": "отдельности)",
+    "uz": "bir",
     "level": "A1",
     "category": "местоимения_базовое"
   },
   {
     "en": "both",
-    "ru": "оба/и тот и другой",
+    "ru": "другой",
     "uz": "ikkala",
     "level": "A1",
     "category": "местоимения_базовое"
   },
   {
     "en": "up",
-    "ru": "вверх/наверх",
-    "uz": "yuqoriga",
-    "level": "A1",
-    "category": "предлоги_движение"
+    "ru": "месте/завершать",
+    "uz": "taqalmoq/yakunlamoq",
+    "level": "C1",
+    "category": "глаголы"
   },
   {
     "en": "down",
-    "ru": "вниз",
-    "uz": "pastga",
-    "level": "A1",
-    "category": "предлоги_движение"
+    "ru": "вариантов",
+    "uz": "bormoq/kamaytirmoq",
+    "level": "C1",
+    "category": "решений"
   },
   {
     "en": "into",
-    "ru": "внутрь/в",
-    "uz": "içiga",
-    "level": "A1",
-    "category": "предлоги_движение"
+    "ru": "изучать",
+    "uz": "çiqmoq/suriştirmoq",
+    "level": "B2",
+    "category": "исследование"
   },
   {
     "en": "out of",
@@ -12840,73 +12840,73 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "over",
-    "ru": "над/через (по верху)",
-    "uz": "ustidan",
-    "level": "A1",
-    "category": "предлоги_движение"
+    "ru": "момент",
+    "uz": "bermoq",
+    "level": "C1",
+    "category": "деньги"
   },
   {
     "en": "through",
-    "ru": "сквозь/через",
-    "uz": "içidan ötib",
-    "level": "A1",
-    "category": "предлоги_движение"
+    "ru": "планах",
+    "uz": "bölmoq",
+    "level": "B2",
+    "category": "планы"
   },
   {
     "en": "around",
-    "ru": "вокруг/кругом",
-    "uz": "atrofida",
-    "level": "A1",
-    "category": "предлоги_движение"
+    "ru": "мысль/осознать",
+    "uz": "siğdirmoq",
+    "level": "B2",
+    "category": "мышление"
   },
   {
     "en": "across",
-    "ru": "поперёк / через",
-    "uz": "köndalangiga / orqali",
-    "level": "A2",
-    "category": "Пространство и положение"
+    "ru": "наталкиваться/казаться",
+    "uz": "qoldirmoq",
+    "level": "B2",
+    "category": "глаголы"
   },
   {
     "en": "along",
-    "ru": "вдоль / по",
+    "ru": "по",
     "uz": "böylab",
     "level": "A2",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "towards",
-    "ru": "по направлению к/навстречу",
+    "ru": "к/навстречу",
     "uz": "tomon",
     "level": "A1",
     "category": "предлоги_движение"
   },
   {
     "en": "against",
-    "ru": "против/о (стену)",
+    "ru": "(стену)",
     "uz": "qarşi",
     "level": "A2",
     "category": "предлоги_движение"
   },
   {
     "en": "gate",
-    "ru": "ворота / калитка",
-    "uz": "darvoza",
+    "ru": "аэропорту)",
+    "uz": "darvozasi",
     "level": "A1",
-    "category": "Сад и огород"
+    "category": "поездки"
   },
   {
     "en": "fence",
-    "ru": "забор / ограда",
-    "uz": "devor / panjara",
+    "ru": "ограда",
+    "uz": "panjara",
     "level": "A2",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "lock",
-    "ru": "замок (дверной)",
-    "uz": "qulf",
+    "ru": "замок",
+    "uz": "qulflamoq",
     "level": "A1",
-    "category": "дом_детали"
+    "category": "действия_базовое"
   },
   {
     "en": "door handle",
@@ -12917,17 +12917,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "tap",
-    "ru": "кран (водопроводный)",
+    "ru": "(водопроводный)",
     "uz": "jömrak",
     "level": "A1",
     "category": "дом_детали"
   },
   {
     "en": "bell",
-    "ru": "звонок/колокольчик",
-    "uz": "qönğiroq",
-    "level": "A1",
-    "category": "дом_детали"
+    "ru": "знакомым",
+    "uz": "tuşirmoq",
+    "level": "B2",
+    "category": "память"
   },
   {
     "en": "chimney",
@@ -12938,10 +12938,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sheet",
-    "ru": "простыня",
-    "uz": "çoyşab",
-    "level": "A1",
-    "category": "дом_детали"
+    "ru": "сделки",
+    "uz": "bayonnomasi",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "mattress",
@@ -12952,17 +12952,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hanger",
-    "ru": "плечики/вешалка для пальто",
-    "uz": "kiyim ilgagi",
+    "ru": "пальто",
+    "uz": "ilgagi",
     "level": "A1",
     "category": "бытовые_мелочи"
   },
   {
     "en": "plug",
-    "ru": "штепсельная вилка",
-    "uz": "elektr vilkasi",
+    "ru": "вилка",
+    "uz": "vilkasi",
     "level": "A2",
-    "category": "Электрика и свет"
+    "category": "свет"
   },
   {
     "en": "to breathe",
@@ -13092,17 +13092,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "alone",
-    "ru": "один/в одиночестве",
+    "ru": "одиночестве",
     "uz": "yolğiz",
     "level": "A1",
     "category": "состояния_человека"
   },
   {
     "en": "together",
-    "ru": "вместе",
-    "uz": "birga",
-    "level": "A1",
-    "category": "состояния_человека"
+    "ru": "факты",
+    "uz": "umumlaştirmoq",
+    "level": "C1",
+    "category": "мышление"
   },
   {
     "en": "excited",
@@ -13186,21 +13186,21 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "бабочка",
     "uz": "kapalak",
     "level": "A1",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "mosquito",
     "ru": "комар",
     "uz": "çivin",
     "level": "A1",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "worm",
-    "ru": "червяк / дождевой червь",
+    "ru": "червь",
     "uz": "çuvalçang",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "turtle",
@@ -13225,21 +13225,21 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "slice",
-    "ru": "резать ломтиками / ломтик",
-    "uz": "tilimlamoq / tilim",
+    "ru": "ломтик",
+    "uz": "tilim",
     "level": "A1",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "pair",
-    "ru": "пара (обуви/носков)",
+    "ru": "(обуви/носков)",
     "uz": "juft",
     "level": "A1",
     "category": "количество_меры"
   },
   {
     "en": "dozen",
-    "ru": "дюжина (12 штук)",
+    "ru": "штук)",
     "uz": "döjuna",
     "level": "A2",
     "category": "количество_меры"
@@ -13260,14 +13260,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "too",
-    "ru": "слишком (чересчур)",
-    "uz": "haddan ziyod",
+    "ru": "(чересчур)",
+    "uz": "ziyod",
     "level": "A1",
     "category": "количество_меры"
   },
   {
     "en": "almost",
-    "ru": "почти/едва не",
+    "ru": "не",
     "uz": "deyarli",
     "level": "A1",
     "category": "количество_меры"
@@ -13309,22 +13309,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "perhaps",
-    "ru": "возможно/может быть",
+    "ru": "быть",
     "uz": "balki",
     "level": "A2",
     "category": "количество_меры"
   },
   {
     "en": "immediately",
-    "ru": "немедленно / тотчас",
-    "uz": "darhol / darrav",
+    "ru": "тотчас",
+    "uz": "darrav",
     "level": "A2",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "soon",
     "ru": "скоро/вскоре",
-    "uz": "tez orada",
+    "uz": "orada",
     "level": "A1",
     "category": "время_союзы"
   },
@@ -13337,57 +13337,57 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "ago",
-    "ru": "тому назад",
+    "ru": "назад",
     "uz": "avval",
     "level": "A1",
     "category": "время_союзы"
   },
   {
     "en": "while",
-    "ru": "в то время как/пока",
+    "ru": "как/пока",
     "uz": "vaqtida",
     "level": "A2",
     "category": "время_союзы"
   },
   {
     "en": "until",
-    "ru": "до тех пор пока/до",
+    "ru": "пока/до",
     "uz": "gaça",
     "level": "A1",
     "category": "время_союзы"
   },
   {
     "en": "during",
-    "ru": "во время/в течение",
+    "ru": "течение",
     "uz": "davomida",
     "level": "A2",
     "category": "время_союзы"
   },
   {
     "en": "since",
-    "ru": "с тех пор как",
+    "ru": "как",
     "uz": "buyon",
     "level": "A2",
     "category": "время_союзы"
   },
   {
     "en": "though",
-    "ru": "хотя",
-    "uz": "garçi",
-    "level": "A2",
-    "category": "время_союзы"
+    "ru": "даже",
+    "uz": "ham",
+    "level": "B2",
+    "category": "речи"
   },
   {
     "en": "unless",
-    "ru": "если не / пока не",
-    "uz": "agar ... bölmasa",
+    "ru": "не",
+    "uz": "bölmasa",
     "level": "B1",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "whether",
-    "ru": "ли (союз условия)",
-    "uz": "mi yoki yöqmi",
+    "ru": "условия)",
+    "uz": "yöqmi",
     "level": "A2",
     "category": "время_союзы"
   },
@@ -13428,14 +13428,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shade",
-    "ru": "тень (прохладное место)",
+    "ru": "место)",
     "uz": "soya",
     "level": "A1",
     "category": "природа_базовое"
   },
   {
     "en": "shadow",
-    "ru": "тень (силуэт/контур)",
+    "ru": "(силуэт/контур)",
     "uz": "soya",
     "level": "A2",
     "category": "природа_базовое"
@@ -13445,21 +13445,21 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "лужа",
     "uz": "kölmak",
     "level": "A1",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "frost",
-    "ru": "иней / заморозки",
+    "ru": "заморозки",
     "uz": "qirov",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "dew",
     "ru": "роса",
     "uz": "şudring",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "ash",
@@ -13480,33 +13480,33 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "дым",
     "uz": "tutun",
     "level": "A1",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "wave",
-    "ru": "волна (морская)",
+    "ru": "волна",
     "uz": "tölqin",
-    "level": "A1",
-    "category": "природа_базовое"
+    "level": "C1",
+    "category": "сейсмология"
   },
   {
     "en": "shore",
-    "ru": "берег (реки",
+    "ru": "(реки",
     "uz": "озера",
     "level": "МОРЯ)",
-    "category": "qirğoq / sohil"
+    "category": "sohil"
   },
   {
     "en": "toothbrush",
-    "ru": "зубная щётка",
-    "uz": "tiş çötkayi",
+    "ru": "щётка",
+    "uz": "çötkayi",
     "level": "A1",
     "category": "ванная_гигиена"
   },
   {
     "en": "toothpaste",
-    "ru": "зубная паста",
-    "uz": "tiş pastasi",
+    "ru": "паста",
+    "uz": "pastasi",
     "level": "A1",
     "category": "ванная_гигиена"
   },
@@ -13519,17 +13519,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hairbrush",
-    "ru": "щётка для волос",
-    "uz": "soç çötkayi",
+    "ru": "волос",
+    "uz": "çötkayi",
     "level": "A1",
     "category": "ванная_гигиена"
   },
   {
     "en": "razor",
-    "ru": "бритва/станок",
-    "uz": "ustara",
-    "level": "A1",
-    "category": "ванная_гигиена"
+    "ru": "простоты",
+    "uz": "yeçim",
+    "level": "C2",
+    "category": "мышление"
   },
   {
     "en": "shampoo",
@@ -13540,10 +13540,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sponge",
-    "ru": "губка (поролоновая)",
-    "uz": "bulut / gubka",
+    "ru": "(поролоновая)",
+    "uz": "gubka",
     "level": "A1",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "toilet paper",
@@ -13561,38 +13561,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "cream",
-    "ru": "крем (косметический)",
-    "uz": "krem",
+    "ru": "сметана",
+    "uz": "qaymoq",
     "level": "A1",
-    "category": "ванная_гигиена"
+    "category": "бакалея"
   },
   {
     "en": "lid",
-    "ru": "крышка (кастрюли/банки)",
+    "ru": "(кастрюли/банки)",
     "uz": "qopqoq",
     "level": "A1",
     "category": "кухня_посуда"
   },
   {
     "en": "jar",
-    "ru": "стеклянная банка",
-    "uz": "şişa banka",
+    "ru": "банка",
+    "uz": "banka",
     "level": "A1",
     "category": "кухня_посуда"
   },
   {
     "en": "can",
-    "ru": "жестяная консервная банка",
-    "uz": "konserva qutisi",
-    "level": "A1",
-    "category": "кухня_посуда"
+    "ru": "полива",
+    "uz": "suğorğiç",
+    "level": "A2",
+    "category": "огород"
   },
   {
     "en": "tray",
     "ru": "поднос",
     "uz": "patnis",
     "level": "A1",
-    "category": "Посуда и приборы"
+    "category": "приборы"
   },
   {
     "en": "cutting board",
@@ -13603,10 +13603,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "grater",
-    "ru": "тёрка (кухонная)",
+    "ru": "(кухонная)",
     "uz": "qirğiç",
     "level": "A1",
-    "category": "Посуда и приборы"
+    "category": "приборы"
   },
   {
     "en": "pitcher",
@@ -13617,10 +13617,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "straw",
-    "ru": "соломинка/трубочка для питья",
-    "uz": "nayça",
-    "level": "A1",
-    "category": "кухня_посуда"
+    "ru": "чашу",
+    "uz": "tomçi",
+    "level": "B2",
+    "category": "эмоции"
   },
   {
     "en": "toothpick",
@@ -13632,9 +13632,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "corkscrew",
     "ru": "штопор",
-    "uz": "tiqin oçgiç",
+    "uz": "oçgiç",
     "level": "A2",
-    "category": "Посуда и приборы"
+    "category": "приборы"
   },
   {
     "en": "lemon",
@@ -13669,14 +13669,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "горох",
     "uz": "nöxat",
     "level": "A1",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "beans",
-    "ru": "фасоль/бобы",
-    "uz": "loviya",
-    "level": "A1",
-    "category": "еда_базовое"
+    "ru": "секрет",
+    "uz": "qöymoq",
+    "level": "B2",
+    "category": "общение"
   },
   {
     "en": "pasta",
@@ -13690,14 +13690,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "горчица",
     "uz": "gorçitsa",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "mayonnaise",
     "ru": "майонез",
     "uz": "mayonez",
     "level": "A1",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "beefsteak",
@@ -13708,36 +13708,36 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shoelace",
-    "ru": "шнурок для обуви",
-    "uz": "poyabzal boğiçi",
+    "ru": "обуви",
+    "uz": "boğiçi",
     "level": "A1",
-    "category": "Обувь и уход"
+    "category": "уход"
   },
   {
     "en": "sole",
-    "ru": "подошва (обуви)",
-    "uz": "poyabzal tagligi",
+    "ru": "(обуви)",
+    "uz": "tagligi",
     "level": "A2",
-    "category": "Обувь и уход"
+    "category": "уход"
   },
   {
     "en": "hood",
-    "ru": "капот автомобиля",
+    "ru": "автомобиля",
     "uz": "kapot",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "bathrobe",
-    "ru": "халат (банный/домашний)",
+    "ru": "(банный/домашний)",
     "uz": "xalat",
     "level": "A1",
     "category": "одежда_детали"
   },
   {
     "en": "apron",
-    "ru": "кухонный фартук",
-    "uz": "oşxona fartugi",
+    "ru": "фартук",
+    "uz": "fartugi",
     "level": "A1",
     "category": "бытовые_мелочи"
   },
@@ -13757,21 +13757,21 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "buckle",
-    "ru": "пряжка (ремня)",
+    "ru": "(ремня)",
     "uz": "toqa",
     "level": "A2",
     "category": "одежда_детали"
   },
   {
     "en": "purse",
-    "ru": "дамская сумочка/кошелёк",
-    "uz": "ayollar sumkaçasi",
+    "ru": "сумочка/кошелёк",
+    "uz": "sumkaçasi",
     "level": "A1",
     "category": "одежда_детали"
   },
   {
     "en": "doorstep",
-    "ru": "порог (дома)",
+    "ru": "(дома)",
     "uz": "bösağa",
     "level": "A2",
     "category": "дом_детали"
@@ -13779,30 +13779,30 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "windowsill",
     "ru": "подоконник",
-    "uz": "deraza raxi",
+    "uz": "raxi",
     "level": "A2",
     "category": "дом_детали"
   },
   {
     "en": "drain",
-    "ru": "слив / водосток",
-    "uz": "oqova teşigi",
-    "level": "A2",
-    "category": "Сантехника и дом"
+    "ru": "мозгов",
+    "uz": "köçişi",
+    "level": "B2",
+    "category": "кадры"
   },
   {
     "en": "hinge",
-    "ru": "дверная петля",
+    "ru": "петля",
     "uz": "oşiğ-moşiğ",
     "level": "A2",
     "category": "дом_детали"
   },
   {
     "en": "mailbox",
-    "ru": "почтовый ящик",
-    "uz": "poçta qutisi",
+    "ru": "ящик",
+    "uz": "qutisi",
     "level": "A1",
-    "category": "Почта и доставка"
+    "category": "доставка"
   },
   {
     "en": "shed",
@@ -13820,22 +13820,22 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "handrail",
-    "ru": "перила (лестницы)",
-    "uz": "panjara tutqiçi",
+    "ru": "(лестницы)",
+    "uz": "tutqiçi",
     "level": "A2",
     "category": "дом_детали"
   },
   {
     "en": "doormat",
-    "ru": "коврик для ног (у двери)",
-    "uz": "oyoqosti gilamçasi",
+    "ru": "двери)",
+    "uz": "gilamçasi",
     "level": "A1",
     "category": "дом_детали"
   },
   {
     "en": "showerhead",
-    "ru": "лейка душа",
-    "uz": "duş kallagi",
+    "ru": "душа",
+    "uz": "kallagi",
     "level": "A1",
     "category": "дом_детали"
   },
@@ -13848,10 +13848,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stamp",
-    "ru": "печать / штамп",
-    "uz": "muhr / ştamp",
+    "ru": "штамп",
+    "uz": "ştamp",
     "level": "A1",
-    "category": "Документы и анкеты"
+    "category": "анкеты"
   },
   {
     "en": "paperclip",
@@ -13869,14 +13869,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "folder",
-    "ru": "папка",
+    "ru": "файлами",
     "uz": "papka",
     "level": "A1",
-    "category": "Канцелярия"
+    "category": "IT"
   },
   {
     "en": "notepad",
-    "ru": "блокнот/записная книжка",
+    "ru": "книжка",
     "uz": "bloknot",
     "level": "A1",
     "category": "канцелярия"
@@ -14058,7 +14058,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "steep",
-    "ru": "крутой (о подъёме/горе)",
+    "ru": "подъёме/горе)",
     "uz": "tik",
     "level": "A2",
     "category": "свойства_качества"
@@ -14068,7 +14068,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "скользкий",
     "uz": "sirğançoq",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "crooked",
@@ -14096,7 +14096,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "трусливый",
     "uz": "qörqoq",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "silent",
@@ -14107,10 +14107,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shiny",
-    "ru": "блестящий / глянцевый",
+    "ru": "глянцевый",
     "uz": "yaltiroq",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "rusty",
@@ -14121,24 +14121,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "blunt",
-    "ru": "тупой (о ноже/предмете)",
+    "ru": "ноже/предмете)",
     "uz": "ötmas",
     "level": "A2",
     "category": "свойства_качества"
   },
   {
     "en": "rotten",
-    "ru": "тухлый / гнилой",
+    "ru": "гнилой",
     "uz": "çirigan",
     "level": "A2",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "stale",
-    "ru": "чёрствый (о хлебе)",
+    "ru": "хлебе)",
     "uz": "qotgan",
     "level": "A2",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "bakery",
@@ -14170,15 +14170,15 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "barbershop",
-    "ru": "мужская парикмахерская",
+    "ru": "парикмахерская",
     "uz": "sartaroşxona",
     "level": "A1",
     "category": "город_места"
   },
   {
     "en": "playground",
-    "ru": "детская площадка",
-    "uz": "bolalar maydonçasi",
+    "ru": "площадка",
+    "uz": "maydonçasi",
     "level": "A1",
     "category": "город_места"
   },
@@ -14191,31 +14191,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "streetlight",
-    "ru": "уличный фонарь",
-    "uz": "köça çiroği",
+    "ru": "фонарь",
+    "uz": "çiroği",
     "level": "A1",
     "category": "город_места"
   },
   {
     "en": "breeze",
-    "ru": "лёгкий ветерок / бриз",
+    "ru": "бриз",
     "uz": "şabada",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "hail",
-    "ru": "град (осадки)",
+    "ru": "(осадки)",
     "uz": "döl",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "heat",
-    "ru": "жара/зной",
-    "uz": "issiq",
-    "level": "A1",
-    "category": "природа_погода"
+    "ru": "теплота",
+    "uz": "issiqlik",
+    "level": "C1",
+    "category": "термодинамика"
   },
   {
     "en": "mud",
@@ -14226,31 +14226,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "cliff",
-    "ru": "утёс / обрыв / отвесная скала",
-    "uz": "tik qoya",
+    "ru": "скала",
+    "uz": "qoya",
     "level": "B1",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "coast",
-    "ru": "морское побережье",
-    "uz": "dengiz böyi",
+    "ru": "побережье",
+    "uz": "böyi",
     "level": "A2",
     "category": "природа_погода"
   },
   {
     "en": "wheel",
     "ru": "колесо",
-    "uz": "ğildirak",
+    "uz": "rul",
     "level": "A1",
-    "category": "транспорт_детали"
+    "category": "транспорт"
   },
   {
     "en": "tire",
-    "ru": "автомобильная шина / покрышка",
+    "ru": "шины",
     "uz": "şina",
-    "level": "A1",
-    "category": "Город и транспорт"
+    "level": "A2",
+    "category": "транспорт"
   },
   {
     "en": "steering wheel",
@@ -14261,7 +14261,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "brake",
-    "ru": "тормоз (педаль/механизм)",
+    "ru": "(педаль/механизм)",
     "uz": "tormoz",
     "level": "A2",
     "category": "транспорт_детали"
@@ -14275,28 +14275,28 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "seatbelt",
-    "ru": "ремень безопасности",
-    "uz": "xavfsizlik kamari",
+    "ru": "безопасности",
+    "uz": "kamari",
     "level": "A1",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "headlight",
-    "ru": "фара автомобиля",
-    "uz": "fara / old çiroq",
+    "ru": "автомобиля",
+    "uz": "çiroq",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "windshield",
-    "ru": "лобовое стекло",
-    "uz": "old oyna",
+    "ru": "стекло",
+    "uz": "oyna",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "pedal",
-    "ru": "педаль (велосипеда/авто)",
+    "ru": "(велосипеда/авто)",
     "uz": "pedal",
     "level": "A1",
     "category": "транспорт_детали"
@@ -14338,38 +14338,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "balloon",
-    "ru": "воздушный шарик",
-    "uz": "havo şari",
+    "ru": "шарик",
+    "uz": "şari",
     "level": "A1",
     "category": "детство_игры"
   },
   {
     "en": "stroller",
-    "ru": "детская коляска",
-    "uz": "bolalar aravaçasi",
+    "ru": "коляска",
+    "uz": "aravaçasi",
     "level": "A2",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "crib",
-    "ru": "детская кроватка",
-    "uz": "bolalar çarpoyasi / beşik",
+    "ru": "кроватка",
+    "uz": "beşik",
     "level": "A2",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "pacifier",
     "ru": "соска-пустышка",
     "uz": "emizik",
     "level": "A2",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "diaper",
-    "ru": "подгузник / памперс",
-    "uz": "taglik / pampers",
+    "ru": "памперс",
+    "uz": "pampers",
     "level": "A1",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "swing",
@@ -14380,14 +14380,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sandbox",
-    "ru": "песочница",
-    "uz": "qumloq",
-    "level": "A1",
-    "category": "детство_игры"
+    "ru": "среда",
+    "uz": "muhit",
+    "level": "B2",
+    "category": "кибербезопасность"
   },
   {
     "en": "barn",
-    "ru": "сарай/хлев (для скота)",
+    "ru": "скота)",
     "uz": "molxona",
     "level": "A2",
     "category": "дача_ферма"
@@ -14404,14 +14404,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "лопата",
     "uz": "belkurak",
     "level": "A1",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "rake",
     "ru": "грабли",
     "uz": "xaskaş",
     "level": "A2",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "hay",
@@ -14429,10 +14429,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "wheelbarrow",
-    "ru": "тачка / тележка",
-    "uz": "arava / zambilğaltak",
+    "ru": "тележка",
+    "uz": "zambilğaltak",
     "level": "A2",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "sound",
@@ -14453,35 +14453,35 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "эхо",
     "uz": "aks-sado",
     "level": "A2",
-    "category": "Звуки и физика"
+    "category": "физика"
   },
   {
     "en": "whistle",
-    "ru": "свист / свистеть",
-    "uz": "huştak çalmoq",
+    "ru": "свистеть",
+    "uz": "çalmoq",
     "level": "A1",
-    "category": "Звуки и физика"
+    "category": "физика"
   },
   {
     "en": "bang",
-    "ru": "громкий хлопок/стук",
-    "uz": "qarsillagan ovoz",
+    "ru": "хлопок/стук",
+    "uz": "ovoz",
     "level": "A2",
     "category": "звуки_ощущения"
   },
   {
     "en": "rustle",
-    "ru": "шелест / шелестеть",
+    "ru": "шелестеть",
     "uz": "şitirlamoq",
     "level": "A2",
-    "category": "Звуки и физика"
+    "category": "физика"
   },
   {
     "en": "scream",
-    "ru": "пронзительно кричать / визжать",
+    "ru": "визжать",
     "uz": "çinqirmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "applause",
@@ -14492,31 +14492,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bruise",
-    "ru": "синяк / ушиб",
-    "uz": "kökariş / lat yeyiş",
+    "ru": "ушиб",
+    "uz": "yeyiş",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "scar",
-    "ru": "шрам / рубец",
+    "ru": "рубец",
     "uz": "çandiq",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "scratch",
-    "ru": "чесать / царапать",
-    "uz": "qaşlamoq / tirnamoq",
+    "ru": "царапать",
+    "uz": "tirnamoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "sweat",
-    "ru": "потеть / пот",
-    "uz": "terlamoq / ter",
+    "ru": "пот",
+    "uz": "ter",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "to sweat",
@@ -14530,7 +14530,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "веснушки",
     "uz": "sepkillar",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "wrinkle",
@@ -14541,10 +14541,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hiccup",
-    "ru": "икать / икота",
+    "ru": "икота",
     "uz": "hiqiçoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "to hiccup",
@@ -14555,14 +14555,14 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "goosebumps",
-    "ru": "мурашки по коже",
-    "uz": "et jimirlaşi",
+    "ru": "коже",
+    "uz": "jimirlaşi",
     "level": "A2",
     "category": "тело_следы"
   },
   {
     "en": "sack",
-    "ru": "большой мешок/куль",
+    "ru": "мешок/куль",
     "uz": "qop",
     "level": "A2",
     "category": "упаковка_ёмкости"
@@ -14576,42 +14576,42 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "crate",
-    "ru": "деревянный ящик (для фруктов)",
-    "uz": "yoğoç yaşik",
+    "ru": "фруктов)",
+    "uz": "yaşik",
     "level": "A2",
     "category": "упаковка_ёмкости"
   },
   {
     "en": "carton",
-    "ru": "картонная коробка/пакет (сока)",
-    "uz": "qoğoz quti",
+    "ru": "(сока)",
+    "uz": "quti",
     "level": "A2",
     "category": "упаковка_ёмкости"
   },
   {
     "en": "tube",
-    "ru": "тюбик (пасты/крема)",
+    "ru": "(пасты/крема)",
     "uz": "tyubik",
     "level": "A2",
     "category": "упаковка_ёмкости"
   },
   {
     "en": "wrapper",
-    "ru": "фантик/обёртка (конфеты)",
-    "uz": "qoğoz öraği",
+    "ru": "(конфеты)",
+    "uz": "öraği",
     "level": "A2",
     "category": "упаковка_ёмкости"
   },
   {
     "en": "parcel",
-    "ru": "посылка / бандероль",
-    "uz": "posilka / böğça",
+    "ru": "бандероль",
+    "uz": "böğça",
     "level": "A2",
-    "category": "Почта и доставка"
+    "category": "доставка"
   },
   {
     "en": "tank",
-    "ru": "бак/резервуар для воды",
+    "ru": "воды",
     "uz": "bak",
     "level": "A2",
     "category": "упаковка_ёмкости"
@@ -14712,39 +14712,39 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "хрустящий",
     "uz": "qarsildoq",
     "level": "A2",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "juicy",
     "ru": "сочный",
     "uz": "sersuv",
     "level": "A2",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "fatty",
-    "ru": "жирный (о пище)",
+    "ru": "пище)",
     "uz": "yoğli",
     "level": "A2",
     "category": "еда_качества"
   },
   {
     "en": "bland",
-    "ru": "пресный / безвкусный",
-    "uz": "bemaza / çuçuk",
+    "ru": "безвкусный",
+    "uz": "çuçuk",
     "level": "A2",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "ripe",
-    "ru": "спелый/зрелый (о фрукте)",
+    "ru": "фрукте)",
     "uz": "pişgan",
     "level": "A2",
     "category": "еда_качества"
   },
   {
     "en": "unripe",
-    "ru": "неспелый/зелёный (о плоде)",
+    "ru": "плоде)",
     "uz": "xom",
     "level": "A2",
     "category": "еда_качества"
@@ -14772,36 +14772,36 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "grilled",
-    "ru": "приготовленный на гриле/мангале",
-    "uz": "kabob qilingan",
+    "ru": "гриле/мангале",
+    "uz": "qilingan",
     "level": "A2",
     "category": "еда_качества"
   },
   {
     "en": "flashlight",
-    "ru": "ручной фонарик",
-    "uz": "qöl çiroği",
+    "ru": "фонарик",
+    "uz": "çiroği",
     "level": "A1",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "keyhole",
-    "ru": "замочная скважина",
-    "uz": "kalit teşigi",
+    "ru": "скважина",
+    "uz": "teşigi",
     "level": "A2",
     "category": "бытовые_мелочи"
   },
   {
     "en": "doorknob",
-    "ru": "круглая дверная ручка",
-    "uz": "eşik dastasini",
+    "ru": "ручка",
+    "uz": "dastasini",
     "level": "A2",
     "category": "бытовые_мелочи"
   },
   {
     "en": "matchbox",
-    "ru": "спичечный коробок",
-    "uz": "gugurt qutisi",
+    "ru": "коробок",
+    "uz": "qutisi",
     "level": "A1",
     "category": "бытовые_мелочи"
   },
@@ -14824,21 +14824,21 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "термос",
     "uz": "termos",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "raincoat",
-    "ru": "дождевик / непромокаемый плащ",
-    "uz": "plaşç / yomğirpöş",
+    "ru": "плащ",
+    "uz": "yomğirpöş",
     "level": "A2",
-    "category": "Одежда и аксессуары"
+    "category": "аксессуары"
   },
   {
     "en": "sunglasses",
-    "ru": "солнцезащитные очки",
-    "uz": "quyoşdan saqlovçi közoynak",
+    "ru": "очки",
+    "uz": "közoynak",
     "level": "A1",
-    "category": "Одежда и аксессуары"
+    "category": "аксессуары"
   },
   {
     "en": "safety pin",
@@ -14849,10 +14849,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "thermometer",
-    "ru": "градусник / термометр",
+    "ru": "термометр",
     "uz": "termometr",
     "level": "A1",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "measuring tape",
@@ -14863,29 +14863,29 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shoebox",
-    "ru": "коробка для обуви",
-    "uz": "poyabzal qutisi",
+    "ru": "обуви",
+    "uz": "qutisi",
     "level": "A1",
     "category": "бытовые_мелочи"
   },
   {
     "en": "dustpan",
-    "ru": "совок для мусора",
+    "ru": "мусора",
     "uz": "kurakça",
     "level": "A2",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "mop",
     "ru": "швабра",
     "uz": "şvabra",
     "level": "A2",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "highlighter",
-    "ru": "текстовыделитель / маркер",
-    "uz": "matn ajratgiç",
+    "ru": "маркер",
+    "uz": "ajratgiç",
     "level": "A2",
     "category": "Канцелярия"
   },
@@ -14898,8 +14898,8 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "whiteboard",
-    "ru": "маркерная доска",
-    "uz": "oq doska",
+    "ru": "доска",
+    "uz": "doska",
     "level": "A1",
     "category": "Канцелярия"
   },
@@ -14922,14 +14922,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "лейкопластырь",
     "uz": "plastir",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "ointment",
     "ru": "мазь",
     "uz": "surtma",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "cotton swab",
@@ -14950,49 +14950,49 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "шприц",
     "uz": "şprits",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "drops",
-    "ru": "капли (глазные / ушные)",
+    "ru": "ушные)",
     "uz": "tomçilar",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "capsule",
     "ru": "капсула",
     "uz": "kapsula",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "painkiller",
     "ru": "обезболивающее",
-    "uz": "oğriq qoldiruvçi",
+    "uz": "qoldiruvçi",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "antiseptic",
     "ru": "антисептик",
     "uz": "antiseptik",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "iodine",
     "ru": "йод",
     "uz": "yod",
     "level": "A2",
-    "category": "Медицина и аптека"
+    "category": "аптека"
   },
   {
     "en": "rag",
-    "ru": "тряпка для уборки",
+    "ru": "уборки",
     "uz": "latta",
     "level": "A1",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "fabric softener",
@@ -15010,17 +15010,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "clothesline",
-    "ru": "бельёвая верёвка",
-    "uz": "kir ipi",
+    "ru": "верёвка",
+    "uz": "ipi",
     "level": "A2",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "clothespin",
-    "ru": "бельевая прищепка",
+    "ru": "прищепка",
     "uz": "qisqiç",
     "level": "A2",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "rubber gloves",
@@ -15038,66 +15038,66 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "duster",
-    "ru": "метёлка для пыли",
-    "uz": "çang artgiç",
+    "ru": "пыли",
+    "uz": "artgiç",
     "level": "A2",
-    "category": "Быт и уборка"
+    "category": "уборка"
   },
   {
     "en": "hose",
-    "ru": "шланг для полива",
+    "ru": "полива",
     "uz": "şlang",
     "level": "A2",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "lawnmower",
     "ru": "газонокосилка",
-    "uz": "maysazor örğiç",
+    "uz": "örğiç",
     "level": "B1",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "weed",
     "ru": "сорняк",
-    "uz": "begona öt",
+    "uz": "öt",
     "level": "B1",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "seeds",
     "ru": "семена",
     "uz": "uruğlar",
     "level": "A2",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "flowerbed",
     "ru": "клумба",
     "uz": "gulzor",
     "level": "A2",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "shears",
-    "ru": "садовые ножницы / секатор",
-    "uz": "boğ qayçisi",
+    "ru": "секатор",
+    "uz": "qayçisi",
     "level": "B1",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "fertilizer",
     "ru": "удобрение",
     "uz": "öğit",
     "level": "B1",
-    "category": "Сад и огород"
+    "category": "огород"
   },
   {
     "en": "barcode",
     "ru": "штрихкод",
     "uz": "ştrix-kod",
     "level": "A2",
-    "category": "Торговля и деньги"
+    "category": "деньги"
   },
   {
     "en": "price tag",
@@ -15108,17 +15108,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "fee",
-    "ru": "комиссия / сбор",
-    "uz": "tölov / yiğim",
-    "level": "B1",
-    "category": "Торговля и деньги"
+    "ru": "сбор",
+    "uz": "yiğimi",
+    "level": "A2",
+    "category": "государство"
   },
   {
     "en": "ATM",
     "ru": "банкомат",
     "uz": "bankomat",
     "level": "A1",
-    "category": "Торговля и деньги"
+    "category": "деньги"
   },
   {
     "en": "minced meat",
@@ -15132,21 +15132,21 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "дрожжи",
     "uz": "xamirturuş",
     "level": "A2",
-    "category": "Продукты и еда"
+    "category": "еда"
   },
   {
     "en": "crust",
-    "ru": "хлебная корка / корочка",
+    "ru": "корочка",
     "uz": "qobiq",
     "level": "A2",
-    "category": "Продукты и еда"
+    "category": "еда"
   },
   {
     "en": "crumb",
-    "ru": "крошка (хлебная)",
+    "ru": "(хлебная)",
     "uz": "uvoq",
     "level": "A2",
-    "category": "Продукты и еда"
+    "category": "еда"
   },
   {
     "en": "canned food",
@@ -15157,10 +15157,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "spices",
-    "ru": "специи / пряности",
+    "ru": "пряности",
     "uz": "ziravorlar",
     "level": "A2",
-    "category": "Продукты и еда"
+    "category": "еда"
   },
   {
     "en": "black pepper",
@@ -15174,7 +15174,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "корица",
     "uz": "dolçin",
     "level": "A2",
-    "category": "Продукты и еда"
+    "category": "еда"
   },
   {
     "en": "bay leaf",
@@ -15188,14 +15188,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "филе",
     "uz": "file",
     "level": "A2",
-    "category": "Продукты и еда"
+    "category": "еда"
   },
   {
     "en": "dairy",
-    "ru": "молочные продукты",
-    "uz": "sut mahsulotlari",
+    "ru": "продукты",
+    "uz": "mahsulotlari",
     "level": "A2",
-    "category": "Продукты и еда"
+    "category": "еда"
   },
   {
     "en": "shopping basket",
@@ -15220,24 +15220,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bib",
-    "ru": "нагрудник / слюнявчик",
+    "ru": "слюнявчик",
     "uz": "önlik",
     "level": "A2",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "rattle",
     "ru": "погремушка",
     "uz": "şiqildoq",
     "level": "A2",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "potty",
-    "ru": "детский горшок",
+    "ru": "горшок",
     "uz": "tuvak",
     "level": "A2",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "baby wipe",
@@ -15255,10 +15255,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "teether",
-    "ru": "прорезыватель для зубов",
-    "uz": "tiş qaşlagiç",
+    "ru": "зубов",
+    "uz": "qaşlagiç",
     "level": "A2",
-    "category": "Дети и уход"
+    "category": "уход"
   },
   {
     "en": "high chair",
@@ -15269,10 +15269,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "faucet",
-    "ru": "водопроводный кран",
-    "uz": "jömrak / kran",
+    "ru": "кран",
+    "uz": "kran",
     "level": "A1",
-    "category": "Сантехника и дом"
+    "category": "дом"
   },
   {
     "en": "toilet bowl",
@@ -15283,17 +15283,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "flush",
-    "ru": "смывать воду / смыв",
-    "uz": "suv çiqariş",
+    "ru": "смыв",
+    "uz": "çiqariş",
     "level": "A2",
-    "category": "Сантехника и дом"
+    "category": "дом"
   },
   {
     "en": "clog",
-    "ru": "засор / засоряться",
-    "uz": "tiqin / tiqilib qoliş",
+    "ru": "засоряться",
+    "uz": "qoliş",
     "level": "B1",
-    "category": "Сантехника и дом"
+    "category": "дом"
   },
   {
     "en": "shower head",
@@ -15314,7 +15314,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "вантуз",
     "uz": "vantuz",
     "level": "B1",
-    "category": "Сантехника и дом"
+    "category": "дом"
   },
   {
     "en": "water heater",
@@ -15326,9 +15326,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "courier",
     "ru": "курьер",
-    "uz": "kuryer / yetkazib beruvçi",
+    "uz": "beruvçi",
     "level": "A1",
-    "category": "Почта и доставка"
+    "category": "доставка"
   },
   {
     "en": "tracking number",
@@ -15342,14 +15342,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "отправитель",
     "uz": "yuboruvçi",
     "level": "A2",
-    "category": "Почта и доставка"
+    "category": "доставка"
   },
   {
     "en": "recipient",
     "ru": "получатель",
-    "uz": "qabul qiluvçi",
+    "uz": "qiluvçi",
     "level": "A2",
-    "category": "Почта и доставка"
+    "category": "доставка"
   },
   {
     "en": "bubble wrap",
@@ -15360,10 +15360,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "postage",
-    "ru": "почтовый сбор / оплата доставки",
-    "uz": "poçta xarajati",
+    "ru": "доставки",
+    "uz": "xarajati",
     "level": "B1",
-    "category": "Почта и доставка"
+    "category": "доставка"
   },
   {
     "en": "zip code",
@@ -15374,59 +15374,59 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stitch",
-    "ru": "стежок / шов",
+    "ru": "шов",
     "uz": "çok",
     "level": "A2",
-    "category": "Шитьё и текстиль"
+    "category": "текстиль"
   },
   {
     "en": "pin",
-    "ru": "английская булавка",
-    "uz": "töğnoğiç",
+    "ru": "теста",
+    "uz": "öqlov",
     "level": "A2",
-    "category": "Шитьё и текстиль"
+    "category": "приборы"
   },
   {
     "en": "thimble",
     "ru": "напёрсток",
     "uz": "angişvona",
     "level": "B1",
-    "category": "Шитьё и текстиль"
+    "category": "текстиль"
   },
   {
     "en": "patch",
-    "ru": "заплатка / ставить заплатку",
-    "uz": "yamoq / yamoq solmoq",
-    "level": "A2",
-    "category": "Шитьё и текстиль"
+    "ru": "исправление/патч",
+    "uz": "yamoği",
+    "level": "B2",
+    "category": "кибербезопасность"
   },
   {
     "en": "seam",
-    "ru": "шов (на ткани)",
-    "uz": "tikiş çiziği",
+    "ru": "ткани)",
+    "uz": "çiziği",
     "level": "B1",
-    "category": "Шитьё и текстиль"
+    "category": "текстиль"
   },
   {
     "en": "hem",
-    "ru": "подгиб / подол",
+    "ru": "подол",
     "uz": "etak",
     "level": "B1",
-    "category": "Шитьё и текстиль"
+    "category": "текстиль"
   },
   {
     "en": "yarn",
-    "ru": "пряжа / шерстяная нить",
-    "uz": "kalava ip",
+    "ru": "нить",
+    "uz": "ip",
     "level": "A2",
-    "category": "Шитьё и текстиль"
+    "category": "текстиль"
   },
   {
     "en": "insole",
     "ru": "стелька",
     "uz": "patak",
     "level": "A2",
-    "category": "Обувь и уход"
+    "category": "уход"
   },
   {
     "en": "shoe polish",
@@ -15437,17 +15437,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "shoehorn",
-    "ru": "рожок для обуви",
-    "uz": "poyabzal qoşiğçasi",
+    "ru": "обуви",
+    "uz": "qoşiğçasi",
     "level": "A2",
-    "category": "Обувь и уход"
+    "category": "уход"
   },
   {
     "en": "lightbulb",
-    "ru": "электрическая лампочка",
-    "uz": "elektr lampoçkasi",
+    "ru": "лампочка",
+    "uz": "lampoçkasi",
     "level": "A1",
-    "category": "Электрика и свет"
+    "category": "свет"
   },
   {
     "en": "extension cord",
@@ -15465,122 +15465,122 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "fuse",
-    "ru": "предохранитель / пробки",
+    "ru": "пробки",
     "uz": "saqlagiç",
     "level": "B1",
-    "category": "Электрика и свет"
+    "category": "свет"
   },
   {
     "en": "voltage",
-    "ru": "напряжение (электрическое)",
-    "uz": "kuçlaniş",
-    "level": "B1",
-    "category": "Электрика и свет"
+    "ru": "напряжение",
+    "uz": "kuçlanişi",
+    "level": "C1",
+    "category": "электротехника"
   },
   {
     "en": "yawn",
-    "ru": "зевать / зевота",
-    "uz": "esnamoq / esnaş",
+    "ru": "зевота",
+    "uz": "esnaş",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "sneeze",
-    "ru": "чихать / чихание",
-    "uz": "aksirmoq / aksiriş",
+    "ru": "чихать",
+    "uz": "aksirmoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "здоровье_A2"
   },
   {
     "en": "snore",
-    "ru": "храпеть / храп",
-    "uz": "xurrak otmoq / xurrak",
+    "ru": "храп",
+    "uz": "xurrak",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "shiver",
-    "ru": "дрожать (от холода или страха)",
+    "ru": "страха)",
     "uz": "qaltiramoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "blink",
-    "ru": "моргать / моргание",
-    "uz": "miltillatmoq / pirpiratmoq",
+    "ru": "моргание",
+    "uz": "pirpiratmoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "sigh",
-    "ru": "вздыхать / тяжёлый вздох",
+    "ru": "вздох",
     "uz": "xörsinmoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "swallow",
-    "ru": "глотать / проглатывать",
-    "uz": "yutmoq",
-    "level": "A2",
-    "category": "Тело и рефлексы"
+    "ru": "необходимость",
+    "uz": "holat",
+    "level": "C1",
+    "category": "эмоции"
   },
   {
     "en": "burp",
-    "ru": "отрыжка / срыгивать",
+    "ru": "срыгивать",
     "uz": "kekirmoq",
     "level": "B1",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "choke",
-    "ru": "подавиться / задыхаться",
-    "uz": "tiqilmoq / dimiqmoq",
+    "ru": "задыхаться",
+    "uz": "dimiqmoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "bleed",
-    "ru": "кровоточить / идти (о крови)",
+    "ru": "кровоточить",
     "uz": "qonamoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "здоровье_A2"
   },
   {
     "en": "spit",
-    "ru": "плевать / плевок",
+    "ru": "плевок",
     "uz": "tupurmoq",
     "level": "A2",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "drool",
-    "ru": "пускать слюни / слюнотечение",
-    "uz": "sölagi oqmoq",
+    "ru": "слюнотечение",
+    "uz": "oqmoq",
     "level": "B1",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "limp",
-    "ru": "хромать / прихрамывать",
+    "ru": "прихрамывать",
     "uz": "oqsoqlanmoq",
     "level": "B1",
-    "category": "Тело и рефлексы"
+    "category": "рефлексы"
   },
   {
     "en": "drizzle",
-    "ru": "морось / моросить",
-    "uz": "şivalama yomğir",
+    "ru": "моросить",
+    "uz": "yomğir",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "sleet",
-    "ru": "дождь со снегом / крупа",
-    "uz": "qor aralaş yomğir",
+    "ru": "крупа",
+    "uz": "yomğir",
     "level": "B1",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "black ice",
@@ -15592,436 +15592,436 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "icicle",
     "ru": "сосулька",
-    "uz": "muz qandili",
+    "uz": "qandili",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "thaw",
-    "ru": "оттепель / таять",
+    "ru": "таять",
     "uz": "eriş",
     "level": "B1",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "humidity",
-    "ru": "влажность воздуха",
+    "ru": "воздуха",
     "uz": "namlik",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "stuffy",
-    "ru": "душный / духота",
+    "ru": "духота",
     "uz": "dim",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "overcast",
-    "ru": "пасмурный / затянутый тучами",
+    "ru": "тучами",
     "uz": "bulutli",
     "level": "A2",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "blizzard",
-    "ru": "метель / снежная буря",
-    "uz": "qor böroni",
+    "ru": "буря",
+    "uz": "böroni",
     "level": "B1",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "gust",
-    "ru": "порыв ветра",
-    "uz": "şamol esişi",
+    "ru": "ветра",
+    "uz": "esişi",
     "level": "B1",
-    "category": "Погода и природа"
+    "category": "природа"
   },
   {
     "en": "path",
-    "ru": "тропа / тропинка",
+    "ru": "тропинка",
     "uz": "söqmoq",
     "level": "A1",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "ravine",
-    "ru": "овраг / лощина",
+    "ru": "лощина",
     "uz": "jar",
     "level": "A2",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "ditch",
-    "ru": "канава / ров",
-    "uz": "ariq / zovur",
+    "ru": "ров",
+    "uz": "zovur",
     "level": "A2",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "swamp",
-    "ru": "болото / топь",
+    "ru": "топь",
     "uz": "botqoqlik",
     "level": "A2",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "meadow",
-    "ru": "поляна / луг",
+    "ru": "луг",
     "uz": "ötloq",
     "level": "A2",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "slope",
-    "ru": "склон / спуск",
+    "ru": "спуск",
     "uz": "qiyalik",
     "level": "A2",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "peak",
-    "ru": "вершина горы / пик",
+    "ru": "пик",
     "uz": "çöqqi",
     "level": "A2",
-    "category": "Природа и местность"
+    "category": "местность"
   },
   {
     "en": "puppy",
     "ru": "щенок",
     "uz": "kuçukça",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "kitten",
     "ru": "котёнок",
     "uz": "muşukça",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "calf",
     "ru": "телёнок",
     "uz": "buzoq",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "foal",
     "ru": "жеребёнок",
-    "uz": "qulun / toyçoq",
+    "uz": "toyçoq",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "piglet",
     "ru": "поросёнок",
     "uz": "çöçqaça",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "chick",
     "ru": "цыплёнок",
     "uz": "jöja",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "duckling",
     "ru": "утёнок",
     "uz": "ördakça",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "cub",
-    "ru": "детёныш хищника (медвежонок/львёнок)",
-    "uz": "yirtqiç bolasi",
+    "ru": "(медвежонок/львёнок)",
+    "uz": "bolasi",
     "level": "B1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "paw",
-    "ru": "лапа (животного)",
+    "ru": "(животного)",
     "uz": "panja",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "hoof",
     "ru": "копыто",
     "uz": "tuyoq",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "meow",
     "ru": "мяукать",
     "uz": "miyovlamoq",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "purr",
     "ru": "мурлыкать",
     "uz": "xurillamoq",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "roar",
-    "ru": "рычать / рёв",
+    "ru": "рёв",
     "uz": "ökirmoq",
     "level": "B1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "bite",
-    "ru": "кусать / укус",
+    "ru": "укус",
     "uz": "tişlamoq",
     "level": "A1",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "sting",
-    "ru": "жалить / укус насекомого",
+    "ru": "насекомого",
     "uz": "çaqmoq",
     "level": "A2",
-    "category": "Животные и фауна"
+    "category": "фауна"
   },
   {
     "en": "wasp",
     "ru": "оса",
     "uz": "qovoğari",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "spiderweb",
     "ru": "паутина",
-    "uz": "örgimçak töri",
+    "uz": "töri",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "beetle",
     "ru": "жук",
     "uz": "qönğiz",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "caterpillar",
     "ru": "гусеница",
-    "uz": "kapalak qurti",
+    "uz": "qurti",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "cockroach",
     "ru": "таракан",
     "uz": "suvarak",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "snail",
     "ru": "улитка",
     "uz": "şilliqqurt",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "flea",
     "ru": "блоха",
     "uz": "burga",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "tick",
-    "ru": "клещ (паразит)",
+    "ru": "(паразит)",
     "uz": "kana",
     "level": "A2",
-    "category": "Насекомые и микрофауна"
+    "category": "микрофауна"
   },
   {
     "en": "velvet",
     "ru": "бархат",
     "uz": "baxmal",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "denim",
-    "ru": "джинсовая ткань / деним",
-    "uz": "jinsi mato",
+    "ru": "деним",
+    "uz": "mato",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "linen",
-    "ru": "лён / льняная ткань",
-    "uz": "ziğir mato",
+    "ru": "ткань",
+    "uz": "mato",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "rubber",
-    "ru": "резина / каучук",
+    "ru": "каучук",
     "uz": "rezina",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "clay",
     "ru": "глина",
-    "uz": "loy / gil",
+    "uz": "gil",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "porcelain",
     "ru": "фарфор",
     "uz": "çinni",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "marble",
     "ru": "мрамор",
     "uz": "marmar",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "granite",
     "ru": "гранит",
     "uz": "granit",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "plywood",
     "ru": "фанера",
     "uz": "fanera",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "rust",
-    "ru": "ржавчина / ржаветь",
-    "uz": "zang / zanglamoq",
+    "ru": "ржаветь",
+    "uz": "zanglamoq",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "copper",
-    "ru": "медь / медный",
+    "ru": "медный",
     "uz": "mis",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "brass",
     "ru": "латунь",
     "uz": "jez",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "steel",
-    "ru": "сталь / стальной",
+    "ru": "стальной",
     "uz": "pölat",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "tin",
-    "ru": "жесть / олово",
-    "uz": "tunuka / qalay",
+    "ru": "олово",
+    "uz": "qalay",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "foam",
-    "ru": "пена / поролон",
-    "uz": "köpik / porolon",
+    "ru": "поролон",
+    "uz": "porolon",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "wax",
-    "ru": "воск / парафин",
+    "ru": "парафин",
     "uz": "mum",
     "level": "A2",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "brittle",
-    "ru": "хрупкий / ломкий",
+    "ru": "ломкий",
     "uz": "mört",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "porous",
     "ru": "пористый",
     "uz": "ğovak",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "coarse",
-    "ru": "грубый / крупнозернистый",
+    "ru": "крупнозернистый",
     "uz": "dağal",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "opaque",
-    "ru": "непрозрачный / матовый",
-    "uz": "xira / şaffof bölmagan",
+    "ru": "матовый",
+    "uz": "bölmagan",
     "level": "B1",
-    "category": "Материалы и текстуры"
+    "category": "текстуры"
   },
   {
     "en": "intersection",
     "ru": "перекрёсток",
     "uz": "çorraha",
     "level": "A1",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "curb",
-    "ru": "бордюр / поребрик",
-    "uz": "bordyur / yöl çeti",
+    "ru": "поребрик",
+    "uz": "çeti",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "gutter",
-    "ru": "водосточный жёлоб / канавка",
+    "ru": "канавка",
     "uz": "ariqça",
     "level": "B1",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "manhole",
-    "ru": "канализационный люк",
-    "uz": "kanalizatsiya lyuki",
+    "ru": "люк",
+    "uz": "lyuki",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "pavement",
-    "ru": "дорожное покрытие / мостовая",
-    "uz": "yöl qoplamasi",
+    "ru": "мостовая",
+    "uz": "qoplamasi",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "dead end",
@@ -16039,17 +16039,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "roadside",
-    "ru": "обочина дороги",
-    "uz": "yöl yoqasi",
+    "ru": "дороги",
+    "uz": "yoqasi",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "detour",
-    "ru": "объезд / путь в объезд",
-    "uz": "aylanib ötiş",
+    "ru": "объезд",
+    "uz": "ötiş",
     "level": "B1",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "speed bump",
@@ -16081,10 +16081,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "wiper",
-    "ru": "стеклоочиститель / дворник",
-    "uz": "oyna tozalagiç",
+    "ru": "дворник",
+    "uz": "tozalagiç",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "parking lot",
@@ -16095,24 +16095,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "underpass",
-    "ru": "подземный переход",
-    "uz": "yerosti ötiş yöli",
+    "ru": "переход",
+    "uz": "yöli",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "overpass",
-    "ru": "эстакада / путепровод",
-    "uz": "estakada / köprik",
+    "ru": "путепровод",
+    "uz": "köprik",
     "level": "B1",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "lane",
-    "ru": "полоса движения",
-    "uz": "harakat bölagi",
+    "ru": "движения",
+    "uz": "bölagi",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "traffic jam",
@@ -16123,161 +16123,161 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "honk",
-    "ru": "сигналить / автомобильный сигнал",
-    "uz": "signal bermoq",
+    "ru": "сигнал",
+    "uz": "bermoq",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "fare",
-    "ru": "стоимость проезда / тариф",
-    "uz": "yöl haqi",
+    "ru": "тариф",
+    "uz": "haqi",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "транспорт"
   },
   {
     "en": "conductor",
-    "ru": "кондуктор / проводник",
-    "uz": "çiptaçi / yöl boşlovçi",
+    "ru": "вагона",
+    "uz": "kuzatuvçisi",
     "level": "A2",
-    "category": "Город и транспорт"
+    "category": "поездки"
   },
   {
     "en": "cooked",
-    "ru": "приготовленный / варёный",
+    "ru": "варёный",
     "uz": "pişgan",
     "level": "A1",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "aroma",
-    "ru": "приятный аромат",
-    "uz": "xuşböy hid",
+    "ru": "аромат",
+    "uz": "hid",
     "level": "A2",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "stench",
-    "ru": "вонь / дурной запах",
-    "uz": "sassiq hid",
+    "ru": "запах",
+    "uz": "hid",
     "level": "A2",
-    "category": "Вкусы и ощущения"
+    "category": "ощущения"
   },
   {
     "en": "creak",
-    "ru": "скрип / скрипеть",
+    "ru": "скрипеть",
     "uz": "ğiçirlamoq",
     "level": "A2",
-    "category": "Звуки и физика"
+    "category": "физика"
   },
   {
     "en": "crack",
-    "ru": "трещина / щель",
+    "ru": "щель",
     "uz": "yoriq",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "crash",
-    "ru": "грохот / авария",
-    "uz": "qulaş / gumburlaş",
+    "ru": "авария",
+    "uz": "gumburlaş",
     "level": "A2",
-    "category": "Звуки и физика"
+    "category": "физика"
   },
   {
     "en": "hiss",
-    "ru": "шипение / шипеть",
+    "ru": "шипеть",
     "uz": "vişillamoq",
     "level": "B1",
-    "category": "Звуки и физика"
+    "category": "физика"
   },
   {
     "en": "click",
-    "ru": "щелчок / щёлкать",
+    "ru": "щёлкать",
     "uz": "çertmoq",
     "level": "A2",
-    "category": "Звуки и физика"
+    "category": "физика"
   },
   {
     "en": "peel",
-    "ru": "чистить кожуру (фруктов/овощей)",
-    "uz": "arçmoq",
-    "level": "A1",
-    "category": "Кулинария и глаголы"
+    "ru": "кожуру",
+    "uz": "arçimoq",
+    "level": "A2",
+    "category": "кулинария"
   },
   {
     "en": "grate",
-    "ru": "тереть на тёрке",
+    "ru": "тёрке",
     "uz": "qirmoq",
     "level": "A2",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "chop",
-    "ru": "рубить / шинковать кубиками",
+    "ru": "кубиками",
     "uz": "töğramoq",
     "level": "A1",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "stir",
-    "ru": "помешивать (ложкой)",
+    "ru": "(ложкой)",
     "uz": "aralaştirmoq",
     "level": "A1",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "pour",
-    "ru": "наливать (жидкость)",
+    "ru": "наливать",
     "uz": "quymoq",
-    "level": "A1",
-    "category": "Кулинария и глаголы"
+    "level": "A2",
+    "category": "кулинария"
   },
   {
     "en": "spill",
-    "ru": "пролить / рассыпать",
+    "ru": "рассыпать",
     "uz": "tökmoq",
     "level": "A1",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "knead",
-    "ru": "месить (тесто)",
-    "uz": "xamir qormoq",
+    "ru": "(тесто)",
+    "uz": "qormoq",
     "level": "A2",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "melt",
-    "ru": "таять / растопить",
+    "ru": "растопить",
     "uz": "eritmoq",
     "level": "A2",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "boil",
-    "ru": "кипятить / варить",
+    "ru": "варить/кипятить",
     "uz": "qaynatmoq",
-    "level": "A1",
-    "category": "Кулинария и глаголы"
+    "level": "A2",
+    "category": "кулинария"
   },
   {
     "en": "roast",
-    "ru": "запекать (мясо/овощи)",
-    "uz": "qovurmoq / pişirmoq",
+    "ru": "(мясо/овощи)",
+    "uz": "pişirmoq",
     "level": "A2",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "bake",
-    "ru": "выпекать (хлеб/пироги)",
-    "uz": "yopmoq / pişirmoq",
-    "level": "A1",
-    "category": "Кулинария и глаголы"
+    "ru": "печь/выпекать",
+    "uz": "pişirmoq",
+    "level": "A2",
+    "category": "кулинария"
   },
   {
     "en": "sprinkle",
-    "ru": "посыпать (солью",
+    "ru": "(солью",
     "uz": "сахаром)",
     "level": "SEPMOQ",
     "category": "A2"
@@ -16285,9 +16285,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "soak",
     "ru": "замачивать",
-    "uz": "ivimoq / ivitmoq",
+    "uz": "ivitmoq",
     "level": "B1",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "rolling pin",
@@ -16298,17 +16298,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "ladle",
-    "ru": "половник / черпак",
+    "ru": "черпак",
     "uz": "çömiç",
     "level": "A1",
-    "category": "Посуда и приборы"
+    "category": "приборы"
   },
   {
     "en": "colander",
     "ru": "дуршлаг",
     "uz": "suzgiç",
     "level": "A2",
-    "category": "Посуда и приборы"
+    "category": "приборы"
   },
   {
     "en": "can opener",
@@ -16322,7 +16322,7 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "имбирь",
     "uz": "zanjabil",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "sunflower oil",
@@ -16340,45 +16340,45 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "oatmeal",
-    "ru": "овсяные хлопья / овсянка",
-    "uz": "suli yormasi",
+    "ru": "овсянка",
+    "uz": "yormasi",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "buckwheat",
-    "ru": "гречка / гречневая крупа",
+    "ru": "крупа",
     "uz": "greçka",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "lentils",
     "ru": "чечевица",
     "uz": "yasmik",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "walnut",
-    "ru": "грецкий орех",
+    "ru": "орех",
     "uz": "yonğoq",
     "level": "A1",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "almond",
     "ru": "миндаль",
     "uz": "bodom",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "raisin",
     "ru": "изюм",
     "uz": "mayiz",
     "level": "A1",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "dried apricot",
@@ -16389,10 +16389,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "broth",
-    "ru": "мясной бульон",
-    "uz": "şörva / bulyon",
+    "ru": "бульон",
+    "uz": "bulyon",
     "level": "A2",
-    "category": "Продукты и бакалея"
+    "category": "бакалея"
   },
   {
     "en": "sour cream",
@@ -16410,255 +16410,255 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "stew",
-    "ru": "тушить (блюдо) / рагу",
-    "uz": "dimlamoq / dimlama",
+    "ru": "рагу",
+    "uz": "dimlama",
     "level": "A2",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "grease",
-    "ru": "жир / смазывать жиром",
-    "uz": "yoğ / yoğlamoq",
+    "ru": "жиром",
+    "uz": "yoğlamoq",
     "level": "A2",
-    "category": "Кулинария и глаголы"
+    "category": "глаголы"
   },
   {
     "en": "opposite",
-    "ru": "напротив / противоположный",
-    "uz": "qarama-qarşi / röpara",
+    "ru": "противоположный",
+    "uz": "röpara",
     "level": "A1",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "diagonal",
-    "ru": "по диагонали / диагональный",
-    "uz": "qiya / diagonal",
+    "ru": "диагональный",
+    "uz": "diagonal",
     "level": "B1",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "underneath",
-    "ru": "снизу / под",
-    "uz": "ostida / tagida",
+    "ru": "под",
+    "uz": "tagida",
     "level": "A2",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "foreground",
-    "ru": "передний план",
-    "uz": "oldingi reja",
+    "ru": "план",
+    "uz": "reja",
     "level": "B1",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "background",
-    "ru": "задний план / фон",
-    "uz": "orqa fon",
+    "ru": "фон",
+    "uz": "fon",
     "level": "A2",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "adjacent",
-    "ru": "смежный / соседний",
-    "uz": "tutaş / yondoş",
+    "ru": "соседний",
+    "uz": "yondoş",
     "level": "B1",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "vertical",
     "ru": "вертикальный",
-    "uz": "tik / vertikal",
+    "uz": "vertikal",
     "level": "A2",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "horizontal",
     "ru": "горизонтальный",
-    "uz": "yotiq / gorizontal",
+    "uz": "gorizontal",
     "level": "A2",
-    "category": "Пространство и положение"
+    "category": "положение"
   },
   {
     "en": "bend",
-    "ru": "сгибать / наклоняться",
-    "uz": "bukmoq / egilmoq",
+    "ru": "наклоняться",
+    "uz": "egilmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "twist",
-    "ru": "скручивать / крутить",
+    "ru": "крутить",
     "uz": "buramoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "fold",
-    "ru": "складывать (бумагу или одежду)",
+    "ru": "одежду)",
     "uz": "buklamoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "unfold",
-    "ru": "разворачивать / расправлять",
-    "uz": "yozmoq / oçmoq",
+    "ru": "расправлять",
+    "uz": "oçmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "stretch",
-    "ru": "растягивать / тянуться",
-    "uz": "çözmoq / çözilmoq",
+    "ru": "тянуться",
+    "uz": "çözilmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "squeeze",
-    "ru": "сжимать / выдавливать",
+    "ru": "выдавливать",
     "uz": "siqmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "press",
-    "ru": "нажимать / давить",
+    "ru": "давить",
     "uz": "bosmoq",
     "level": "A1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "push",
-    "ru": "толкать / пихать",
+    "ru": "пихать",
     "uz": "itarmoq",
     "level": "A1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "pull",
-    "ru": "тянуть / тащить на себя",
+    "ru": "себя",
     "uz": "tortmoq",
     "level": "A1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "drag",
-    "ru": "волочить / тащить по земле",
-    "uz": "sudrab bormoq",
+    "ru": "земле",
+    "uz": "bormoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "lift",
-    "ru": "поднимать (вверх)",
+    "ru": "(вверх)",
     "uz": "kötarmoq",
     "level": "A1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "lower",
-    "ru": "опускать / снижать",
+    "ru": "снижать",
     "uz": "tuşirmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "drop",
-    "ru": "ронять / бросать",
-    "uz": "tuşirib qoldirmoq / taşlamoq",
+    "ru": "бросать",
+    "uz": "taşlamoq",
     "level": "A1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "shake",
-    "ru": "трясти / встряхивать",
+    "ru": "встряхивать",
     "uz": "silkitmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "wipe",
-    "ru": "вытирать / протирать тряпкой",
+    "ru": "тряпкой",
     "uz": "artmoq",
     "level": "A1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "rub",
-    "ru": "тереть / растирать",
+    "ru": "растирать",
     "uz": "işqamoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "lean",
-    "ru": "прислонять / опираться",
-    "uz": "suyanmoq / engaşmoq",
+    "ru": "опираться",
+    "uz": "engaşmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "tilt",
-    "ru": "наклонять / крен",
+    "ru": "крен",
     "uz": "qiyalatmoq",
     "level": "B1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "hang",
-    "ru": "вешать / висеть",
-    "uz": "osmoq / osilmoq",
+    "ru": "висеть",
+    "uz": "osilmoq",
     "level": "A1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "wrap",
-    "ru": "заворачивать / упаковывать",
+    "ru": "упаковывать",
     "uz": "öramoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "unwrap",
-    "ru": "разворачивать (упаковку / свёрток)",
-    "uz": "öramini oçmoq",
+    "ru": "свёрток)",
+    "uz": "oçmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "untie",
-    "ru": "развязывать (узел)",
+    "ru": "(узел)",
     "uz": "yeçmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "fasten",
-    "ru": "застёгивать / закреплять",
-    "uz": "qadamoq / mahkamlamoq",
+    "ru": "закреплять",
+    "uz": "mahkamlamoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "unfasten",
     "ru": "расстёгивать",
-    "uz": "yeçmoq / oçmoq",
+    "uz": "oçmoq",
     "level": "A2",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "crush",
-    "ru": "давить / мять / дробить",
-    "uz": "yançmoq / ezmoq",
+    "ru": "дробить",
+    "uz": "ezmoq",
     "level": "B1",
-    "category": "Действия и манипуляции"
+    "category": "манипуляции"
   },
   {
     "en": "sign",
-    "ru": "подписывать / ставить подпись",
+    "ru": "подпись",
     "uz": "imzolamoq",
     "level": "A1",
-    "category": "Документы и анкеты"
+    "category": "анкеты"
   },
   {
     "en": "application form",
@@ -16697,10 +16697,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "validity",
-    "ru": "срок действия / действительность",
-    "uz": "amal qiliş muddati",
-    "level": "A2",
-    "category": "Документы и анкеты"
+    "ru": "верность",
+    "uz": "töğrilik/haqqoniylik",
+    "level": "C1",
+    "category": "логика"
   },
   {
     "en": "expiry date",
@@ -16721,28 +16721,28 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "копировать",
     "uz": "nusxalamoq",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "original",
-    "ru": "оригинал / подлинник документа",
-    "uz": "asl nusxa",
+    "ru": "документа",
+    "uz": "nusxa",
     "level": "A2",
-    "category": "Документы и анкеты"
+    "category": "анкеты"
   },
   {
     "en": "duplicate",
-    "ru": "дубликат документа",
+    "ru": "документа",
     "uz": "dublikat",
     "level": "B1",
-    "category": "Документы и анкеты"
+    "category": "анкеты"
   },
   {
     "en": "notary",
     "ru": "нотариус",
     "uz": "notarius",
     "level": "A2",
-    "category": "Документы и анкеты"
+    "category": "анкеты"
   },
   {
     "en": "certified copy",
@@ -16767,17 +16767,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "submit",
-    "ru": "подавать (документы / заявление)",
+    "ru": "заявление)",
     "uz": "topşirmoq",
     "level": "A2",
-    "category": "Документы и анкеты"
+    "category": "анкеты"
   },
   {
     "en": "extension",
-    "ru": "продление срока (документа)",
-    "uz": "muddatni uzaytiriş",
+    "ru": "файла",
+    "uz": "kengaytmasi",
     "level": "B1",
-    "category": "Документы и анкеты"
+    "category": "IT"
   },
   {
     "en": "tax ID",
@@ -16791,14 +16791,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "усы",
     "uz": "möylov",
     "level": "A1",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "wrinkles",
     "ru": "морщины",
     "uz": "ajinlar",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "gray hair",
@@ -16809,136 +16809,136 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "dimple",
-    "ru": "ямочка (на щеке или подбородке)",
+    "ru": "подбородке)",
     "uz": "kulgiç",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "mole",
-    "ru": "родинка / родимое пятно",
+    "ru": "пятно",
     "uz": "xol",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "tattoo",
     "ru": "татуировка",
     "uz": "tatuirovka",
     "level": "A1",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "curly",
-    "ru": "кудрявый / вьющийся",
+    "ru": "вьющийся",
     "uz": "jingalak",
     "level": "A1",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "wavy",
-    "ru": "волнистый (о волосах)",
+    "ru": "волосах)",
     "uz": "tölqinli",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "bangs",
     "ru": "чёлка",
-    "uz": "kokil / peşona soçi",
+    "uz": "soçi",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "ponytail",
-    "ru": "конский хвост (причёска)",
-    "uz": "ot dumi",
+    "ru": "(причёска)",
+    "uz": "dumi",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "blonde",
-    "ru": "блондин / светловолосый",
+    "ru": "светловолосый",
     "uz": "sariqsoç",
     "level": "A1",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "brunette",
-    "ru": "брюнет / темноволосый",
+    "ru": "темноволосый",
     "uz": "qorasoç",
     "level": "A1",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "slender",
-    "ru": "стройный / подтянутый",
-    "uz": "xuşbiçim / nozik",
+    "ru": "подтянутый",
+    "uz": "nozik",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "chubby",
-    "ru": "пухлый / круглолицый",
-    "uz": "dömboğ / tölisgan",
+    "ru": "круглолицый",
+    "uz": "tölisgan",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "muscular",
-    "ru": "мускулистый / мускулистого сложения",
-    "uz": "baquvvat / muşakdor",
+    "ru": "сложения",
+    "uz": "muşakdor",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "skinny",
-    "ru": "тощий / костлявый",
+    "ru": "костлявый",
     "uz": "oriq",
     "level": "A1",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "hunchbacked",
-    "ru": "сутулый / горбатый",
-    "uz": "bukur / bukçaygan",
+    "ru": "горбатый",
+    "uz": "bukçaygan",
     "level": "B1",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "pale",
-    "ru": "бледный (о лице)",
-    "uz": "oqargan / rangpar",
+    "ru": "лице)",
+    "uz": "rangpar",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "tanned",
     "ru": "загорелый",
     "uz": "qoraygan",
     "level": "A2",
-    "category": "Внешность и тело"
+    "category": "тело"
   },
   {
     "en": "gloves",
     "ru": "перчатки",
     "uz": "qölqop",
     "level": "A1",
-    "category": "Одежда и аксессуары"
+    "category": "аксессуары"
   },
   {
     "en": "mittens",
-    "ru": "варежки / рукавицы",
+    "ru": "рукавицы",
     "uz": "qölqop",
     "level": "A2",
-    "category": "Одежда и аксессуары"
+    "category": "аксессуары"
   },
   {
     "en": "cap",
-    "ru": "кепка / бейсболка",
-    "uz": "kepka",
-    "level": "A1",
-    "category": "Одежда и аксессуары"
+    "ru": "гордости/достижение",
+    "uz": "yutuq",
+    "level": "C1",
+    "category": "успех"
   },
   {
     "en": "wrist watch",
@@ -16949,17 +16949,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "chain",
-    "ru": "цепочка (ювелирная)",
-    "uz": "zanjir",
-    "level": "A2",
-    "category": "Одежда и аксессуары"
+    "ru": "поставок",
+    "uz": "zanjiri",
+    "level": "B2",
+    "category": "логистика"
   },
   {
     "en": "brooch",
-    "ru": "брошь / брошка",
-    "uz": "broşka / töğnoğiç",
+    "ru": "брошка",
+    "uz": "töğnoğiç",
     "level": "A2",
-    "category": "Одежда и аксессуары"
+    "category": "аксессуары"
   },
   {
     "en": "the day before yesterday",
@@ -16977,458 +16977,458 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "weekday",
-    "ru": "будний день / рабочий день",
-    "uz": "iş kuni",
+    "ru": "день",
+    "uz": "kuni",
     "level": "A1",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "fortnight",
-    "ru": "две недели / полмесяца",
-    "uz": "ikki hafta",
+    "ru": "полмесяца",
+    "uz": "hafta",
     "level": "B1",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "decade",
     "ru": "десятилетие",
-    "uz": "ön yillik",
+    "uz": "yillik",
     "level": "A2",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "punctual",
-    "ru": "пунктуальный / точный",
-    "uz": "vaqtida keladigan / intizomli",
+    "ru": "точный",
+    "uz": "intizomli",
     "level": "B1",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "rarely",
     "ru": "редко",
     "uz": "kamdan-kam",
     "level": "A1",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "frequently",
-    "ru": "часто / неоднократно",
+    "ru": "неоднократно",
     "uz": "tez-tez",
     "level": "A2",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "constantly",
-    "ru": "постоянно / непрерывно",
-    "uz": "doimiy ravişda",
+    "ru": "непрерывно",
+    "uz": "ravişda",
     "level": "A2",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "temporarily",
     "ru": "временно",
     "uz": "vaqtinça",
     "level": "A2",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "permanently",
-    "ru": "навсегда / на постоянной основе",
-    "uz": "doimiy / butunlay",
+    "ru": "основе",
+    "uz": "butunlay",
     "level": "B1",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "timely",
-    "ru": "своевременный / вовремя",
-    "uz": "öz vaqtida",
+    "ru": "вовремя",
+    "uz": "vaqtida",
     "level": "A2",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "overdue",
-    "ru": "просроченный / запоздалый",
-    "uz": "muddati ötgan",
+    "ru": "запоздалый",
+    "uz": "ötgan",
     "level": "B1",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "era",
-    "ru": "эра / эпоха",
-    "uz": "davr / era",
+    "ru": "эпоха",
+    "uz": "era",
     "level": "B1",
-    "category": "Время и периоды"
+    "category": "периоды"
   },
   {
     "en": "shame",
-    "ru": "стыд / позор",
-    "uz": "uyat / şarmandalik",
+    "ru": "позор",
+    "uz": "şarmandalik",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "pride",
-    "ru": "гордость / чувство гордости",
-    "uz": "ğurur / iftixor",
+    "ru": "гордости",
+    "uz": "iftixor",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "envy",
     "ru": "зависть",
     "uz": "hasad",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "relief",
-    "ru": "облегчение / успокоение",
+    "ru": "успокоение",
     "uz": "yengillik",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "boredom",
-    "ru": "скука / тоска",
+    "ru": "тоска",
     "uz": "zerikiş",
     "level": "A1",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "delight",
-    "ru": "восторг / восхищение",
-    "uz": "zavq / quvonç",
+    "ru": "восхищение",
+    "uz": "quvonç",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "fright",
-    "ru": "испуг / внезапный страх",
-    "uz": "qörquv / çöçiş",
+    "ru": "страх",
+    "uz": "çöçiş",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "disappointment",
     "ru": "разочарование",
-    "uz": "hafsalasizlik / umidsizlik",
+    "uz": "umidsizlik",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "admiration",
-    "ru": "восхищение / преклонение",
-    "uz": "qoyil qoliş / hayrat",
+    "ru": "преклонение",
+    "uz": "hayrat",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "embarrassment",
-    "ru": "неловкость / смущение",
-    "uz": "xijolat / xijolatlik",
+    "ru": "смущение",
+    "uz": "xijolatlik",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "boastful",
     "ru": "хвастливый",
     "uz": "maqtançoq",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "caring",
-    "ru": "заботливый / внимательный",
+    "ru": "внимательный",
     "uz": "ğamxör",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "touchy",
-    "ru": "обидчивый / ранимый",
-    "uz": "arazçi / ta’sirçan",
+    "ru": "ранимый",
+    "uz": "ta’sirçan",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "cruel",
-    "ru": "жестокий / бессердечный",
+    "ru": "бессердечный",
     "uz": "şafqatsiz",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "patient",
     "ru": "терпеливый",
     "uz": "sabrli",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "impatient",
     "ru": "нетерпеливый",
     "uz": "sabrsiz",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "dishonest",
-    "ru": "нечестный / лживый",
-    "uz": "noinsof / yolğonçi",
+    "ru": "лживый",
+    "uz": "yolğonçi",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "cheerful",
-    "ru": "жизнерадостный / весёлый",
-    "uz": "xuşçaqçaq / quvnoq",
+    "ru": "весёлый",
+    "uz": "quvnoq",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "gloomy",
-    "ru": "угрюмый / мрачный",
-    "uz": "xomuş / ğamgin",
+    "ru": "мрачный",
+    "uz": "ğamgin",
     "level": "A2",
-    "category": "Эмоции и характер"
+    "category": "характер"
   },
   {
     "en": "whisper",
-    "ru": "шептать / шёпот",
-    "uz": "piçirlamoq / piçirlaş",
+    "ru": "шёпот",
+    "uz": "piçirlaş",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "shout",
-    "ru": "кричать / крик",
-    "uz": "baqirmoq / baqiriq",
+    "ru": "крик",
+    "uz": "baqiriq",
     "level": "A1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "mumble",
-    "ru": "бормотать / бубнить под нос",
-    "uz": "ğulduramoq / minğillamoq",
+    "ru": "нос",
+    "uz": "minğillamoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "argue",
-    "ru": "спорить / пререкаться",
-    "uz": "bahslaşmoq / tortişmoq",
-    "level": "A1",
-    "category": "Речь и общение"
+    "ru": "спорить/ссориться",
+    "uz": "bahslaşmoq",
+    "level": "A2",
+    "category": "отношения"
   },
   {
     "en": "quarrel",
-    "ru": "ссориться / ссора",
-    "uz": "urişmoq / janjallaşmoq",
+    "ru": "ссора",
+    "uz": "janjallaşmoq",
     "level": "A1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "tease",
-    "ru": "дразнить / поддразнивать",
-    "uz": "mazax qilmoq / masxaralamoq",
+    "ru": "поддразнивать",
+    "uz": "masxaralamoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "praise",
-    "ru": "хвалить / похвала",
-    "uz": "maqtamoq / maqtov",
+    "ru": "похвала",
+    "uz": "maqtov",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "scold",
-    "ru": "ругать / отчитывать",
-    "uz": "urişmoq / koyimoq",
+    "ru": "отчитывать",
+    "uz": "koyimoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "interrupt",
-    "ru": "перебивать (говорящего)",
-    "uz": "gapini bölmoq",
-    "level": "A2",
-    "category": "Речь и общение"
+    "ru": "перебивать",
+    "uz": "bölmoq",
+    "level": "B1",
+    "category": "дискуссия_B1"
   },
   {
     "en": "persuade",
-    "ru": "уговаривать / убеждать",
-    "uz": "köndirmoq / işontirmoq",
+    "ru": "убеждать",
+    "uz": "işontirmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "convince",
-    "ru": "убеждать (в факте/правоте)",
+    "ru": "убеждать",
     "uz": "işontirmoq",
     "level": "B1",
-    "category": "Речь и общение"
+    "category": "дискуссия_B1"
   },
   {
     "en": "deceive",
-    "ru": "обманывать / вводить в заблуждение",
-    "uz": "aldamoq / laqillatmoq",
+    "ru": "заблуждение",
+    "uz": "laqillatmoq",
     "level": "B1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "confess",
-    "ru": "признаваться / сознаваться",
-    "uz": "tan olmoq / iqror bölmoq",
+    "ru": "сознаваться",
+    "uz": "bölmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "gossip",
-    "ru": "сплетничать / сплетни",
-    "uz": "ğiybat qilmoq / ğiybat",
+    "ru": "сплетни",
+    "uz": "ğiybat",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "complain",
-    "ru": "жаловаться / выражать недовольство",
-    "uz": "şikoyat qilmoq",
+    "ru": "жаловаться",
+    "uz": "qilmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "глаголы_A2"
   },
   {
     "en": "boast",
-    "ru": "хвастаться / бахвалиться",
+    "ru": "бахвалиться",
     "uz": "maqtanmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "threaten",
-    "ru": "угрожать / запугивать",
-    "uz": "pöpisa qilmoq / tahdid solmoq",
+    "ru": "запугивать",
+    "uz": "solmoq",
     "level": "B1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "forgive",
     "ru": "прощать",
     "uz": "keçirmoq",
     "level": "A1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "apologize",
-    "ru": "извиняться / просить прощения",
-    "uz": "uzr söramoq",
+    "ru": "прощения",
+    "uz": "söramoq",
     "level": "A1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "insult",
-    "ru": "оскорблять / оскорбление",
-    "uz": "haqorat qilmoq / haqorat",
+    "ru": "оскорбление",
+    "uz": "haqorat",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "flatter",
-    "ru": "льстить / угодничать",
-    "uz": "xuşomad qilmoq",
+    "ru": "угодничать",
+    "uz": "qilmoq",
     "level": "B1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "stutter",
-    "ru": "заикаться / запинаться",
+    "ru": "запинаться",
     "uz": "duduqlanmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "groan",
-    "ru": "стонать / охать",
+    "ru": "охать",
     "uz": "inğramoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "cheer",
-    "ru": "подбадривать / одобрительно кричать",
-    "uz": "qöllab-quvvatlamoq / olqişlamoq",
+    "ru": "кричать",
+    "uz": "olqişlamoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "warn",
-    "ru": "предупреждать / предостерегать",
+    "ru": "предупреждать",
     "uz": "ogohlantirmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "глаголы_A2"
   },
   {
     "en": "demand",
-    "ru": "требовать / требование",
-    "uz": "talab qilmoq / talab",
-    "level": "A2",
-    "category": "Речь и общение"
+    "ru": "предложение",
+    "uz": "taklif",
+    "level": "B2",
+    "category": "экономика_рынки_B2"
   },
   {
     "en": "refuse",
-    "ru": "отказываться / отклонять",
-    "uz": "rad etmoq",
+    "ru": "отказываться",
+    "uz": "etmoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "глаголы_A2"
   },
   {
     "en": "agree",
     "ru": "соглашаться",
-    "uz": "rozi bölmoq",
-    "level": "A1",
-    "category": "Речь и общение"
+    "uz": "bölmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
   },
   {
     "en": "disagree",
-    "ru": "не соглашаться / возражать",
-    "uz": "rozi bölmaslik",
-    "level": "A1",
-    "category": "Речь и общение"
+    "ru": "соглашаться",
+    "uz": "bölmaslik",
+    "level": "B1",
+    "category": "дискуссия_B1"
   },
   {
     "en": "advise",
-    "ru": "советовать / давать совет",
-    "uz": "maslahat bermoq",
-    "level": "A1",
-    "category": "Речь и общение"
+    "ru": "советовать",
+    "uz": "bermoq",
+    "level": "A2",
+    "category": "глаголы_A2"
   },
   {
     "en": "blame",
-    "ru": "винить / возлагать вину",
+    "ru": "вину",
     "uz": "ayblamoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "justify",
-    "ru": "оправдывать / обосновывать",
+    "ru": "обосновывать",
     "uz": "oqlamoq",
     "level": "B1",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "comfort",
-    "ru": "утешать / успокаивать",
-    "uz": "yupatmoq / tasalli bermoq",
+    "ru": "успокаивать",
+    "uz": "bermoq",
     "level": "A2",
-    "category": "Речь и общение"
+    "category": "общение"
   },
   {
     "en": "flame",
     "ru": "пламя",
     "uz": "alanga",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "fire extinguisher",
@@ -17446,17 +17446,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "alarm",
-    "ru": "сигнализация / тревога",
-    "uz": "signalizatsiya / xavf signali",
+    "ru": "тревога",
+    "uz": "signali",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "siren",
     "ru": "сирена",
     "uz": "sirena",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "emergency exit",
@@ -17468,9 +17468,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "evacuation",
     "ru": "эвакуация",
-    "uz": "evakuatsiya / xavfsiz joyga köçiriş",
+    "uz": "köçiriş",
     "level": "B1",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "first aid kit",
@@ -17481,10 +17481,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "drown",
-    "ru": "тонуть / захлёбываться в воде",
+    "ru": "воде",
     "uz": "çökmoq",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "life jacket",
@@ -17495,73 +17495,73 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "lifeguard",
-    "ru": "спасатель на воде",
+    "ru": "воде",
     "uz": "qutqaruvçi",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "paramedic",
-    "ru": "фельдшер скорой помощи",
-    "uz": "feldşer / tibbiy xodim",
+    "ru": "помощи",
+    "uz": "xodim",
     "level": "B1",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "burn",
-    "ru": "ожог / обжечься",
-    "uz": "kuyiş / kuymoq",
+    "ru": "обжечься",
+    "uz": "kuymoq",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "fracture",
-    "ru": "перелом кости",
-    "uz": "suyak sinişi",
+    "ru": "кости",
+    "uz": "sinişi",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "dislocation",
-    "ru": "вывих сустава",
-    "uz": "böğin çiqişi",
+    "ru": "сустава",
+    "uz": "çiqişi",
     "level": "B1",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "sprain",
-    "ru": "растяжение связок",
-    "uz": "pay çözilişi",
+    "ru": "связок",
+    "uz": "çözilişi",
     "level": "B1",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "faint",
-    "ru": "падать в обморок / обморок",
-    "uz": "huşidan ketmoq / huşsizlik",
+    "ru": "обморок",
+    "uz": "huşsizlik",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "unconscious",
-    "ru": "без сознания / без чувств",
+    "ru": "чувств",
     "uz": "huşsiz",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "concussion",
-    "ru": "сотрясение мозга",
-    "uz": "miya çayqalişi",
+    "ru": "мозга",
+    "uz": "çayqalişi",
     "level": "B1",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "poisoning",
     "ru": "отравление",
     "uz": "zaharlaniş",
     "level": "A2",
-    "category": "Безопасность и ЧС"
+    "category": "ЧС"
   },
   {
     "en": "gas leak",
@@ -17586,17 +17586,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "jammed",
-    "ru": "заклинивший / заело (замок/дверь)",
-    "uz": "qisilib qolgan / tiqilgan",
+    "ru": "(замок/дверь)",
+    "uz": "tiqilgan",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "broken",
-    "ru": "сломанный / неисправный",
-    "uz": "buzilgan / singan",
+    "ru": "неисправный",
+    "uz": "singan",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "blown bulb",
@@ -17628,66 +17628,66 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "mold",
-    "ru": "плесень / грибок",
+    "ru": "грибок",
     "uz": "moğor",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "dampness",
-    "ru": "сырость / влажность в помещении",
-    "uz": "zaxlik / namlik",
+    "ru": "помещении",
+    "uz": "namlik",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "pliers",
-    "ru": "плоскогубцы / пассатижи",
-    "uz": "ombir / qisqiç",
+    "ru": "пассатижи",
+    "uz": "qisqiç",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "wrench",
-    "ru": "гаечный ключ",
-    "uz": "gayka kaliti",
+    "ru": "ключ",
+    "uz": "kaliti",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "nut",
     "ru": "гайка",
     "uz": "gayka",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "bolt",
     "ru": "болт",
     "uz": "bolt",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "washer",
-    "ru": "шайба (под гайку)",
+    "ru": "гайку)",
     "uz": "şayba",
     "level": "B1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "drill",
-    "ru": "дрель / сверлить",
-    "uz": "drel / parmalamoq",
+    "ru": "сверлить",
+    "uz": "parmalamoq",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "hacksaw",
-    "ru": "ножовка по металлу",
-    "uz": "temir arra",
+    "ru": "металлу",
+    "uz": "arra",
     "level": "B1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "electrical tape",
@@ -17698,24 +17698,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "sandpaper",
-    "ru": "наждачная бумага",
-    "uz": "jilvir qoğoz",
+    "ru": "бумага",
+    "uz": "qoğoz",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "paint",
-    "ru": "краска / красить",
-    "uz": "böyoq / böyamoq",
+    "ru": "красить",
+    "uz": "böyamoq",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "paintbrush",
-    "ru": "малярная кисть",
-    "uz": "möyqalam / çötka",
+    "ru": "кисть",
+    "uz": "çötka",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "paint roller",
@@ -17733,17 +17733,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "putty",
-    "ru": "шпатлёвка / замазка",
+    "ru": "замазка",
     "uz": "şpaklyovka",
     "level": "B1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "toolbox",
-    "ru": "ящик для инструментов",
-    "uz": "asboblar qutisi",
+    "ru": "инструментов",
+    "uz": "qutisi",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "tape measure",
@@ -17754,73 +17754,73 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "level",
-    "ru": "строительный уровень (ватерпас)",
-    "uz": "sath ölçagiçi",
+    "ru": "(ватерпас)",
+    "uz": "ölçagiçi",
     "level": "B1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "dismantle",
-    "ru": "разбирать на части / демонтировать",
-    "uz": "qismlarga ajratmoq",
+    "ru": "демонтировать",
+    "uz": "ajratmoq",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "assemble",
-    "ru": "собирать / монтировать конструкцию",
-    "uz": "yiğmoq / örnatmoq",
+    "ru": "конструкцию",
+    "uz": "örnatmoq",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "tighten",
-    "ru": "затягивать (болт или винт)",
-    "uz": "mahkamlamoq / qotirmoq",
+    "ru": "винт)",
+    "uz": "qotirmoq",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "loosen",
-    "ru": "ослаблять / раскручивать",
+    "ru": "раскручивать",
     "uz": "böşatmoq",
     "level": "A2",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "replace",
-    "ru": "заменять / ставить новую деталь",
+    "ru": "деталь",
     "uz": "almaştirmoq",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "fix",
-    "ru": "чинить / ремонтировать",
-    "uz": "tuzatmoq / ta’mirlamoq",
+    "ru": "ремонтировать",
+    "uz": "ta’mirlamoq",
     "level": "A1",
-    "category": "Ремонт и дом"
+    "category": "дом"
   },
   {
     "en": "deposit",
-    "ru": "банковский вклад / депозит",
-    "uz": "omonat / depozit",
-    "level": "A2",
-    "category": "Финансы и жильё"
+    "ru": "вклад",
+    "uz": "omonat",
+    "level": "B2",
+    "category": "банкинг"
   },
   {
     "en": "lend",
-    "ru": "давать в долг / одалживать",
-    "uz": "qarz bermoq",
+    "ru": "взаймы",
+    "uz": "bermoq",
     "level": "A2",
-    "category": "Финансы и жильё"
+    "category": "глаголы_A2"
   },
   {
     "en": "borrow",
-    "ru": "брать в долг / занимать",
-    "uz": "qarz olmoq",
+    "ru": "взаймы",
+    "uz": "olmoq",
     "level": "A2",
-    "category": "Финансы и жильё"
+    "category": "глаголы_A2"
   },
   {
     "en": "utility bill",
@@ -17859,31 +17859,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "installment",
-    "ru": "рассрочка / платёж частями",
-    "uz": "bölib tölaş",
+    "ru": "частями",
+    "uz": "tölaş",
     "level": "B1",
-    "category": "Финансы и жильё"
+    "category": "жильё"
   },
   {
     "en": "penalty",
-    "ru": "денежный штраф / пеня",
-    "uz": "jarima / penya",
-    "level": "A2",
-    "category": "Финансы и жильё"
+    "ru": "казнь",
+    "uz": "jazosi",
+    "level": "C1",
+    "category": "право"
   },
   {
     "en": "cashless",
-    "ru": "безналичный расчёт",
-    "uz": "naqdsiz hisob-kitob",
+    "ru": "расчёт",
+    "uz": "hisob-kitob",
     "level": "A2",
-    "category": "Финансы и жильё"
+    "category": "жильё"
   },
   {
     "en": "balance",
-    "ru": "баланс / остаток на счёте",
-    "uz": "hisob qoldiği / balans",
+    "ru": "счёте",
+    "uz": "balans",
     "level": "A2",
-    "category": "Финансы и жильё"
+    "category": "жильё"
   },
   {
     "en": "bank commission",
@@ -17901,10 +17901,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "eviction",
-    "ru": "выселение из жилья",
-    "uz": "uydan çiqariş",
+    "ru": "жилья",
+    "uz": "çiqariş",
     "level": "B1",
-    "category": "Финансы и жильё"
+    "category": "жильё"
   },
   {
     "en": "maintenance fee",
@@ -17950,10 +17950,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "layover",
-    "ru": "пересадка между рейсами / стыковка",
-    "uz": "oraliq töxtaş / samolyot almaştiriş",
+    "ru": "стыковка",
+    "uz": "almaştiriş",
     "level": "B1",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "departure gate",
@@ -17992,31 +17992,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "runway",
-    "ru": "взлётно-посадочная полоса",
-    "uz": "uçiş-qöniş yölagi",
+    "ru": "полоса",
+    "uz": "yölagi",
     "level": "B1",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "takeoff",
-    "ru": "взлёт самолёта",
-    "uz": "havoga kötariliş",
+    "ru": "самолёта",
+    "uz": "kötariliş",
     "level": "A2",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "landing",
-    "ru": "посадка самолёта / приземление",
+    "ru": "приземление",
     "uz": "qöniş",
     "level": "A2",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "turbulence",
-    "ru": "турбулентность / болтанка",
-    "uz": "turbulentlik / çayqaliş",
+    "ru": "болтанка",
+    "uz": "çayqaliş",
     "level": "B1",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "flight attendant",
@@ -18055,10 +18055,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "track",
-    "ru": "железнодорожный путь / колея",
-    "uz": "temiryöl izi",
+    "ru": "колея",
+    "uz": "izi",
     "level": "A2",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "train compartment",
@@ -18069,10 +18069,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "berth",
-    "ru": "спальное место / полка в поезде",
-    "uz": "yotoq örni",
+    "ru": "поезде",
+    "uz": "örni",
     "level": "A2",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "train conductor",
@@ -18083,10 +18083,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "timetable",
-    "ru": "расписание занятий / уроков",
-    "uz": "dars jadvali",
+    "ru": "уроков",
+    "uz": "jadvali",
     "level": "A1",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "round-trip ticket",
@@ -18132,24 +18132,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "destination",
-    "ru": "пункт назначения",
-    "uz": "borar manzil",
+    "ru": "назначения",
+    "uz": "manzil",
     "level": "A2",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "announcement",
-    "ru": "объявление по громкой связи",
-    "uz": "e’lon / diktor xabari",
+    "ru": "связи",
+    "uz": "xabari",
     "level": "A2",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "boarding",
-    "ru": "посадка на рейс/поезд",
-    "uz": "çiqiş / miniş",
+    "ru": "рейс/поезд",
+    "uz": "miniş",
     "level": "A1",
-    "category": "Транспорт и поездки"
+    "category": "поездки"
   },
   {
     "en": "miss a flight",
@@ -18167,10 +18167,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "semester",
-    "ru": "семестр / полугодие",
+    "ru": "полугодие",
     "uz": "semestr",
     "level": "A2",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "cheat sheet",
@@ -18188,10 +18188,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "recess",
-    "ru": "школьная перемена",
+    "ru": "перемена",
     "uz": "tanaffus",
     "level": "A1",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "skip classes",
@@ -18216,10 +18216,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "retake",
-    "ru": "пересдача экзамена",
-    "uz": "qayta topşiriş",
+    "ru": "экзамена",
+    "uz": "topşiriş",
     "level": "A2",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "lecture notes",
@@ -18233,21 +18233,21 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "одноклассник",
     "uz": "sinfdoş",
     "level": "A1",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "groupmate",
     "ru": "одногруппник",
     "uz": "guruhdoş",
     "level": "A1",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "textbook",
     "ru": "учебник",
     "uz": "darslik",
     "level": "A1",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "pencil case",
@@ -18275,14 +18275,14 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "репетитор",
     "uz": "repetitor",
     "level": "A2",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "absent",
-    "ru": "отсутствующий (на уроке)",
-    "uz": "qatnaşmayotgan / yöq",
+    "ru": "уроке)",
+    "uz": "yöq",
     "level": "A1",
-    "category": "Образование и учёба"
+    "category": "учёба"
   },
   {
     "en": "raise one's hand",
@@ -18324,70 +18324,70 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "микрофон",
     "uz": "mikrofon",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "webcam",
     "ru": "веб-камера",
     "uz": "veb-kamera",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "monitor",
-    "ru": "монитор / дисплей",
-    "uz": "monitor / ekran",
+    "ru": "дисплей",
+    "uz": "ekran",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "cable",
-    "ru": "кабель / провод",
-    "uz": "kabel / sim",
+    "ru": "зарядки",
+    "uz": "kabeli",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "restart",
-    "ru": "перезагрузка / перезагрузить",
-    "uz": "qayta işga tuşirmoq",
+    "ru": "перезагрузить",
+    "uz": "tuşirmoq",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "freeze",
-    "ru": "зависнуть (о компьютере/экране)",
-    "uz": "qotib qolmoq",
+    "ru": "компьютере/экране)",
+    "uz": "qolmoq",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "download",
-    "ru": "скачивать (из сети)",
-    "uz": "yuklab olmoq",
-    "level": "A1",
-    "category": "Гаджеты и IT"
+    "ru": "скачивать",
+    "uz": "olmoq",
+    "level": "A2",
+    "category": "гаджеты_интернет"
   },
   {
     "en": "upload",
-    "ru": "загружать (в интернет/сеть)",
-    "uz": "internetga yuklamoq",
+    "ru": "сеть)",
+    "uz": "yuklamoq",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "гаджеты_интернет"
   },
   {
     "en": "username",
-    "ru": "логин / имя пользователя",
-    "uz": "foydalanuvçi nomi",
+    "ru": "пользователя",
+    "uz": "nomi",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "account",
-    "ru": "учётная запись / аккаунт",
-    "uz": "akkaunt / hisob qaydnomasi",
-    "level": "A1",
-    "category": "Гаджеты и IT"
+    "ru": "учитывать",
+    "uz": "olmoq",
+    "level": "B1",
+    "category": "Коллокации"
   },
   {
     "en": "browser tab",
@@ -18407,36 +18407,36 @@ window.LINGUA_STARTER_WORDS = [
     "en": "delete",
     "ru": "удалять",
     "uz": "öçirmoq",
-    "level": "A1",
-    "category": "Гаджеты и IT"
+    "level": "A2",
+    "category": "гаджеты_интернет"
   },
   {
     "en": "save",
-    "ru": "сохранять (файл/документ)",
+    "ru": "(файл/документ)",
     "uz": "saqlamoq",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "paste",
-    "ru": "вставлять (скопированное)",
+    "ru": "(скопированное)",
     "uz": "joylaştirmoq",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "cut",
-    "ru": "вырезать (текст/файл)",
-    "uz": "qirqib olmoq",
+    "ru": "(текст/файл)",
+    "uz": "olmoq",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "undo",
-    "ru": "отменить действие",
-    "uz": "bekor qilmoq",
+    "ru": "действие",
+    "uz": "qilmoq",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "search bar",
@@ -18447,10 +18447,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "settings",
-    "ru": "настройки устройства",
+    "ru": "устройства",
     "uz": "sozlamalar",
     "level": "A1",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "file folder",
@@ -18468,31 +18468,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "notification",
-    "ru": "уведомление / оповещение",
+    "ru": "оповещение",
     "uz": "bildirişnoma",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "touchscreen",
-    "ru": "сенсорный экран",
-    "uz": "sensorli ekran",
+    "ru": "экран",
+    "uz": "ekran",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "update",
-    "ru": "обновление / обновить систему",
-    "uz": "yangilaniş / yangilamoq",
-    "level": "A2",
-    "category": "Гаджеты и IT"
+    "ru": "по",
+    "uz": "yangilaş",
+    "level": "B2",
+    "category": "сети"
   },
   {
     "en": "antivirus",
-    "ru": "антивирусная программа",
+    "ru": "программа",
     "uz": "antivirus",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "Wi-Fi network",
@@ -18503,10 +18503,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "screenshot",
-    "ru": "скриншот / снимок экрана",
-    "uz": "ekran surati",
+    "ru": "экрана",
+    "uz": "surati",
     "level": "A2",
-    "category": "Гаджеты и IT"
+    "category": "IT"
   },
   {
     "en": "silent mode",
@@ -18573,10 +18573,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "dice",
-    "ru": "игральные кости / кубики",
+    "ru": "кубики",
     "uz": "zarlar",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "deck of cards",
@@ -18601,10 +18601,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bait",
-    "ru": "наживка / приманка для рыбы",
-    "uz": "xöm / yem",
+    "ru": "рыбы",
+    "uz": "yem",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "fish hook",
@@ -18625,28 +18625,28 @@ window.LINGUA_STARTER_WORDS = [
     "ru": "бинокль",
     "uz": "durbin",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "sunscreen",
-    "ru": "солнцезащитный крем",
-    "uz": "quyoşdan saqlovçi krem",
+    "ru": "крем",
+    "uz": "krem",
     "level": "A2",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "souvenir",
-    "ru": "сувенир / памятный подарок",
-    "uz": "esdalik sovğa / suvenir",
+    "ru": "подарок",
+    "uz": "suvenir",
     "level": "A1",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "backpacking",
-    "ru": "пеший туризм с рюкзаком",
-    "uz": "ryukzakli sayohat",
+    "ru": "рюкзаком",
+    "uz": "sayohat",
     "level": "B1",
-    "category": "Спорт и досуг"
+    "category": "досуг"
   },
   {
     "en": "camp stove",
@@ -18657,52 +18657,52 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "citizen",
-    "ru": "гражданин / гражданка",
+    "ru": "гражданка",
     "uz": "fuqaro",
     "level": "A2",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "handcuffs",
     "ru": "наручники",
     "uz": "kişan",
     "level": "A2",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "arrest",
-    "ru": "арест / арестовывать",
-    "uz": "hibsga oliş / qamoqqa oliş",
-    "level": "A2",
-    "category": "Право и государство"
+    "ru": "арестовывать",
+    "uz": "olmoq",
+    "level": "B1",
+    "category": "закон_право_B1"
   },
   {
     "en": "detention",
-    "ru": "задержание / содержание под стражей",
-    "uz": "uşlab turiş",
-    "level": "B1",
-    "category": "Право и государство"
+    "ru": "задержание",
+    "uz": "oliş",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "search",
-    "ru": "обыск / личный досмотр",
-    "uz": "tintuv / tintuv ötkaziş",
-    "level": "B1",
-    "category": "Право и государство"
+    "ru": "поиск",
+    "uz": "qidiruv",
+    "level": "B2",
+    "category": "алгоритмы"
   },
   {
     "en": "trial",
-    "ru": "судебный процесс / разбирательство",
-    "uz": "sud jarayoni",
+    "ru": "разбирательство",
+    "uz": "jarayoni",
     "level": "B1",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "bribe",
-    "ru": "взятка / подкуп",
-    "uz": "pora",
-    "level": "B1",
-    "category": "Право и государство"
+    "ru": "взятка/подкуп",
+    "uz": "beriş/pora",
+    "level": "B2",
+    "category": "юриспруденция"
   },
   {
     "en": "official report",
@@ -18713,10 +18713,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "complaint",
-    "ru": "жалоба / заявление о правонарушении",
-    "uz": "şikoyat / ariza",
-    "level": "A2",
-    "category": "Право и государство"
+    "ru": "претензия/жалоба",
+    "uz": "xati",
+    "level": "B1",
+    "category": "бизнес_этикет_B1"
   },
   {
     "en": "customs duty",
@@ -18741,24 +18741,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "illegal",
-    "ru": "незаконный / нелегальный",
+    "ru": "нелегальный",
     "uz": "noqonuniy",
     "level": "A2",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "legal",
-    "ru": "законный / легальный",
+    "ru": "легальный",
     "uz": "qonuniy",
     "level": "A2",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "investigation",
-    "ru": "следствие / расследование",
+    "ru": "расследование",
     "uz": "tergov",
     "level": "B1",
-    "category": "Право и государство"
+    "category": "государство"
   },
   {
     "en": "give up",
@@ -19245,10 +19245,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "moreover",
-    "ru": "сверх того / кроме того",
-    "uz": "uning ustiga / bundan taşqari",
+    "ru": "того",
+    "uz": "taşqari",
     "level": "B2",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "on the contrary",
@@ -19259,17 +19259,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "whereas",
-    "ru": "тогда как / в то время как",
-    "uz": "holbuki / vaholanki",
+    "ru": "как",
+    "uz": "vaholanki",
     "level": "B2",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "thus",
-    "ru": "таким образом / итак",
-    "uz": "şunday qilib / demak",
+    "ru": "итак",
+    "uz": "demak",
     "level": "B2",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "in spite of",
@@ -19280,10 +19280,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "despite",
-    "ru": "вопреки / несмотря на",
+    "ru": "на",
     "uz": "qaramay",
     "level": "B1",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "even though",
@@ -19308,17 +19308,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "regarding",
-    "ru": "касательно / относительно",
-    "uz": "borasida / tegişli ravişda",
+    "ru": "относительно",
+    "uz": "ravişda",
     "level": "B2",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "concerning",
-    "ru": "относительно / по поводу",
-    "uz": "töğrisida / xususida",
+    "ru": "поводу",
+    "uz": "xususida",
     "level": "B2",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "as a matter of fact",
@@ -19343,10 +19343,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "otherwise",
-    "ru": "иначе / в противном случае",
-    "uz": "aks holda / yöqsa",
+    "ru": "случае",
+    "uz": "yöqsa",
     "level": "B1",
-    "category": "Связки и логика речи"
+    "category": "речи"
   },
   {
     "en": "regardless of",
@@ -19413,17 +19413,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "hire",
-    "ru": "нанимать на работу",
-    "uz": "işga olmoq / yollamoq",
+    "ru": "работу",
+    "uz": "yollamoq",
     "level": "B1",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "dismissal",
-    "ru": "увольнение / освобождение от должности",
-    "uz": "işdan böşatiliş",
+    "ru": "должности",
+    "uz": "böşatiliş",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "severance pay",
@@ -19434,10 +19434,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "demotion",
-    "ru": "понижение в должности",
-    "uz": "lavozim tuşişi",
+    "ru": "должности",
+    "uz": "tuşişi",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "salary review",
@@ -19455,10 +19455,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "bonus",
-    "ru": "денежная премия / надбавка",
-    "uz": "mukofot puli / ustama",
+    "ru": "надбавка",
+    "uz": "ustama",
     "level": "B1",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "shift work",
@@ -19483,17 +19483,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "flexitime",
-    "ru": "гибкий рабочий график",
-    "uz": "moslaşuvçan iş vaqti",
+    "ru": "график",
+    "uz": "vaqti",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "workload",
-    "ru": "рабочая нагрузка / объём работы",
-    "uz": "iş hajmi / iş yuki",
+    "ru": "работы",
+    "uz": "yuki",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "performance appraisal",
@@ -19504,38 +19504,38 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "delegation",
-    "ru": "делегирование полномочий",
-    "uz": "vakolatlarni topşiriş",
+    "ru": "полномочий",
+    "uz": "topşiriş",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "subordinate",
     "ru": "подчинённый",
-    "uz": "qöl ostidagi xodim",
+    "uz": "xodim",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "headquarters",
-    "ru": "головной офис / штаб-квартира",
-    "uz": "boş ofis / qarorgoh",
+    "ru": "штаб-квартира",
+    "uz": "qarorgoh",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "department",
-    "ru": "отдел / департамент",
-    "uz": "bölim / boşqarma",
+    "ru": "департамент",
+    "uz": "boşqarma",
     "level": "B1",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "reschedule",
-    "ru": "переносить встречу на другое время",
-    "uz": "vaqtini özgartirmoq",
+    "ru": "время",
+    "uz": "özgartirmoq",
     "level": "B1",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "minutes of meeting",
@@ -19546,17 +19546,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "agenda",
-    "ru": "повестка дня / регламент заседания",
-    "uz": "kun tartibi",
+    "ru": "заседания",
+    "uz": "tartibi",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "strike",
-    "ru": "забастовка работников",
-    "uz": "iş taşlaş",
+    "ru": "работников",
+    "uz": "taşlaş",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "sick leave",
@@ -19581,24 +19581,24 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "burnout",
-    "ru": "профессиональное выгорание",
-    "uz": "kasbiy çarçoq / söniş",
+    "ru": "выгорание",
+    "uz": "söniş",
     "level": "B2",
-    "category": "Карьера и офис"
+    "category": "офис"
   },
   {
     "en": "contagious",
-    "ru": "заразный / инфекционный",
+    "ru": "инфекционный",
     "uz": "yuqumli",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "acute",
-    "ru": "острый (о боли / приступе)",
+    "ru": "приступе)",
     "uz": "ötkir",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "heart rate",
@@ -19610,9 +19610,9 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "immunity",
     "ru": "иммунитет",
-    "uz": "immunitet",
-    "level": "B2",
-    "category": "Медицина и здоровье"
+    "uz": "daxlsizligi",
+    "level": "C1",
+    "category": "дипломатия"
   },
   {
     "en": "immune system",
@@ -19623,129 +19623,129 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "anesthesia",
-    "ru": "анестезия / наркоз",
-    "uz": "anesteziya / oğriqsizlantiriş",
+    "ru": "наркоз",
+    "uz": "oğriqsizlantiriş",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "rehabilitation",
-    "ru": "реабилитация / восстановление",
-    "uz": "reabilitatsiya / tiklaniş",
+    "ru": "восстановление",
+    "uz": "tiklaniş",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "vaccine",
-    "ru": "вакцина / прививочный препарат",
+    "ru": "препарат",
     "uz": "vaksina",
     "level": "B1",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "vaccination",
-    "ru": "вакцинация / прививка",
-    "uz": "emlaş / vaksina qiliş",
+    "ru": "прививка",
+    "uz": "qiliş",
     "level": "B1",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "insomnia",
     "ru": "бессонница",
     "uz": "uyqusizlik",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "therapy",
-    "ru": "терапия / курс лечения",
-    "uz": "terapiya / davolaş",
+    "ru": "лечения",
+    "uz": "davolaş",
     "level": "B1",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "physician",
-    "ru": "врач-терапевт / лечащий доктор",
-    "uz": "şifokor / terapevt",
+    "ru": "доктор",
+    "uz": "terapevt",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "diagnosis",
     "ru": "диагноз",
     "uz": "taşxis",
     "level": "B1",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "diagnose",
-    "ru": "ставить диагноз / диагностировать",
-    "uz": "taşxis qöymoq",
+    "ru": "диагностировать",
+    "uz": "qöymoq",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "syndrome",
     "ru": "синдром",
     "uz": "sindrom",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "disorder",
-    "ru": "расстройство / нарушение функции",
-    "uz": "buziliş / xastalik",
+    "ru": "функции",
+    "uz": "xastalik",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "inflammation",
-    "ru": "воспаление / воспалительный процесс",
+    "ru": "процесс",
     "uz": "yalliğlaniş",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "tumor",
     "ru": "опухоль",
     "uz": "ösma",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "benign",
-    "ru": "доброкачественный (об опухоли)",
+    "ru": "опухоли)",
     "uz": "xavfsiz",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "malignant",
-    "ru": "злокачественный (об опухоли)",
+    "ru": "опухоли)",
     "uz": "xavfli",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "outpatient",
-    "ru": "амбулаторный пациент",
-    "uz": "ambulator bemor",
+    "ru": "пациент",
+    "uz": "bemor",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "inpatient",
-    "ru": "стационарный больной",
-    "uz": "statsionar bemor",
+    "ru": "больной",
+    "uz": "bemor",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "ward",
-    "ru": "больничная палата",
+    "ru": "палата",
     "uz": "palata",
     "level": "B1",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "intensive care",
@@ -19757,51 +19757,51 @@ window.LINGUA_STARTER_WORDS = [
   {
     "en": "nausea",
     "ru": "тошнота",
-    "uz": "köngil aynişi",
+    "uz": "aynişi",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "dizziness",
     "ru": "головокружение",
-    "uz": "boş aylanişi",
+    "uz": "aylanişi",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "blindness",
     "ru": "слепота",
     "uz": "körlik",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "deafness",
     "ru": "глухота",
     "uz": "karlik",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "fatigue",
-    "ru": "хроническая усталость / утомляемость",
-    "uz": "çarçoq / toliqiş",
+    "ru": "утомляемость",
+    "uz": "toliqiş",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "relapse",
-    "ru": "рецидив болезни / ухудшение",
+    "ru": "ухудшение",
     "uz": "qaytaniş",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "genetic",
-    "ru": "генетический / наследственный",
-    "uz": "irsiy / genetik",
+    "ru": "наследственный",
+    "uz": "genetik",
     "level": "B2",
-    "category": "Медицина и здоровье"
+    "category": "здоровье"
   },
   {
     "en": "breaking news",
@@ -19812,17 +19812,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "broadcast",
-    "ru": "трансляция / передавать в эфир",
-    "uz": "eşittiriş / efirga uzatmoq",
-    "level": "B1",
-    "category": "Медиа и информация"
+    "ru": "рассылка",
+    "uz": "tarqatiş",
+    "level": "B2",
+    "category": "сети"
   },
   {
     "en": "viral",
-    "ru": "вирусный (о контенте / видео)",
-    "uz": "virusli / tez tarqaluvçi",
+    "ru": "видео)",
+    "uz": "tarqaluvçi",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "credible source",
@@ -19833,31 +19833,31 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "clickbait",
-    "ru": "кликбейт / завлекающий заголовок",
+    "ru": "заголовок",
     "uz": "klikbeyt",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "subscriber",
     "ru": "подписчик",
     "uz": "obunaçi",
     "level": "B1",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "subscription",
     "ru": "подписка",
     "uz": "obuna",
     "level": "B1",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "advertisement",
-    "ru": "реклама / рекламное объявление",
-    "uz": "reklama / e’lon",
+    "ru": "объявление",
+    "uz": "e’lon",
     "level": "B1",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "opinion poll",
@@ -19875,17 +19875,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "coverage",
-    "ru": "освещение событий в СМИ",
+    "ru": "СМИ",
     "uz": "yoritiş",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "spokesperson",
-    "ru": "пресс-секретарь / официальный представитель",
-    "uz": "matbuot kotibi",
+    "ru": "представитель",
+    "uz": "kotibi",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "press conference",
@@ -19903,59 +19903,59 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "columnist",
-    "ru": "обозреватель / постоянный автор колонки",
+    "ru": "колонки",
     "uz": "şarhlovçi",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "editorial",
-    "ru": "редакционная статья / передовица",
-    "uz": "tahririyat maqolasi",
+    "ru": "передовица",
+    "uz": "maqolasi",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "objective",
-    "ru": "объективный / беспристрастный",
-    "uz": "xolis / ob’yektiv",
+    "ru": "беспристрастный",
+    "uz": "ob’yektiv",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "subjective",
-    "ru": "субъективный / предвзятый",
+    "ru": "предвзятый",
     "uz": "sub’yektiv",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "commercial",
-    "ru": "телевизионная реклама / видеоролик",
-    "uz": "televizion reklama",
+    "ru": "видеоролик",
+    "uz": "reklama",
     "level": "B1",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "sponsorship",
-    "ru": "спонсорство / финансовая поддержка",
+    "ru": "поддержка",
     "uz": "homiylik",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "influencer",
-    "ru": "инфлюенсер / лидер мнений",
-    "uz": "bloger / ta’sir körsatuvçi",
+    "ru": "мнений",
+    "uz": "körsatuvçi",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "feed",
-    "ru": "новостная лента (в соцсетях)",
-    "uz": "yangiliklar tasmasi",
+    "ru": "соцсетях)",
+    "uz": "tasmasi",
     "level": "B1",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "live stream",
@@ -19966,52 +19966,52 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "misinformation",
-    "ru": "дезинформация / ложные сведения",
-    "uz": "notöğri ma’lumot",
+    "ru": "сведения",
+    "uz": "ma’lumot",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "slander",
-    "ru": "клевета (устная)",
+    "ru": "(устная)",
     "uz": "tuhmat",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "copyright",
-    "ru": "авторское право",
-    "uz": "mualliflik huquqi",
-    "level": "B1",
-    "category": "Медиа и информация"
+    "ru": "право",
+    "uz": "huquqi",
+    "level": "B2",
+    "category": "юриспруденция"
   },
   {
     "en": "plagiarism",
-    "ru": "плагиат / присвоение авторства",
-    "uz": "plagiat / mualliflikni öğirlaş",
+    "ru": "авторства",
+    "uz": "öğirlaş",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "quote",
-    "ru": "цитата / цитировать",
-    "uz": "iqtibos / iqtibos keltirmoq",
+    "ru": "цитировать",
+    "uz": "keltirmoq",
     "level": "B1",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "tabloid",
-    "ru": "жёлтая пресса / бульварная газета",
-    "uz": "sariq matbuot",
+    "ru": "газета",
+    "uz": "matbuot",
     "level": "B2",
-    "category": "Медиа и информация"
+    "category": "информация"
   },
   {
     "en": "recycling",
-    "ru": "переработка отходов / вторсырья",
-    "uz": "qayta işlaş",
+    "ru": "вторсырья",
+    "uz": "işlaş",
     "level": "B1",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "global warming",
@@ -20036,10 +20036,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "emission",
-    "ru": "выбросы в атмосферу / эмиссия",
-    "uz": "çiqindilar / ajralma",
+    "ru": "атмосферу",
+    "uz": "ajralişi",
     "level": "B2",
-    "category": "Экология и общество"
+    "category": "экология_B2"
   },
   {
     "en": "waste management",
@@ -20050,17 +20050,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "eco-friendly",
-    "ru": "экологически чистый / безопасный",
-    "uz": "ekologik toza",
+    "ru": "безопасный",
+    "uz": "toza",
     "level": "B1",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "sustainability",
-    "ru": "устойчивое развитие / экологичность",
+    "ru": "экологичность",
     "uz": "barqarorlik",
     "level": "B2",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "natural disaster",
@@ -20078,17 +20078,17 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "volunteering",
-    "ru": "волонтёрство / добровольческая деятельность",
+    "ru": "деятельность",
     "uz": "köngillilik",
     "level": "B1",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "charity",
-    "ru": "благотворительность / благотворительный фонд",
+    "ru": "фонд",
     "uz": "xayriya",
     "level": "B1",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "non-profit organization",
@@ -20099,10 +20099,10 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "prejudice",
-    "ru": "предубеждение / предрассудок",
-    "uz": "noxolislik / xurofot",
-    "level": "B2",
-    "category": "Экология и общество"
+    "ru": "прав",
+    "uz": "holda",
+    "level": "C1",
+    "category": "юриспруденция"
   },
   {
     "en": "social welfare",
@@ -20113,150 +20113,150 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "community",
-    "ru": "местное сообщество / община",
-    "uz": "jamoa / hamjamiyat",
+    "ru": "община",
+    "uz": "hamjamiyat",
     "level": "B1",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "activist",
-    "ru": "общественный активист",
-    "uz": "faol / faoliyatçi",
+    "ru": "активист",
+    "uz": "faoliyatçi",
     "level": "B2",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "protest",
-    "ru": "акция протеста / митинг",
-    "uz": "norozilik namoyişi",
+    "ru": "митинг",
+    "uz": "namoyişi",
     "level": "B1",
-    "category": "Экология и общество"
+    "category": "общество"
   },
   {
     "en": "petition",
-    "ru": "петиция / коллективное обращение",
-    "uz": "petitsiya / jamoaviy murojaat",
-    "level": "B2",
-    "category": "Экология и общество"
+    "ru": "ходатайство",
+    "uz": "iltimosnoma/petitsiya",
+    "level": "C1",
+    "category": "общество"
   },
   {
     "en": "hesitation",
-    "ru": "нерешительность / колебание",
+    "ru": "колебание",
     "uz": "ikkilaniş",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "compassion",
-    "ru": "сострадание / милосердие",
+    "ru": "милосердие",
     "uz": "rahm-şafqat",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "dignity",
-    "ru": "человеческое достоинство / честь",
+    "ru": "честь",
     "uz": "qadr-qimmat",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "despair",
-    "ru": "отчаяние / безысходность",
-    "uz": "umidsizlik / noumidlik",
+    "ru": "безысходность",
+    "uz": "noumidlik",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "self-esteem",
-    "ru": "самооценка / уважение к себе",
-    "uz": "öziga baho beriş",
+    "ru": "себе",
+    "uz": "beriş",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "overwhelm",
-    "ru": "ошеломлять / переполнять (эмоциями)",
-    "uz": "lol qoldirmoq / bosib ketmoq",
+    "ru": "(эмоциями)",
+    "uz": "ketmoq",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "remorse",
-    "ru": "раскаяние / угрызения совести",
-    "uz": "puşaymonlik / vijdon azobi",
+    "ru": "совести",
+    "uz": "azobi",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "nostalgia",
-    "ru": "ностальгия / тоска по прошлому",
-    "uz": "soğinç / nostalgiya",
+    "ru": "прошлому",
+    "uz": "nostalgiya",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "indifferent",
-    "ru": "равнодушный / безразличный",
-    "uz": "befarq / loqayd",
+    "ru": "безразличный",
+    "uz": "loqayd",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "skeptical",
-    "ru": "скептический / недоверчивый",
-    "uz": "şubhali / işonçsiz",
+    "ru": "недоверчивый",
+    "uz": "işonçsiz",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "passionate",
-    "ru": "страстный / увлечённый делом",
-    "uz": "ehtirosli / qizğin",
+    "ru": "делом",
+    "uz": "qizğin",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "irritable",
-    "ru": "раздражительный / вспыльчивый",
-    "uz": "jahldor / tez asabiylaşadigan",
+    "ru": "вспыльчивый",
+    "uz": "asabiylaşadigan",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "impulsive",
-    "ru": "импульсивный / порывистый",
-    "uz": "ehtirosga beriluvçan / öylamay harakat qiluvçi",
+    "ru": "порывистый",
+    "uz": "qiluvçi",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "indecisive",
-    "ru": "нерешительный / мнительный",
+    "ru": "мнительный",
     "uz": "qat’iyatsiz",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "self-conscious",
-    "ru": "застенчивый / неловкий",
-    "uz": "uyatçan / iymandigan",
+    "ru": "неловкий",
+    "uz": "iymandigan",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "intuition",
-    "ru": "интуиция / внутреннее чутьё",
-    "uz": "içki sezgi / intuitsiya",
+    "ru": "чутьё",
+    "uz": "intuitsiya",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "insight",
-    "ru": "озарение / глубокое понимание сути",
-    "uz": "teran anglaş / tuşuniş",
+    "ru": "сути",
+    "uz": "tuşuniş",
     "level": "B2",
-    "category": "Психология и личность"
+    "category": "личность"
   },
   {
     "en": "mood swings",
@@ -20271,5 +20271,13354 @@ window.LINGUA_STARTER_WORDS = [
     "uz": "hissiy intellekt",
     "level": "B2",
     "category": "Психология и личность"
+  },
+  {
+    "en": "aberration",
+    "ru": "отклонение/аберрация",
+    "uz": "çiqiş",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "abnegation",
+    "ru": "самоотречение/отказ",
+    "uz": "keçiş/fidoiylik",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "abstruse",
+    "ru": "труднопонимаемый/заумный",
+    "uz": "qiyin/murakkab",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "acrimonious",
+    "ru": "язвительный/желчный",
+    "uz": "zaharxanda/aççiq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "acumen",
+    "ru": "проницательность/сообразительность",
+    "uz": "zehn/farosat/idrok",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "adulation",
+    "ru": "лесть/раболепие",
+    "uz": "xuşomadgöylik/laganbardorlik",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "alacrity",
+    "ru": "готовность/рвение",
+    "uz": "ğayrat/şijoat",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "anachronistic",
+    "ru": "анахроничный/устаревший",
+    "uz": "zid/eskirgan",
+    "level": "C1",
+    "category": "литература"
+  },
+  {
+    "en": "anomalous",
+    "ru": "аномальный/ненормальный",
+    "uz": "taşqari",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "antithesis",
+    "ru": "антитеза/противоположность",
+    "uz": "antiteza/qarama-qarşilik",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "apocryphal",
+    "ru": "недостоверный/сомнительный",
+    "uz": "şubhali/töqima",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "apposite",
+    "ru": "подходящий/уместный",
+    "uz": "muvofiq/örinli",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "approbation",
+    "ru": "одобрение/признание",
+    "uz": "ma'qullaş/e'tirof",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "arcane",
+    "ru": "тайный/скрытый",
+    "uz": "ma'lum",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "archetype",
+    "ru": "архетип/первообраз",
+    "uz": "namuna",
+    "level": "C1",
+    "category": "литература"
+  },
+  {
+    "en": "arrogate",
+    "ru": "притязать",
+    "uz": "qilmoq/özlaştirmoq",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "ascetic",
+    "ru": "аскетический/воздержанный",
+    "uz": "dunyoçilik",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "assiduous",
+    "ru": "усердный/прилежный",
+    "uz": "tirişqoq/mehnatkaş",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "attenuate",
+    "ru": "ослаблять/смягчать",
+    "uz": "kuçsizlantirmoq/zaiflaştirmoq",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "audacious",
+    "ru": "дерзкий/смелый",
+    "uz": "jur'atli/dovyurak",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "austere",
+    "ru": "строгий/аскетичный",
+    "uz": "qattiqqöl/oddiy/tejamkor",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "aver",
+    "ru": "утверждать/доказывать",
+    "uz": "ta'kidlamoq/tasdiqlamoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "banal",
+    "ru": "банальный/тривиальный",
+    "uz": "çiqqan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "belligerent",
+    "ru": "воинствующий/агрессивный",
+    "uz": "uruşqoq/tajovuzkor",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "bombastic",
+    "ru": "высокопарный/напыщенный",
+    "uz": "balandparvoz/dabdabali",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "calumny",
+    "ru": "сведения",
+    "uz": "tuhmat/böhton",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "camaraderie",
+    "ru": "товарищество/братство",
+    "uz": "döstlik/birdamlik",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "capitulate",
+    "ru": "капитулировать/сдаваться",
+    "uz": "bermoq",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "castigate",
+    "ru": "критиковать",
+    "uz": "qilmoq/jazolamoq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "caustic",
+    "ru": "едкий/саркастичный",
+    "uz": "aççiq/kinoyali",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "chicanery",
+    "ru": "крючкотворство/уловки",
+    "uz": "hiyla-nayrang/aldov",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "circumlocution",
+    "ru": "иносказание/многословие",
+    "uz": "aylantiriş/pasticomlik",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "coalesce",
+    "ru": "объединяться/сливаться",
+    "uz": "birlaşmoq/qöşilmoq",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "cogent",
+    "ru": "убедительный/веский",
+    "uz": "işonarli/asosli",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "commensurate",
+    "ru": "соизмеримый/соответствующий",
+    "uz": "keluvçi",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "compunction",
+    "ru": "совести/раскаяние",
+    "uz": "azobi/puşaymonlik",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "concomitant",
+    "ru": "сопутствующий/одновременный",
+    "uz": "keluvçi",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "condone",
+    "ru": "с",
+    "uz": "yummoq/keçirmoq",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "connoisseur",
+    "ru": "знаток/ценитель",
+    "uz": "bilimdoni",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "consternation",
+    "ru": "оцепенение/ужас/смятение",
+    "uz": "sarosima/vahima",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "contentious",
+    "ru": "спорный/придирчивый",
+    "uz": "bahsli/tortişuvli",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "convoluted",
+    "ru": "запутанный/сложный",
+    "uz": "çigal/çalkaş/murakkab",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "corroborate",
+    "ru": "подтверждать/подкреплять",
+    "uz": "tasdiqlamoq/quvvatlamoq",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "cower",
+    "ru": "страха/робеть",
+    "uz": "burişmoq/bukçaymoq",
+    "level": "C1",
+    "category": "литература"
+  },
+  {
+    "en": "craven",
+    "ru": "трусливый/малодушный",
+    "uz": "qörqoq/nomard",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "cryptic",
+    "ru": "загадочный/тайный",
+    "uz": "sirli/yaşirin/tüşunarsiz",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "cursory",
+    "ru": "беглый/поверхностный",
+    "uz": "yuzaki/şoşma-şoşar",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "decorum",
+    "ru": "приличие/этикет",
+    "uz": "qoidalari",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "deference",
+    "ru": "уважение/почтение",
+    "uz": "ehtirom/hurmat",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "deleterious",
+    "ru": "вредный/пагубный",
+    "uz": "keltiruvçi",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "delineate",
+    "ru": "очерчивать/описывать",
+    "uz": "bermoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "demagogue",
+    "ru": "демагог/популист",
+    "uz": "notiq",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "demarcation",
+    "ru": "разграничение/демаркация",
+    "uz": "ajratiş/çegalaniş",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "demur",
+    "ru": "возражать/колебаться",
+    "uz": "bildirmoq/ikkilanmoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "denigrate",
+    "ru": "очернять/порочить",
+    "uz": "tökmoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "denouement",
+    "ru": "развязка/исход",
+    "uz": "yeçim/xotima",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "derivative",
+    "ru": "инструмент",
+    "uz": "vosita",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "derision",
+    "ru": "высмеивание/насмешка",
+    "uz": "masxara/istehzo",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "despot",
+    "ru": "деспот/тиран",
+    "uz": "mustabid/zolim",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "desultory",
+    "ru": "бессистемный/бессвязный",
+    "uz": "tartibsiz/rejasiz",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "diaphanous",
+    "ru": "прозрачный/невесомый",
+    "uz": "şaffof/yupqa",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "diatribe",
+    "ru": "критика/диатриба",
+    "uz": "toşi",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "didactic",
+    "ru": "поучительный/дидактический",
+    "uz": "beruvçi",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "diffident",
+    "ru": "себе",
+    "uz": "işonmaydigan",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "dilatory",
+    "ru": "время",
+    "uz": "soluvçi/sustkaş",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "disabuse",
+    "ru": "заблуждения",
+    "uz": "oçmoq",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "discomfit",
+    "ru": "планы",
+    "uz": "buzmoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "discursive",
+    "ru": "рассуждающий/бессвязный",
+    "uz": "muhokamali/tarqoq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "disingenuous",
+    "ru": "неискренний/лукавый",
+    "uz": "samimiyatsiz/ayyorona",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "disparage",
+    "ru": "уничижать/преуменьшать",
+    "uz": "urmoq",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "disparate",
+    "ru": "несопоставимый/разнородный",
+    "uz": "kelmaydigan/xilma-xil",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "dispassionate",
+    "ru": "беспристрастный/хладнокровный",
+    "uz": "xolis/vazmin/tarafsiz",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "dissemble",
+    "ru": "скрывать/лицемерить",
+    "uz": "qilmoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "dissonance",
+    "ru": "диссонанс",
+    "uz": "nomutanosiblik",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "draconian",
+    "ru": "суровый",
+    "uz": "qattiq",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "ebullient",
+    "ru": "энтузиазмом/возбуждённый",
+    "uz": "jöşqin/hayajonli",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "eclectic",
+    "ru": "эклектичный/разнородный",
+    "uz": "olingan/eklektik",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "efficacious",
+    "ru": "действенный/эффективный",
+    "uz": "samarali/foydali",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "effrontery",
+    "ru": "наглость/дерзость",
+    "uz": "oşiqlik",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "egregious",
+    "ru": "вопиющий/ужасный",
+    "uz": "bölmas",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "elicit",
+    "ru": "ответа",
+    "uz": "olmoq/undamoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "emollient",
+    "ru": "смягчающий/успокаивающий",
+    "uz": "beruvçi",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "empiricism",
+    "ru": "эмпиризм",
+    "uz": "tajribaviylik/empirizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "enervate",
+    "ru": "обессиливать/ослаблять",
+    "uz": "kuçsizlantirmoq/holsizlantirmoq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "enfranchise",
+    "ru": "правами",
+    "uz": "bermoq",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "engender",
+    "ru": "порождать/вызывать",
+    "uz": "çiqarmoq/tuğdirmoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "entail",
+    "ru": "собой/предусматривать",
+    "uz": "olmoq",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "ephemeral",
+    "ru": "эфемерный/недолговечный",
+    "uz": "muddatli",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "epistemology",
+    "ru": "познания",
+    "uz": "nazariyasi",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "equanimity",
+    "ru": "хладнокровие/невозмутимость",
+    "uz": "bosiqlik/vazminlik",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "equivocate",
+    "ru": "увиливать/двусмысленничать",
+    "uz": "aylantirmoq/aldamoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "ersatz",
+    "ru": "эрзац/суррогат",
+    "uz": "soxta/taqlidiy",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "erudite",
+    "ru": "эрудированный/учёный",
+    "uz": "bilimli",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "esoteric",
+    "ru": "эзотерический/тайный",
+    "uz": "tüşunadigan",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "euphemism",
+    "ru": "эвфемизм",
+    "uz": "söz",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "evanescent",
+    "ru": "мимолётный/исчезающий",
+    "uz": "yöqoluvçi/ötkinçi",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "exacerbate",
+    "ru": "обострять/ухудшать",
+    "uz": "çuqurlaştirmoq/yomonlaştirmoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "exculpate",
+    "ru": "вину",
+    "uz": "taşlamoq/oqlamoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "excoriate",
+    "ru": "осуждать/разносить",
+    "uz": "olmoq",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "exhort",
+    "ru": "призывать/увещевать",
+    "uz": "etmoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "exigent",
+    "ru": "неотложный/требовательный",
+    "uz": "bölmaydigan/talabçan",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "expedient",
+    "ru": "целесообразный/выгодный",
+    "uz": "muvofiq/foydali",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "expostulate",
+    "ru": "увещевать/возражать",
+    "uz": "qilmoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "extrapolate",
+    "ru": "выводы",
+    "uz": "çiqarmoq",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "facetious",
+    "ru": "шутливый/несерьезный",
+    "uz": "hazilnamo/yengiltak",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "fallacious",
+    "ru": "ошибочный/ложный",
+    "uz": "xato/aldamçi",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "fastidious",
+    "ru": "привередливый/щепетильный",
+    "uz": "talabçan/injiq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "fatuous",
+    "ru": "глупый/бессмысленный",
+    "uz": "tentakona/ma'nosiz",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "feckless",
+    "ru": "безответственный/беспомощный",
+    "uz": "mas'uliyatsiz/lanj",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "filibuster",
+    "ru": "дебатов/обструкция",
+    "uz": "qöyiş",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "foment",
+    "ru": "разжигать/провоцировать",
+    "uz": "oldirmoq/qözğatmoq",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "fulminate",
+    "ru": "молнии/осуждать",
+    "uz": "qilmoq",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "gainsay",
+    "ru": "отрицать/противоречить",
+    "uz": "çiqmoq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "germane",
+    "ru": "делу",
+    "uz": "oid/daxldor",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "grandiloquent",
+    "ru": "высокопарный/напыщенный",
+    "uz": "balandparvoz/dabdabali",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "gregarious",
+    "ru": "общительный/стадный",
+    "uz": "yaşovçi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "hackneyed",
+    "ru": "избитый/банальный",
+    "uz": "çiqqan/eskirgan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "harangue",
+    "ru": "речь/тирада",
+    "uz": "nutq/dağdağa",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "heterogeneous",
+    "ru": "разнородный/неоднородный",
+    "uz": "bölmagan/xilma-xil",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "hubris",
+    "ru": "гордость",
+    "uz": "ğurur",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "iconoclast",
+    "ru": "авторитетов/бунтарь",
+    "uz": "buzuvçi/isyonkor",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "idiosyncrasy",
+    "ru": "особенность",
+    "uz": "xususiyat",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "immutable",
+    "ru": "неизменный/непреложный",
+    "uz": "özgarmas/barqaror",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "impecunious",
+    "ru": "неимущий/бедный",
+    "uz": "qaşşoq/pulsiz",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "imperious",
+    "ru": "властный/повелительный",
+    "uz": "hukmfarmon/takabbur",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "impetuous",
+    "ru": "импульсивный/порывистый",
+    "uz": "qilingan",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "implacable",
+    "ru": "неумолимый/непримиримый",
+    "uz": "murosasiz/şafqatsiz",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "implicit",
+    "ru": "неявный/подразумеваемый",
+    "uz": "tutilgan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "impugn",
+    "ru": "сомнение",
+    "uz": "qilmoq",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "inalienable",
+    "ru": "неотчуждаемый/неотъемлемый",
+    "uz": "bölmaydigan",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "inchoate",
+    "ru": "зарождающийся/неразвитый",
+    "uz": "boşlanğiç/şakllanmagan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "incommensurable",
+    "ru": "несоизмеримый",
+    "uz": "bölmaydigan/beölçov",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "incredulous",
+    "ru": "недоверчивый/скептический",
+    "uz": "işonqiramaydigan/şubhaçi",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "indefatigable",
+    "ru": "неутомимый/неустанный",
+    "uz": "tolmas/çarçamaydigan",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "indolent",
+    "ru": "ленивый/вялый",
+    "uz": "yalqov/sustkaş",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "inexorable",
+    "ru": "неумолимый/непреклонный",
+    "uz": "bölmas/şafqatsiz",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ingenuous",
+    "ru": "простодушный/наивный",
+    "uz": "sodda/samimiy",
+    "level": "C1",
+    "category": "литература"
+  },
+  {
+    "en": "ingrate",
+    "ru": "человек",
+    "uz": "nosupur/nonkör",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "inimical",
+    "ru": "враждебный/неблагоприятный",
+    "uz": "düşmanlarça/zararli",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "innocuous",
+    "ru": "безобидный/безвредный",
+    "uz": "zararsiz/xavfsiz",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "insidious",
+    "ru": "коварный/хитрый",
+    "uz": "xavfli",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "insouciant",
+    "ru": "беззаботный/беспечный",
+    "uz": "beğam/parvosiz",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "intractable",
+    "ru": "неподатливый/неразрешимый",
+    "uz": "bölmaydigan",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "intransigent",
+    "ru": "бескомпромиссный/непреклонный",
+    "uz": "murosasiz/qat'iy",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "intelligible",
+    "ru": "понятный/вразумительный",
+    "uz": "tüşunarli/aniq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "interlocutor",
+    "ru": "собеседник",
+    "uz": "suhbatdoş",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "inundate",
+    "ru": "работой",
+    "uz": "taşlamoq",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "invective",
+    "ru": "речь",
+    "uz": "haqorat/ta'na-daşnom",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "irascible",
+    "ru": "вспыльчивый/раздражительный",
+    "uz": "çiquvçi/tajang",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "juxtapose",
+    "ru": "сопоставлять/налагать",
+    "uz": "qöymoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "laconic",
+    "ru": "лаконичный/краткий",
+    "uz": "lönda/kamgap",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "languid",
+    "ru": "вялый/апатичный",
+    "uz": "sust/holsiz",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "lucid",
+    "ru": "ясный/вразумительный",
+    "uz": "ravşan/aniq/tüşunarli",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "magnanimous",
+    "ru": "великодушный/благородный",
+    "uz": "saxiy/olijanob",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "malinger",
+    "ru": "болезнь",
+    "uz": "solmoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "maverick",
+    "ru": "индивидуалист/бунтарь",
+    "uz": "qolmaydigan/mustaqil",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "mendacious",
+    "ru": "лживый/неправдивый",
+    "uz": "yolğonçi/soxta",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "mitigate",
+    "ru": "смягчать/уменьшать",
+    "uz": "yumşatmoq/kamaytirmoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "mollify",
+    "ru": "гнев",
+    "uz": "tinçlantirmoq/yupatmoq",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "nefarious",
+    "ru": "гнусный/злодейский",
+    "uz": "yovuz/qabih",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "neophyte",
+    "ru": "неофит/новичок",
+    "uz": "örganuvçi/tajribasiz",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "obdurate",
+    "ru": "упрямый/ожесточённый",
+    "uz": "öjar/qaysar/bağritoş",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "obfuscate",
+    "ru": "запутывать/затемнять",
+    "uz": "çalkaştirmoq/qoronğilaştirmoq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "opulent",
+    "ru": "богатый/роскошный",
+    "uz": "haşamatli/tökin-soçin",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "ostentatious",
+    "ru": "показной/хвастливый",
+    "uz": "qiladigan/maqtançoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "panacea",
+    "ru": "средство",
+    "uz": "davo/panatseya",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "paucity",
+    "ru": "нехватка/скудость",
+    "uz": "yetişmovçilik/taqçillik",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "pernicious",
+    "ru": "пагубный/вредоносный",
+    "uz": "halokatli/zararli",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "platitude",
+    "ru": "фраза",
+    "uz": "gap",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "prevaricate",
+    "ru": "двусмысленно",
+    "uz": "qoçmoq/aldamoq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "pragmatic",
+    "ru": "прагматичный/практический",
+    "uz": "amaliy/pragmatik",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "proliferate",
+    "ru": "разрастаться/размножаться",
+    "uz": "köpaymoq/kengaymoq",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "querulous",
+    "ru": "ворчливый/жалующийся",
+    "uz": "qiladigan/noliydigan",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "quixotic",
+    "ru": "идеалистический/беспочвенный",
+    "uz": "xayolparast/amaliyotsiz",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "rancor",
+    "ru": "вражда",
+    "uz": "adovat/kek",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "recalcitrant",
+    "ru": "непокорный/упрямый",
+    "uz": "kirmaydigan/öjar",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "reticent",
+    "ru": "сдержанный/скрытный",
+    "uz": "kamgap/vazmin",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "salient",
+    "ru": "заметный",
+    "uz": "taşlanadigan/muhim",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "scrutinize",
+    "ru": "исследовать",
+    "uz": "tekşirmoq",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "spurious",
+    "ru": "ложный/поддельный",
+    "uz": "soxta/qalbaki",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "superfluous",
+    "ru": "излишний/чрезмерный",
+    "uz": "ortiqça/keraksiz",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "surreptitious",
+    "ru": "тайный/скрытный",
+    "uz": "qilingan",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "sycophant",
+    "ru": "льстец/подхалим",
+    "uz": "xuşomadgöy/laganbardor",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "tantamount",
+    "ru": "равносильный/эквивалентный",
+    "uz": "qiymatli",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "tenuous",
+    "ru": "шаткий/незначительный",
+    "uz": "omonat/nozik/kuçsiz",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "truculent",
+    "ru": "свирепый/агрессивный",
+    "uz": "qattiq/tajovuzkor",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "unconscionable",
+    "ru": "бессовестный/чрезмерный",
+    "uz": "ortiq",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "vacillate",
+    "ru": "нерешительность",
+    "uz": "kelolmaslik",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "venerate",
+    "ru": "благоговеть/почитать",
+    "uz": "uluğlamoq/e'zozlamoq",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "vindicate",
+    "ru": "оправдывать/отстаивать",
+    "uz": "qilmoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "vociferous",
+    "ru": "громогласный/шумный",
+    "uz": "şovqinli/baqiroq",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "winsome",
+    "ru": "обаятельный/привлекательный",
+    "uz": "jozibador/yoqimli",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "zealot",
+    "ru": "приверженец",
+    "uz": "tarafdor",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "zephyr",
+    "ru": "ветерок/зефир",
+    "uz": "şabada",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "abeyance",
+    "ru": "неопределенности/приостановление",
+    "uz": "turiş/nomuayyanlik",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "adumbrate",
+    "ru": "обрисовывать/предвещать",
+    "uz": "bildiriş",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "anodyne",
+    "ru": "болеутоляющий/безобидный",
+    "uz": "oğriqsizlantiruvçi/zararsiz",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "antipathy",
+    "ru": "антипатия/неприязнь",
+    "uz": "nafrat/yoqtirmaslik",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "apathy",
+    "ru": "апатия/равнодушие",
+    "uz": "loqaydlik/beparvolik",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "apotheosis",
+    "ru": "апофеоз/кульминация",
+    "uz": "çöqqi",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "approbatory",
+    "ru": "одобрительный",
+    "uz": "etuvçi",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "asperity",
+    "ru": "суровость/резкость",
+    "uz": "qattiqqöllik/dağallik",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "avarice",
+    "ru": "алчность/стяжательство",
+    "uz": "oçközlik/xasislik",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "bellicose",
+    "ru": "воинственный/агрессивный",
+    "uz": "uruşqoq/jangari",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "blandishment",
+    "ru": "лесть/улещивание",
+    "uz": "gap/aldov",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "bucolic",
+    "ru": "пасторальный/сельский",
+    "uz": "xos/tinç",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "canonize",
+    "ru": "образец",
+    "uz": "bilmoq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "capricious",
+    "ru": "капризный/непредсказуемый",
+    "uz": "injiq/kutilmagan",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "castigation",
+    "ru": "наказание",
+    "uz": "jazo/qoralov",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "celerity",
+    "ru": "быстрота/проворство",
+    "uz": "tezlik/çaqqonlik",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "chary",
+    "ru": "осторожный/осмотрительный",
+    "uz": "ehtiyotkor/xasis",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "cogitate",
+    "ru": "обдумывать/размышлять",
+    "uz": "qilmoq",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "collusion",
+    "ru": "сговор/коллизия",
+    "uz": "biriktiriş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "connoisseurship",
+    "ru": "экспертиза",
+    "uz": "did/mutaxassislik",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "contumacious",
+    "ru": "непокорный/бунтующий",
+    "uz": "böysunmas/isyonkor",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "coruscating",
+    "ru": "сверкающий/блистательный",
+    "uz": "mahoratli",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "coterie",
+    "ru": "единомышленников/клика",
+    "uz": "doira/guruh",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "culpable",
+    "ru": "порицания",
+    "uz": "loyiq",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "cupidity",
+    "ru": "алчность/корыстолюбие",
+    "uz": "dunyoparastlik/oçközlik",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "cynicism",
+    "ru": "цинизм",
+    "uz": "behayolik/tsinizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "dearth",
+    "ru": "нехватка/дефицит",
+    "uz": "tanqislik/yetişmovçilik",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "debacle",
+    "ru": "разгром",
+    "uz": "tanazzul/halokat/mağlubiyat",
+    "level": "C1",
+    "category": "политика"
+  },
+  {
+    "en": "defamation",
+    "ru": "диффамация/клевета",
+    "uz": "obröysizlantiriş/tuhmat",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "demotic",
+    "ru": "простонародный/разговорный",
+    "uz": "tildagi",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "deprecate",
+    "ru": "несогласие",
+    "uz": "bildirmoq",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "desiccate",
+    "ru": "жизненности",
+    "uz": "etmoq",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "dialectical",
+    "ru": "диалектический",
+    "uz": "dialektik/ziddiyatli",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "dictum",
+    "ru": "изречение",
+    "uz": "fikr",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "disingenuity",
+    "ru": "неискренность/хитрость",
+    "uz": "riyokorlik/samimiyatsizlik",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "disquisition",
+    "ru": "трактат/исследование",
+    "uz": "risola/tadqiqot",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "dissimulation",
+    "ru": "чувств",
+    "uz": "bermaslik/munofiqlik",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "distrait",
+    "ru": "рассеянный/отвлечённый",
+    "uz": "böliniş",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "divergent",
+    "ru": "расходящийся/разногласный",
+    "uz": "ajraluvçi/turliça",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "divest",
+    "ru": "лишать/разоблачать",
+    "uz": "qilmoq/ajratmoq",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "dogmatism",
+    "ru": "догматизм",
+    "uz": "qolganlik/dogmatizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "dour",
+    "ru": "угрюмый/суровый",
+    "uz": "soliq/qattiqqöl",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "dulcet",
+    "ru": "сладкозвучный/нежный",
+    "uz": "yoqimli/jarangdor",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "dyspeptic",
+    "ru": "раздражительный/мрачный",
+    "uz": "badjahl/xira",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "effigy",
+    "ru": "чучело/изображение",
+    "uz": "qörçi/timsol",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "elucidation",
+    "ru": "света",
+    "uz": "kiritiş/izohlaş",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "emendation",
+    "ru": "правка/исправление",
+    "uz": "tuzatiş/tahrir",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "encomium",
+    "ru": "речь",
+    "uz": "nutqi/madhiya",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "enigma",
+    "ru": "загадка/головоломка",
+    "uz": "jumboq/sir",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "epicurean",
+    "ru": "гедонистический/эпикурейский",
+    "uz": "rohatsevar/maişatparast",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "epistle",
+    "ru": "послание/письмо",
+    "uz": "maktub/noma",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "equivocation",
+    "ru": "речь",
+    "uz": "gap",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "errant",
+    "ru": "заблудший/блуждающий",
+    "uz": "qiluvçi",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "euphemistic",
+    "ru": "эвфемистический/смягчённый",
+    "uz": "ortidagi/muloyimlaştirilgan",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "evince",
+    "ru": "проявлять/свидетельствовать",
+    "uz": "qilmoq/bildiriş",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "execrable",
+    "ru": "отвратительный/скверный",
+    "uz": "jirkanç/yomon",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "exegesis",
+    "ru": "текстов",
+    "uz": "talqini/tafsir",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "exemplar",
+    "ru": "образец/эталон",
+    "uz": "namuna/andoza",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "exigency",
+    "ru": "необходимость/срочность",
+    "uz": "ehtiyoj/zarurat",
+    "level": "C2",
+    "category": "формальное"
+  },
+  {
+    "en": "expatiate",
+    "ru": "рассуждать",
+    "uz": "gapirmoq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "expiate",
+    "ru": "вину",
+    "uz": "tölamoq",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "explicate",
+    "ru": "смысл",
+    "uz": "oçmoq/tüşuntirmoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "extemporaneous",
+    "ru": "подготовки",
+    "uz": "qilingan",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "extirpate",
+    "ru": "искоренять/уничтожать",
+    "uz": "qilmoq",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "fallacy",
+    "ru": "ошибка/заблуждение",
+    "uz": "xato",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "fastidiousness",
+    "ru": "щепетильность/привередливость",
+    "uz": "sinçikovlik/injiqlik",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "fealty",
+    "ru": "верность/преданность",
+    "uz": "sadoqat/qasamyod",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "frenetic",
+    "ru": "неистовый/лихорадочный",
+    "uz": "telbanamo/betoqat",
+    "level": "C1",
+    "category": "литература"
+  },
+  {
+    "en": "garrulous",
+    "ru": "болтливый/пустословный",
+    "uz": "vaysaqi/ezma",
+    "level": "C1",
+    "category": "формальное"
+  },
+  {
+    "en": "hermeneutics",
+    "ru": "толкования",
+    "uz": "nazariyasi/germenevtika",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "hypothetical",
+    "ru": "гипотетический/предположительный",
+    "uz": "taxminiy/faraziy",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "jurisprudence",
+    "ru": "практика",
+    "uz": "amaliyoti",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "legerdemain",
+    "ru": "рук/фокусничество",
+    "uz": "közboyamajilik/nayrang",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "nascent",
+    "ru": "зарождающийся/возникающий",
+    "uz": "yozayotgan",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "obviate",
+    "ru": "необходимости",
+    "uz": "yöqotmoq",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "pastiche",
+    "ru": "пастиш/стилизация",
+    "uz": "asar/pastiş",
+    "level": "C2",
+    "category": "литература"
+  },
+  {
+    "en": "ratiocination",
+    "ru": "умозаключение",
+    "uz": "çiqariş",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "sinecurist",
+    "ru": "труда",
+    "uz": "şaxs",
+    "level": "C2",
+    "category": "политика"
+  },
+  {
+    "en": "amortization",
+    "ru": "долга",
+    "uz": "tölaş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "annuity",
+    "ru": "рента",
+    "uz": "tölov",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "appreciation",
+    "ru": "актива",
+    "uz": "oşişi",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "arbitrage",
+    "ru": "сделка",
+    "uz": "foydalaniş",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "austerity",
+    "ru": "экономия",
+    "uz": "siyosati/tejamkorlik",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "autarky",
+    "ru": "автаркия/самообеспечение",
+    "uz": "ta'minlaş",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "bailout",
+    "ru": "спасение/господдержка",
+    "uz": "puli",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "benchmark",
+    "ru": "показатель",
+    "uz": "mezon/namuna/bençmark",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "bullion",
+    "ru": "слитках",
+    "uz": "metallar",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "clearing",
+    "ru": "зачёт",
+    "uz": "hisob-kitob",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "collateral",
+    "ru": "обязательства",
+    "uz": "ta'minoti",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "conglomerate",
+    "ru": "конгломерат/холдинг",
+    "uz": "birlaşma",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "contingency",
+    "ru": "фонд",
+    "uz": "fondi",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "curtailment",
+    "ru": "бюджета",
+    "uz": "qisqartiriş/çeklaş",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "default",
+    "ru": "обязательств",
+    "uz": "bajarmaslik",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "deflationary",
+    "ru": "дефляционный",
+    "uz": "oid",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "depository",
+    "ru": "ценностей",
+    "uz": "depozitariy/saqlovxona",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "depreciation",
+    "ru": "средств",
+    "uz": "qadrsizlaniş/eskiriş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "devaluation",
+    "ru": "валюты",
+    "uz": "tuşişi",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "disinvestment",
+    "ru": "капитала/дезинвестиции",
+    "uz": "oliş",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "divestiture",
+    "ru": "бизнеса",
+    "uz": "sotuv/ajratiş",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "dividend",
+    "ru": "акционера",
+    "uz": "foydasi",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "embezzlement",
+    "ru": "средств",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "encumbrance",
+    "ru": "ограничение",
+    "uz": "yuki",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "equity",
+    "ru": "компании",
+    "uz": "kapital/aksiya",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "exorbitant",
+    "ru": "высокий",
+    "uz": "yuqori/qimmat",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "expenditure",
+    "ru": "расходов",
+    "uz": "xarajat/sarf-xarajat",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "fiduciary",
+    "ru": "фидуциарный/доверительный",
+    "uz": "işonçli/omonatdor",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "fiscal",
+    "ru": "фискальный/бюджетно-налоговый",
+    "uz": "oid",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "forbearance",
+    "ru": "кредитора",
+    "uz": "beriş",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "hyperinflation",
+    "ru": "гиперинфляция",
+    "uz": "inflyatsiya",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "indebtedness",
+    "ru": "нагрузка",
+    "uz": "yuki",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "indemnity",
+    "ru": "убытков/компенсация",
+    "uz": "kafolati/kompensatsiya",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "insolvency",
+    "ru": "неплатёжеспособность/банкротство",
+    "uz": "qobiliyatsizlik/bankrotlik",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "liquidity",
+    "ru": "средств",
+    "uz": "yetarliligi",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "macroprudential",
+    "ru": "макропруденциальный/системный",
+    "uz": "kamaytiriş",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "microfinance",
+    "ru": "микрофинансирование",
+    "uz": "mikromoliyalaş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "monopsony",
+    "ru": "покупателя",
+    "uz": "hukmronligi",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "moratorium",
+    "ru": "платежей",
+    "uz": "töxtatiş",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "nationalization",
+    "ru": "государства",
+    "uz": "ötqaziş",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "oligopoly",
+    "ru": "олигополия",
+    "uz": "nazorati",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "parsimony",
+    "ru": "сверхрасчётливость/скупость",
+    "uz": "tejamkorlik",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "pecuniary",
+    "ru": "денежный/финансовый",
+    "uz": "oid/moliyaviy",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "privatization",
+    "ru": "приватизация/разгосударствление",
+    "uz": "xususiylaştiriş",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "protectionism",
+    "ru": "протекционизм",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "recapitalization",
+    "ru": "капитал",
+    "uz": "tiklaş",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "recessionary",
+    "ru": "спадом",
+    "uz": "oid/pasayuvçi",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "remittance",
+    "ru": "перевод/трансферт",
+    "uz": "ötkazmasi",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "remuneration",
+    "ru": "труда",
+    "uz": "haqi/mukofot",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "restructuring",
+    "ru": "долга",
+    "uz": "tuziş/restrukturizatsiya",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "retrenchment",
+    "ru": "бюджета",
+    "uz": "qisqartiriş/tejamkorlik",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "securitization",
+    "ru": "бумаг",
+    "uz": "aylantiriş",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "solvency",
+    "ru": "платёжеспособность",
+    "uz": "qobiliyati",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "speculation",
+    "ru": "бирже",
+    "uz": "çayqovçilik/spekulyatsiya",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "stagflation",
+    "ru": "инфляцией",
+    "uz": "turğunlik",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "subprime",
+    "ru": "субстандартный/высокорисковый",
+    "uz": "xatarli/işonçsiz",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "subsidize",
+    "ru": "субсидировать/дотировать",
+    "uz": "bermoq",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "tariff",
+    "ru": "пошлина",
+    "uz": "boji/tarif",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "underwrite",
+    "ru": "риски",
+    "uz": "bermoq/suğurtalamoq",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "usury",
+    "ru": "проценты",
+    "uz": "sudxörlik/tekinxorlik",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "valuation",
+    "ru": "стоимости/оценивание",
+    "uz": "aniqlaş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "volatility",
+    "ru": "конъюнктуры",
+    "uz": "tebranişi/özgaruvçanlik",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "windfall",
+    "ru": "деньги",
+    "uz": "foyda",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "write-off",
+    "ru": "долг",
+    "uz": "keçiş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "yield",
+    "ru": "бумаги/выручка",
+    "uz": "daromadlilik/hosildorlik",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "buyout",
+    "ru": "средств",
+    "uz": "oliş",
+    "level": "C2",
+    "category": "финансы"
+  },
+  {
+    "en": "easing",
+    "ru": "смягчение",
+    "uz": "yumşatiş",
+    "level": "C2",
+    "category": "экономика"
+  },
+  {
+    "en": "peg",
+    "ru": "курса",
+    "uz": "qöyiş",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "adjudicate",
+    "ru": "порядке/судить",
+    "uz": "qilmoq",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "affidavit",
+    "ru": "присягой",
+    "uz": "körsatma",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "curiae",
+    "ru": "лицо",
+    "uz": "ekspert",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "arbitration",
+    "ru": "суд",
+    "uz": "sudi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "emptor",
+    "ru": "бдителен",
+    "uz": "qoidasi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "codicil",
+    "ru": "завещанию",
+    "uz": "qöşimça",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "damages",
+    "ru": "ущерба",
+    "uz": "qoplaş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "facto",
+    "ru": "свершившегося",
+    "uz": "holda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "jure",
+    "ru": "де-юре/юридически",
+    "uz": "qonunan/rasman",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "deposition",
+    "ru": "присягой",
+    "uz": "beriş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "derogation",
+    "ru": "прав",
+    "uz": "qiliş",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "disclaimer",
+    "ru": "ответственности/оговорка",
+    "uz": "keçiş/izoh",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "duress",
+    "ru": "принуждение/давление",
+    "uz": "ötkaziş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "enforceability",
+    "ru": "исполнения",
+    "uz": "huquqi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "extradition",
+    "ru": "преступника",
+    "uz": "topşiriş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "majeure",
+    "ru": "сила/форс-мажор",
+    "uz": "kuç",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "corpus",
+    "ru": "произвола",
+    "uz": "huquqi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "inadmissible",
+    "ru": "доказательства",
+    "uz": "bölmaydigan",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "indemnify",
+    "ru": "ответственности",
+    "uz": "etmoq",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "injunction",
+    "ru": "запрет/предписание",
+    "uz": "ajrimi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "laches",
+    "ru": "промедление",
+    "uz": "yuboriş",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "lien",
+    "ru": "право",
+    "uz": "huquqi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "litigant",
+    "ru": "процессе",
+    "uz": "javobgar",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "standi",
+    "ru": "правоспособность",
+    "uz": "huquqi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "rea",
+    "ru": "умысел",
+    "uz": "qasd",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "misprision",
+    "ru": "властью",
+    "uz": "qiliş",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "moot",
+    "ru": "спор",
+    "uz": "nazariy",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "nonfeasance",
+    "ru": "обязанностей",
+    "uz": "bajarmaslik",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "void",
+    "ru": "силы/ничтожный",
+    "uz": "bölmagan/bekor",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "passu",
+    "ru": "степени",
+    "uz": "ravışda",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "perjury",
+    "ru": "присяга",
+    "uz": "beriş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "bargain",
+    "ru": "вины",
+    "uz": "kelişuvi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "precedent",
+    "ru": "прецедент/образец",
+    "uz": "qaror",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "facie",
+    "ru": "доказанный",
+    "uz": "köra/yaqqol",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "bono",
+    "ru": "началах/безвозмездно",
+    "uz": "uçun",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "rata",
+    "ru": "доле",
+    "uz": "qarab",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "quo",
+    "ru": "положение",
+    "uz": "holat",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "ratification",
+    "ru": "договора",
+    "uz": "ratifikatsiya/tasdiqlaş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "rebuttal",
+    "ru": "оппонента",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "reciprocity",
+    "ru": "паритета",
+    "uz": "printsipi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "remand",
+    "ru": "доследование/арест",
+    "uz": "saqlaş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "repudiate",
+    "ru": "договор",
+    "uz": "etmoq",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "judicata",
+    "ru": "спор",
+    "uz": "qarori",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "revocation",
+    "ru": "доверенности",
+    "uz": "oliş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "severability",
+    "ru": "контракта",
+    "uz": "mustaqilligi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "performance",
+    "ru": "натуре",
+    "uz": "bajariş",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "limitations",
+    "ru": "давности",
+    "uz": "muddati",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "stipulation",
+    "ru": "соглашения/оговорка",
+    "uz": "bandi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "subpoena",
+    "ru": "свидетеля",
+    "uz": "qoğozi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "tort",
+    "ru": "правонарушение/деликт",
+    "uz": "huquqbuzarligi/delikt",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "tribunal",
+    "ru": "коллегия",
+    "uz": "hay'ati",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "vires",
+    "ru": "полномочий",
+    "uz": "taşqari",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "usufruct",
+    "ru": "вещью",
+    "uz": "huquqi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "vitiate",
+    "ru": "недействительным",
+    "uz": "etmoq",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "initio",
+    "ru": "заключения",
+    "uz": "bekor/yaroqsiz",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "waiver",
+    "ru": "права",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "warranty",
+    "ru": "контракта/гарантия",
+    "uz": "kafolati",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "cessation",
+    "ru": "действия/приостановка",
+    "uz": "töxtatiş/tugatiş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "statutory",
+    "ru": "законом/статутный",
+    "uz": "belgilangan",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "accreditation",
+    "ru": "признание",
+    "uz": "e'tirof",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "aide-memoire",
+    "ru": "записка/меморандум",
+    "uz": "xati/memorandum",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "annexation",
+    "ru": "присоединение",
+    "uz": "oliş",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "appeasement",
+    "ru": "агрессора",
+    "uz": "beriş",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "armistice",
+    "ru": "огня",
+    "uz": "töxtatiş",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "asylum",
+    "ru": "убежище",
+    "uz": "boşpana",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "status",
+    "ru": "стороны",
+    "uz": "maqomi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "bilateralism",
+    "ru": "отношений",
+    "uz": "munosabatlar",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "brinkmanship",
+    "ru": "конфликта",
+    "uz": "siyosati",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "state",
+    "ru": "государство-изгой",
+    "uz": "davlat",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "belli",
+    "ru": "белли",
+    "uz": "bahona/sabab",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "hostilities",
+    "ru": "действий",
+    "uz": "töxtatiş",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "d'affaires",
+    "ru": "делах",
+    "uz": "elçi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "chauvinism",
+    "ru": "национализм",
+    "uz": "şovinizm/millatçilik",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "coalition",
+    "ru": "союз",
+    "uz": "ittifoq",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "communique",
+    "ru": "сообщение",
+    "uz": "axborot",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "concordat",
+    "ru": "Ватиканом",
+    "uz": "konkordat/bitim",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "condominium",
+    "ru": "территорией",
+    "uz": "qiliş",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "containment",
+    "ru": "сдерживания",
+    "uz": "siyosati",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "convention",
+    "ru": "конвенция",
+    "uz": "konventsiya/kelişuv",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "credence",
+    "ru": "грамоты/доверие",
+    "uz": "yorliqlari/e'tiqod",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "de-escalation",
+    "ru": "напряженности",
+    "uz": "yumşatiş/kamaytiriş",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "demarche",
+    "ru": "выступление",
+    "uz": "norozilik",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "zone",
+    "ru": "зона",
+    "uz": "hudud",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "detente",
+    "ru": "напряженности",
+    "uz": "yumşanişi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "diaspora",
+    "ru": "диаспора/землячество",
+    "uz": "vatandaşlar",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "pouch",
+    "ru": "почта/вализа",
+    "uz": "poçta/valiza",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "disarmament",
+    "ru": "вооружений",
+    "uz": "qurolsizlaniş",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "embargo",
+    "ru": "запрет",
+    "uz": "embargo/taqiq",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "enclave",
+    "ru": "анклав",
+    "uz": "hudud",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "entente",
+    "ru": "соглашение",
+    "uz": "kelişuv/ittifoq",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "envoy",
+    "ru": "агент",
+    "uz": "vakil",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "espionage",
+    "ru": "шпионаж/разведка",
+    "uz": "josuslik/ayğoqçilik",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "expatriation",
+    "ru": "страны",
+    "uz": "çiqiş",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "extraterritoriality",
+    "ru": "экстерриториальность",
+    "uz": "huquqi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "impasse",
+    "ru": "положение",
+    "uz": "vaziyat",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "sovereignty",
+    "ru": "суверенитет/верховенство",
+    "uz": "suvereniteti/mustaqillik",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "insurgency",
+    "ru": "движение",
+    "uz": "qözğolon",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "intergovernmental",
+    "ru": "межправительственный",
+    "uz": "hukumatlararo",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "interventionism",
+    "ru": "вмешательства/интервенционизм",
+    "uz": "siyosati/interventsionizm",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "intransigence",
+    "ru": "позиция",
+    "uz": "oliş",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "irredentism",
+    "ru": "земель",
+    "uz": "harakati",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "isolationism",
+    "ru": "изоляционизм",
+    "uz": "siyosati",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "jingoism",
+    "ru": "шовинизм",
+    "uz": "tajovuzkorlik/uruşqoqlik",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "mediation",
+    "ru": "переговорах",
+    "uz": "vositaçilik/keliştiriş",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "understanding",
+    "ru": "взаимопонимании",
+    "uz": "memorandumi",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "multilateralism",
+    "ru": "сотрудничество",
+    "uz": "hamkorlik",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "neutrality",
+    "ru": "нейтралитет/невмешательство",
+    "uz": "neytrallik/betaraflik",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "non-aligned",
+    "ru": "неприсоединившийся/нейтральный",
+    "uz": "qöşilmagan/betaraf",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "non-proliferation",
+    "ru": "оружия",
+    "uz": "tarqatmaslik",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "pact",
+    "ru": "договор",
+    "uz": "bitim",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "peacekeeping",
+    "ru": "деятельность",
+    "uz": "faoliyati",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "grata",
+    "ru": "грата",
+    "uz": "şaxs",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "plebiscite",
+    "ru": "опрос",
+    "uz": "ovozi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "plenipotentiary",
+    "ru": "представитель",
+    "uz": "vakil",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "protectorate",
+    "ru": "защитой",
+    "uz": "davlat",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "protocol",
+    "ru": "протокол/регламент",
+    "uz": "qoidalari",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "rapprochement",
+    "ru": "отношений",
+    "uz": "tiklanişi",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "reparations",
+    "ru": "ущерба",
+    "uz": "tovonlari/reparatsiyalar",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "reprisal",
+    "ru": "мера/репрессалии",
+    "uz": "çorasi/repressaliya",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "regime",
+    "ru": "санкций",
+    "uz": "tartibi",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "stalemate",
+    "ru": "ситуация/тупик",
+    "uz": "vaziyat/durang",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "suzerainty",
+    "ru": "власть",
+    "uz": "homiylik",
+    "level": "C2",
+    "category": "дипломатия"
+  },
+  {
+    "en": "unilateralism",
+    "ru": "действия/унилатерализм",
+    "uz": "harakat/unilateralizm",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "heuristic",
+    "ru": "опыте",
+    "uz": "asoslangan",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "altruism",
+    "ru": "альтруизм/бескорыстие",
+    "uz": "fidoyilik/altruizm",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "anthropogenic",
+    "ru": "человеком",
+    "uz": "boğliq",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "aphasia",
+    "ru": "речи",
+    "uz": "yöqolişi/afaziya",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "bioethics",
+    "ru": "биоэтика",
+    "uz": "axloqi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "catharsis",
+    "ru": "очищение",
+    "uz": "poklaniş/katarsis",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "cloning",
+    "ru": "клонирование",
+    "uz": "klonlaşdiriş/nusxalaş",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "depersonalization",
+    "ru": "я",
+    "uz": "yöqotiş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "determinism",
+    "ru": "обусловленность",
+    "uz": "sababiyat/determinizm",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "egocentric",
+    "ru": "эгоцентричный",
+    "uz": "biluvçi",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "epigenetics",
+    "ru": "эпигенетика",
+    "uz": "omillari",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "ethology",
+    "ru": "животных",
+    "uz": "örganiş",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "eugenics",
+    "ru": "евгеника",
+    "uz": "ta'limoti",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "euthanasia",
+    "ru": "смерть",
+    "uz": "ölim",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "extroversion",
+    "ru": "вовне",
+    "uz": "ekstraversiya/kirişimlilik",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "homeostasis",
+    "ru": "равновесие",
+    "uz": "muvozanat",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "hypermnesia",
+    "ru": "памяти",
+    "uz": "kuçayişi",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "iatrogenic",
+    "ru": "лечением",
+    "uz": "bölgan",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "individuation",
+    "ru": "личности",
+    "uz": "kamolot/individuatsiya",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "consent",
+    "ru": "согласие",
+    "uz": "rozilik",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "innate",
+    "ru": "врождённый/природный",
+    "uz": "tuğma/tabiiy",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "introversion",
+    "ru": "интроверсия/замкнутость",
+    "uz": "çekiliş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "introspection",
+    "ru": "интроспекция/самонаблюдение",
+    "uz": "kuzatiş/introspektsiya",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "kinesics",
+    "ru": "мимики",
+    "uz": "tili",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "metacognition",
+    "ru": "познания",
+    "uz": "anglaş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "mnemonics",
+    "ru": "запоминания",
+    "uz": "san'ati",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "narcissism",
+    "ru": "нарциссизм/самовлюблённость",
+    "uz": "qöyiş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "neurogenesis",
+    "ru": "нейронов",
+    "uz": "bölişi",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "neuroplasticity",
+    "ru": "нейропластичность",
+    "uz": "moslaşuvçanligi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "neurosis",
+    "ru": "расстройство",
+    "uz": "kasalligi",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "nosology",
+    "ru": "болезнях",
+    "uz": "ta'limoti",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "conditioning",
+    "ru": "обусловливание",
+    "uz": "şartlaniş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "paranoia",
+    "ru": "преследования",
+    "uz": "paranoiya/vasvasa",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "paternalism",
+    "ru": "сверху",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "effect",
+    "ru": "плацебо",
+    "uz": "kuçi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "predisposition",
+    "ru": "предрасположенность/склонность",
+    "uz": "xususiyati",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "priming",
+    "ru": "установки",
+    "uz": "tayyorlaş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "projection",
+    "ru": "проекция",
+    "uz": "taşlaş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "psychoanalysis",
+    "ru": "психоанализ",
+    "uz": "psixoanaliz",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "psychometrics",
+    "ru": "способностей",
+    "uz": "ölçov",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "psychopathy",
+    "ru": "личности",
+    "uz": "buziliş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "psychosomatic",
+    "ru": "психосоматический",
+    "uz": "boğliqligi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "rationalization",
+    "ru": "рационализация/самооправдание",
+    "uz": "beriş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "formation",
+    "ru": "образование",
+    "uz": "bildiriş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "regression",
+    "ru": "поведению",
+    "uz": "qaytiş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "repression",
+    "ru": "воспоминаний",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "salience",
+    "ru": "признака",
+    "uz": "taşlaniş/muhimlik",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "life",
+    "ru": "жизни",
+    "uz": "muqaddasligi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "schadenfreude",
+    "ru": "злорадство",
+    "uz": "quvoniş",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "somatosensory",
+    "ru": "соматосенсорный",
+    "uz": "oid",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "somnambulism",
+    "ru": "сомнамбулизм/лунатизм",
+    "uz": "yuriş",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "stimulus",
+    "ru": "стимул/раздражитель",
+    "uz": "stimul/turtki/qözğatuvçi",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "subconscious",
+    "ru": "подсознание/подсознательный",
+    "uz": "osti/ongosti",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "sublimation",
+    "ru": "энергии",
+    "uz": "sublimatsiya/yönaltiriş",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "synaesthesia",
+    "ru": "синестезия/соощущение",
+    "uz": "sezgilar",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "teleology",
+    "ru": "целесообразности",
+    "uz": "nazariyasi",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "temperament",
+    "ru": "системы",
+    "uz": "temperament/mijoz",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "transference",
+    "ru": "чувств",
+    "uz": "köçiriş/transfer",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "trauma",
+    "ru": "травма/потрясение",
+    "uz": "jarohat/travma",
+    "level": "C1",
+    "category": "психология"
+  },
+  {
+    "en": "viability",
+    "ru": "жизнеспособность",
+    "uz": "imkoniyati",
+    "level": "C1",
+    "category": "наука"
+  },
+  {
+    "en": "visceral",
+    "ru": "интуитивный/инстинктивный/нутряной",
+    "uz": "asoslangan",
+    "level": "C2",
+    "category": "психология"
+  },
+  {
+    "en": "xenotransplantation",
+    "ru": "животных",
+    "uz": "ötqaziş",
+    "level": "C2",
+    "category": "наука"
+  },
+  {
+    "en": "fortiori",
+    "ru": "более/вдвойне",
+    "uz": "bilan/şubhasiz",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "posteriori",
+    "ru": "опыта",
+    "uz": "holda/aposteriori",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "priori",
+    "ru": "априори/доопытно",
+    "uz": "tarzda",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "hoc",
+    "ru": "случая",
+    "uz": "uçun",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "hominem",
+    "ru": "личности",
+    "uz": "tanqid",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "infinitum",
+    "ru": "бесконечности/бесконечно",
+    "uz": "çeksizlikkaça/çeksiz",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "nauseam",
+    "ru": "оскомины",
+    "uz": "ortiq",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "albeit",
+    "ru": "даже",
+    "uz": "ham",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "apropos",
+    "ru": "кстати/относительно",
+    "uz": "doir/aytgança",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "paribus",
+    "ru": "условиях",
+    "uz": "bölganda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "concomitantly",
+    "ru": "попутно/одновременно",
+    "uz": "tarzda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ergo",
+    "ru": "быть",
+    "uz": "qilib",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "gratia",
+    "ru": "примеру",
+    "uz": "uçun",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "forthwith",
+    "ru": "немедленно/тотчас",
+    "uz": "darhol/keçiktirmasdan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "henceforth",
+    "ru": "времени",
+    "uz": "boşlab",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "hereafter",
+    "ru": "тексту",
+    "uz": "davomida",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "heretofore",
+    "ru": "времени",
+    "uz": "paytgaça",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "hitherto",
+    "ru": "времени",
+    "uz": "paytgaça",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "est",
+    "ru": "именно",
+    "uz": "ya'ni/aniqroği",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "absentia",
+    "ru": "отсутствие",
+    "uz": "sirtdan/qatnaşmasdan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "extenso",
+    "ru": "сокращений",
+    "uz": "holda/qisqartirmasdan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "lieu",
+    "ru": "вместо/взамен",
+    "uz": "örniga/evaziga",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "situ",
+    "ru": "состоянии",
+    "uz": "holatda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "tandem",
+    "ru": "связи",
+    "uz": "ravişda",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "vitro",
+    "ru": "условиях",
+    "uz": "şaroitda",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "vivo",
+    "ru": "условиях",
+    "uz": "şaroitda",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "as",
+    "ru": "какой/насколько",
+    "uz": "darajadaki",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "alia",
+    "ru": "прочего",
+    "uz": "qatorida/jumladan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "se",
+    "ru": "таковое",
+    "uz": "holiça/aslida",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "operandi",
+    "ru": "работы",
+    "uz": "tarzi",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "vivendi",
+    "ru": "соглашение",
+    "uz": "kelişuv",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "mutandis",
+    "ru": "изменениями",
+    "uz": "bilan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "sequitur",
+    "ru": "вывод/неувязка",
+    "uz": "xulosa/boğliqsizlik",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "notwithstanding",
+    "ru": "на/вопреки",
+    "uz": "qaramay/qaramasdan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "pace",
+    "ru": "к",
+    "uz": "holda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ratione",
+    "ru": "аналогии",
+    "uz": "öxşaş",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "passim",
+    "ru": "тексте",
+    "uz": "yerda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "forma",
+    "ru": "проформы",
+    "uz": "uçun/nomiga",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "tempore",
+    "ru": "обязанности",
+    "uz": "paytda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "qua",
+    "ru": "таковой",
+    "uz": "sifatida/tarzida",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "demonstrandum",
+    "ru": "доказать",
+    "uz": "narsa",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "absurdum",
+    "ru": "абсурду",
+    "uz": "keliş/be'manilik",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "non",
+    "ru": "камень",
+    "uz": "talab",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "ante",
+    "ru": "состояние",
+    "uz": "tartib",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "sponte",
+    "ru": "инициативе",
+    "uz": "bilan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "judice",
+    "ru": "суда",
+    "uz": "çiqayotgan/muhokamadagi",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "rasa",
+    "ru": "доска",
+    "uz": "sahifa",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "thereafter",
+    "ru": "этого/впоследствии",
+    "uz": "keyin/keyinçalik",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "thereat",
+    "ru": "этом",
+    "uz": "sababli",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "thereby",
+    "ru": "этого",
+    "uz": "orqali/natijada",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "therefor",
+    "ru": "это",
+    "uz": "evaziga",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "therefrom",
+    "ru": "этого/оттуда",
+    "uz": "yerdan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "therein",
+    "ru": "этого",
+    "uz": "narsada",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "thereof",
+    "ru": "этого/того",
+    "uz": "uning/şuning",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "thereon",
+    "ru": "этого",
+    "uz": "söng",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "thereto",
+    "ru": "дополнение",
+    "uz": "qöşimça",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "thereunder",
+    "ru": "положению",
+    "uz": "ostida",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "thereunto",
+    "ru": "указанному",
+    "uz": "narsaga",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "therewith",
+    "ru": "этим",
+    "uz": "vaqtda",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "wit",
+    "ru": "есть",
+    "uz": "ya'ni/xususan",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "verbatim",
+    "ru": "слово",
+    "uz": "sözma-söz/aynan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "versa",
+    "ru": "наоборот",
+    "uz": "aksinça/teskarisi",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "videlicet",
+    "ru": "есть",
+    "uz": "ya'ni/aniqroği",
+    "level": "C2",
+    "category": "академическое"
+  },
+  {
+    "en": "vis-a-vis",
+    "ru": "друга",
+    "uz": "nisbatan/yuzma-yuz",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "whereby",
+    "ru": "чего",
+    "uz": "bilan",
+    "level": "C1",
+    "category": "академическое"
+  },
+  {
+    "en": "abscissa",
+    "ru": "абсцисса",
+    "uz": "öq",
+    "level": "C1",
+    "category": "математика"
+  },
+  {
+    "en": "absorbance",
+    "ru": "способность",
+    "uz": "qobiliyati",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "acidification",
+    "ru": "закисление",
+    "uz": "kislotalaşiş",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "aerodynamics",
+    "ru": "аэродинамика",
+    "uz": "aerodinamika",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "agronomy",
+    "ru": "агрономия",
+    "uz": "agronomiya",
+    "level": "C1",
+    "category": "биология"
+  },
+  {
+    "en": "aliquot",
+    "ru": "часть",
+    "uz": "qism/alikovta",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "alkaloid",
+    "ru": "алкалоид",
+    "uz": "alkaloid",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "allele",
+    "ru": "аллель",
+    "uz": "allel",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "allotrope",
+    "ru": "форма",
+    "uz": "şakl",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "acid",
+    "ru": "кислота",
+    "uz": "kislotasi",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "amorphous",
+    "ru": "аморфный/бесформенный",
+    "uz": "amorf/şaklsiz",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "anaerobic",
+    "ru": "анаэробный",
+    "uz": "anaerob/kislorodsiz",
+    "level": "C1",
+    "category": "биология"
+  },
+  {
+    "en": "analgesic",
+    "ru": "анальгетик/обезболивающее",
+    "uz": "oğriqsizlantiruvçi",
+    "level": "C1",
+    "category": "медицина"
+  },
+  {
+    "en": "anion",
+    "ru": "анион",
+    "uz": "anion",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "anthocyanin",
+    "ru": "антоциан",
+    "uz": "antotsian",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "antibody",
+    "ru": "антитело",
+    "uz": "antitanança",
+    "level": "C1",
+    "category": "иммунология"
+  },
+  {
+    "en": "antigen",
+    "ru": "антиген",
+    "uz": "antigen",
+    "level": "C1",
+    "category": "иммунология"
+  },
+  {
+    "en": "antioxidant",
+    "ru": "антиоксидант",
+    "uz": "antioksidant",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "aqueous",
+    "ru": "водный",
+    "uz": "suvli",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "archaeopteryx",
+    "ru": "археоптерикс",
+    "uz": "arxeopteriks",
+    "level": "C1",
+    "category": "палеонтология"
+  },
+  {
+    "en": "assay",
+    "ru": "анализ/проба",
+    "uz": "tahlil/sinov",
+    "level": "C1",
+    "category": "лаборатория"
+  },
+  {
+    "en": "astrophysics",
+    "ru": "астрофизика",
+    "uz": "astrofizika",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "asymptote",
+    "ru": "асимптота",
+    "uz": "asimptota",
+    "level": "C1",
+    "category": "математика"
+  },
+  {
+    "en": "atomization",
+    "ru": "распыление/атомизация",
+    "uz": "maydalaniş/atomlaşiş",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "attenuation",
+    "ru": "затухание/ослабление",
+    "uz": "söniş/kuçsizlaniş",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "autotroph",
+    "ru": "автотроф",
+    "uz": "avtotrof",
+    "level": "C1",
+    "category": "биология"
+  },
+  {
+    "en": "axiom",
+    "ru": "истина",
+    "uz": "haqiqat",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "bacteriophage",
+    "ru": "бактериофаг",
+    "uz": "bakteriofag",
+    "level": "C1",
+    "category": "микробиология"
+  },
+  {
+    "en": "bioluminescence",
+    "ru": "биолюминесценция",
+    "uz": "biolyuminessentsiya",
+    "level": "C1",
+    "category": "биология"
+  },
+  {
+    "en": "biomass",
+    "ru": "биомасса",
+    "uz": "biomassa",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "biome",
+    "ru": "биом",
+    "uz": "biom",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "biopsy",
+    "ru": "биопсия",
+    "uz": "biopsiya",
+    "level": "C1",
+    "category": "медицина"
+  },
+  {
+    "en": "biosynthesis",
+    "ru": "биосинтез",
+    "uz": "biosintez",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "hole",
+    "ru": "дыра",
+    "uz": "tuynuk",
+    "level": "C1",
+    "category": "астрофизика"
+  },
+  {
+    "en": "boson",
+    "ru": "бозон",
+    "uz": "bozon",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "calorie",
+    "ru": "калория",
+    "uz": "kaloriya",
+    "level": "C1",
+    "category": "термодинамика"
+  },
+  {
+    "en": "action",
+    "ru": "дискриминация",
+    "uz": "beriş",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "carcinogen",
+    "ru": "канцероген",
+    "uz": "kanserogen",
+    "level": "C1",
+    "category": "медицина"
+  },
+  {
+    "en": "cation",
+    "ru": "катион",
+    "uz": "kation",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "centrifuge",
+    "ru": "центрифуга",
+    "uz": "tsentrifuga",
+    "level": "C1",
+    "category": "лаборатория"
+  },
+  {
+    "en": "centromere",
+    "ru": "центромера",
+    "uz": "tsentromera",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "chemoluminescence",
+    "ru": "хемилюминесценция",
+    "uz": "xemilyuminessentsiya",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "chemosynthesis",
+    "ru": "хемосинтез",
+    "uz": "xemosintez",
+    "level": "C1",
+    "category": "биология"
+  },
+  {
+    "en": "chloroplast",
+    "ru": "хлоропласт",
+    "uz": "xloroplast",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "chromatography",
+    "ru": "хроматография",
+    "uz": "xromatografiya",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "chromosome",
+    "ru": "хромосома",
+    "uz": "xromosoma",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "rhythm",
+    "ru": "ритм",
+    "uz": "ritmi",
+    "level": "C1",
+    "category": "физиология"
+  },
+  {
+    "en": "coagulation",
+    "ru": "коагуляция/свёртывание",
+    "uz": "uviş/quyuliş",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "codon",
+    "ru": "кодон",
+    "uz": "kodon",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "colloid",
+    "ru": "коллоид",
+    "uz": "kolloid",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "combustion",
+    "ru": "горение",
+    "uz": "yoniş",
+    "level": "C1",
+    "category": "термодинамика"
+  },
+  {
+    "en": "condensation",
+    "ru": "конденсация",
+    "uz": "kondensatsiya",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "conduction",
+    "ru": "проводимость/теплопроводность",
+    "uz": "ötkazuvçanlik",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "convection",
+    "ru": "конвекция",
+    "uz": "konveksiya",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "cosmology",
+    "ru": "космология",
+    "uz": "kosmologiya",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "bond",
+    "ru": "облигация",
+    "uz": "obligatsiya",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "cryogenics",
+    "ru": "криогеника",
+    "uz": "kriogenika",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "cytoplasm",
+    "ru": "цитоплазма",
+    "uz": "tsitoplazma",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "analysis",
+    "ru": "трафика",
+    "uz": "qiliş",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "decay",
+    "ru": "распад",
+    "uz": "parçalaniş",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "dehydrogenation",
+    "ru": "дегидрирование",
+    "uz": "degidrogenlaniş",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "dendrite",
+    "ru": "дендрит",
+    "uz": "dendrit",
+    "level": "C1",
+    "category": "нейробиология"
+  },
+  {
+    "en": "density",
+    "ru": "плотность",
+    "uz": "ziçlik",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "desalination",
+    "ru": "воды",
+    "uz": "çuçuklaştiriş",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "diffraction",
+    "ru": "лучей",
+    "uz": "difraksiyasi",
+    "level": "C1",
+    "category": "кристаллография"
+  },
+  {
+    "en": "diffusion",
+    "ru": "диффузия",
+    "uz": "diffuziya",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "dilution",
+    "ru": "разбавление",
+    "uz": "suyultiriş",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "dimer",
+    "ru": "димер",
+    "uz": "dimer",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "diode",
+    "ru": "диод",
+    "uz": "diod",
+    "level": "C1",
+    "category": "электроника"
+  },
+  {
+    "en": "dissection",
+    "ru": "вскрытие/препарирование",
+    "uz": "köriş",
+    "level": "C1",
+    "category": "анатомия"
+  },
+  {
+    "en": "distillation",
+    "ru": "дистилляция/перегонка",
+    "uz": "haydaş/distillaş",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "replication",
+    "ru": "днк",
+    "uz": "replikatsiyasi",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "gene",
+    "ru": "ген",
+    "uz": "gen",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "helix",
+    "ru": "спираль",
+    "uz": "spiral",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "ecology",
+    "ru": "экология",
+    "uz": "ekologiya",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "ecosystem",
+    "ru": "экосистема",
+    "uz": "ekotizim",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "effusion",
+    "ru": "эффузия/истечение",
+    "uz": "çiqiş",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "electrolysis",
+    "ru": "электролиз",
+    "uz": "elektroliz",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "spectrum",
+    "ru": "спектр",
+    "uz": "spektri",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "configuration",
+    "ru": "конфигурация",
+    "uz": "konfiguratsiyasi",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "electronegativity",
+    "ru": "электроотрицательность",
+    "uz": "elekromanfiylik",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "electrophoresis",
+    "ru": "электрофорез",
+    "uz": "elektroforez",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "reaction",
+    "ru": "реакция",
+    "uz": "reaksiyasi",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "entropy",
+    "ru": "энтропия",
+    "uz": "entropiya",
+    "level": "C1",
+    "category": "термодинамика"
+  },
+  {
+    "en": "enzyme",
+    "ru": "рестриктаза",
+    "uz": "restriktaza",
+    "level": "C1",
+    "category": "биотехнологии"
+  },
+  {
+    "en": "epidemiology",
+    "ru": "эпидемиология",
+    "uz": "epidemiologiya",
+    "level": "C1",
+    "category": "медицина"
+  },
+  {
+    "en": "equilibrium",
+    "ru": "равновесие",
+    "uz": "muvozanat",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "erosion",
+    "ru": "эрозия",
+    "uz": "eroziya/yemiriliş",
+    "level": "C1",
+    "category": "геология"
+  },
+  {
+    "en": "eukaryote",
+    "ru": "эукариот",
+    "uz": "eukariot",
+    "level": "C1",
+    "category": "биология"
+  },
+  {
+    "en": "evaporation",
+    "ru": "испарение",
+    "uz": "buğlaniş",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "exoplanet",
+    "ru": "экзопланета",
+    "uz": "ekzosayyora",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "growth",
+    "ru": "рост",
+    "uz": "ösiş",
+    "level": "C1",
+    "category": "математика"
+  },
+  {
+    "en": "extinction",
+    "ru": "вымирание",
+    "uz": "ketiş/yöqoliş",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "facies",
+    "ru": "фация",
+    "uz": "fatsiya",
+    "level": "C1",
+    "category": "геология"
+  },
+  {
+    "en": "fermentation",
+    "ru": "ферментация/брожение",
+    "uz": "bijğiş/fermentatsiya",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "fission",
+    "ru": "деление",
+    "uz": "bölinişi",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "fluorescence",
+    "ru": "флуоресценция",
+    "uz": "flyuoressentsiya",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "fossil",
+    "ru": "окаменелость/ископаемое",
+    "uz": "boylik/toşqotma",
+    "level": "C1",
+    "category": "палеонтология"
+  },
+  {
+    "en": "frequency",
+    "ru": "частота",
+    "uz": "çastota/takrorlaniş",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "fusion",
+    "ru": "синтез",
+    "uz": "qöşilişi",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "gamete",
+    "ru": "клетка",
+    "uz": "hujayra",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "ray",
+    "ru": "гамма-лучи",
+    "uz": "nurlari",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "expression",
+    "ru": "генов",
+    "uz": "ekspressiyasi",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "drift",
+    "ru": "генов",
+    "uz": "dreyfi",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "genome",
+    "ru": "геном",
+    "uz": "genom",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "genotype",
+    "ru": "генотип",
+    "uz": "genotip",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "geodesy",
+    "ru": "геодезия",
+    "uz": "geodeziya",
+    "level": "C1",
+    "category": "геодезия"
+  },
+  {
+    "en": "energy",
+    "ru": "энергия",
+    "uz": "energiya",
+    "level": "B2",
+    "category": "экология_B2"
+  },
+  {
+    "en": "gluon",
+    "ru": "глюон",
+    "uz": "glyuon",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "glycolysis",
+    "ru": "гликолиз",
+    "uz": "glikoliz",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "half-life",
+    "ru": "полураспада",
+    "uz": "davri",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "hazard",
+    "ru": "опасности/угроза",
+    "uz": "omil/xatar",
+    "level": "C1",
+    "category": "безопасность"
+  },
+  {
+    "en": "helicase",
+    "ru": "хеликаза",
+    "uz": "xelikaza",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "helium",
+    "ru": "гелий",
+    "uz": "geliy",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "hemoglobin",
+    "ru": "гемоглобин",
+    "uz": "gemoglobin",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "heterozygous",
+    "ru": "гетерозиготный",
+    "uz": "geterozigotali",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "histology",
+    "ru": "гистология",
+    "uz": "gistologiya",
+    "level": "C1",
+    "category": "медицина"
+  },
+  {
+    "en": "homozygous",
+    "ru": "гомозиготный",
+    "uz": "gomozigotali",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "hormone",
+    "ru": "гормон",
+    "uz": "gormon",
+    "level": "C1",
+    "category": "эндокринология"
+  },
+  {
+    "en": "hybridization",
+    "ru": "гибридизация",
+    "uz": "duragaylaş/gibridlaniş",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "hydrocarbon",
+    "ru": "углеводород",
+    "uz": "uglevodorod",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "hydrolysis",
+    "ru": "гидролиз",
+    "uz": "gidroliz",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "hydrosphere",
+    "ru": "гидросфера",
+    "uz": "gidrosfera",
+    "level": "C1",
+    "category": "география"
+  },
+  {
+    "en": "rock",
+    "ru": "порода",
+    "uz": "jins",
+    "level": "C1",
+    "category": "геология"
+  },
+  {
+    "en": "response",
+    "ru": "ответ",
+    "uz": "javobi",
+    "level": "C1",
+    "category": "иммунология"
+  },
+  {
+    "en": "immunoglobulin",
+    "ru": "иммуноглобулин",
+    "uz": "immunoglobulin",
+    "level": "C1",
+    "category": "иммунология"
+  },
+  {
+    "en": "impedance",
+    "ru": "сопротивление",
+    "uz": "qarşilik/impedans",
+    "level": "C1",
+    "category": "электротехника"
+  },
+  {
+    "en": "induction",
+    "ru": "индукция",
+    "uz": "induksiya",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "inertia",
+    "ru": "инерция",
+    "uz": "inersiya",
+    "level": "C1",
+    "category": "механика"
+  },
+  {
+    "en": "infrared",
+    "ru": "инфракрасный",
+    "uz": "infraqizil",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "inhibitor",
+    "ru": "ингибитор/замедлитель",
+    "uz": "ingibitor/sekinlaştiruvçi",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "interferometry",
+    "ru": "интерферометрия",
+    "uz": "interferometriya",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "interferon",
+    "ru": "интерферон",
+    "uz": "interferon",
+    "level": "C1",
+    "category": "иммунология"
+  },
+  {
+    "en": "ion",
+    "ru": "ион",
+    "uz": "ion",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "isotope",
+    "ru": "изотоп",
+    "uz": "izotop",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "joule",
+    "ru": "джоуль",
+    "uz": "joul",
+    "level": "C1",
+    "category": "метрология"
+  },
+  {
+    "en": "kelvin",
+    "ru": "кельвин",
+    "uz": "kelvin",
+    "level": "C1",
+    "category": "метрология"
+  },
+  {
+    "en": "cycle",
+    "ru": "кребса",
+    "uz": "sikli",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "laser",
+    "ru": "лазер",
+    "uz": "lazer",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "lepton",
+    "ru": "лептон",
+    "uz": "lepton",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "ligand",
+    "ru": "лиганд",
+    "uz": "ligand",
+    "level": "C1",
+    "category": "фармакология"
+  },
+  {
+    "en": "light-year",
+    "ru": "год",
+    "uz": "yili",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "lipid",
+    "ru": "липид",
+    "uz": "lipid",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "lithosphere",
+    "ru": "литосфера",
+    "uz": "litosfera",
+    "level": "C1",
+    "category": "геология"
+  },
+  {
+    "en": "locus",
+    "ru": "локус",
+    "uz": "lokus",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "logarithm",
+    "ru": "логарифм",
+    "uz": "logarifm",
+    "level": "C1",
+    "category": "математика"
+  },
+  {
+    "en": "luminosity",
+    "ru": "светимость",
+    "uz": "yoruğlanuvçanlik",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "lymphocyte",
+    "ru": "лимфоцит",
+    "uz": "limfotsit",
+    "level": "C1",
+    "category": "иммунология"
+  },
+  {
+    "en": "lysosome",
+    "ru": "лизосома",
+    "uz": "lizosoma",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "macromolecule",
+    "ru": "макромолекула",
+    "uz": "makromolekula",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "resonance",
+    "ru": "резонанс",
+    "uz": "rezonans",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "magnitude",
+    "ru": "магнитуда/величина",
+    "uz": "magnituda/kattalik",
+    "level": "C1",
+    "category": "сейсмология"
+  },
+  {
+    "en": "spectrometry",
+    "ru": "масс-спектрометрия",
+    "uz": "mass-spektrometriya",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "meiosis",
+    "ru": "мейоз",
+    "uz": "meyoz",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "metabolism",
+    "ru": "веществ",
+    "uz": "almaşinuvi",
+    "level": "C1",
+    "category": "физиология"
+  },
+  {
+    "en": "meteorite",
+    "ru": "метеорит",
+    "uz": "meteorit",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "microbiome",
+    "ru": "микробиом",
+    "uz": "mikrobiom",
+    "level": "C1",
+    "category": "микробиология"
+  },
+  {
+    "en": "mitochondrion",
+    "ru": "митохондрия",
+    "uz": "mitoxondriya",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "mitosis",
+    "ru": "митоз",
+    "uz": "mitoz",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "molarity",
+    "ru": "молярность",
+    "uz": "molkallik/molyarlik",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "weight",
+    "ru": "масса",
+    "uz": "oğirlik",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "monomer",
+    "ru": "мономер",
+    "uz": "monomer",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "morphology",
+    "ru": "морфология",
+    "uz": "morfologiya",
+    "level": "C1",
+    "category": "биология"
+  },
+  {
+    "en": "mutation",
+    "ru": "мутация",
+    "uz": "mutatsiya",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "nanotechnology",
+    "ru": "нанотехнологии",
+    "uz": "nanotexnologiya",
+    "level": "C1",
+    "category": "нанотехнологии"
+  },
+  {
+    "en": "selection",
+    "ru": "отбор",
+    "uz": "tanlaniş",
+    "level": "C1",
+    "category": "эволюция"
+  },
+  {
+    "en": "nebula",
+    "ru": "туманность",
+    "uz": "tumanlik",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "neuron",
+    "ru": "нейрон",
+    "uz": "neyron",
+    "level": "C1",
+    "category": "нейробиология"
+  },
+  {
+    "en": "neurotransmitter",
+    "ru": "нейромедиатор",
+    "uz": "neyromediator",
+    "level": "C1",
+    "category": "нейробиология"
+  },
+  {
+    "en": "neutrino",
+    "ru": "нейтрино",
+    "uz": "neytrino",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "nucleotide",
+    "ru": "нуклеотид",
+    "uz": "nukleotid",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "nucleus",
+    "ru": "ядро",
+    "uz": "yadro",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "orbital",
+    "ru": "орбиталь",
+    "uz": "orbital",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "organelle",
+    "ru": "органелла",
+    "uz": "organella",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "osmosis",
+    "ru": "осмос",
+    "uz": "osmos",
+    "level": "C1",
+    "category": "физиология"
+  },
+  {
+    "en": "oxidation",
+    "ru": "окисление",
+    "uz": "oksidlaniş",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "layer",
+    "ru": "слой",
+    "uz": "qatlami",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "paleontology",
+    "ru": "палеонтология",
+    "uz": "paleontologiya",
+    "level": "C1",
+    "category": "палеонтология"
+  },
+  {
+    "en": "pancreas",
+    "ru": "железа",
+    "uz": "bezi",
+    "level": "C1",
+    "category": "анатомия"
+  },
+  {
+    "en": "processing",
+    "ru": "языка",
+    "uz": "işlaş",
+    "level": "B2",
+    "category": "интеллект"
+  },
+  {
+    "en": "parasitism",
+    "ru": "паразитизм",
+    "uz": "parazitlik/parazitizm",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "accelerator",
+    "ru": "бизнес-акселератор",
+    "uz": "biznes-akselerator",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "pathogen",
+    "ru": "патоген/возбудитель",
+    "uz": "patogen/qözğatuvçi",
+    "level": "C1",
+    "category": "микробиология"
+  },
+  {
+    "en": "scale",
+    "ru": "масштаба",
+    "uz": "tejamkorligi",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "phenotype",
+    "ru": "фенотип",
+    "uz": "fenotip",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "phospholipid",
+    "ru": "фосфолипид",
+    "uz": "fosfolipid",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "photon",
+    "ru": "фотон",
+    "uz": "foton",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "photosynthesis",
+    "ru": "фотосинтез",
+    "uz": "fotosintez",
+    "level": "C1",
+    "category": "ботаника"
+  },
+  {
+    "en": "phylogeny",
+    "ru": "филогения",
+    "uz": "filogeniya",
+    "level": "C1",
+    "category": "эволюция"
+  },
+  {
+    "en": "plasma",
+    "ru": "плазма",
+    "uz": "plazma",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "plasmid",
+    "ru": "плазмида",
+    "uz": "plazmida",
+    "level": "C1",
+    "category": "биотехнологии"
+  },
+  {
+    "en": "tectonics",
+    "ru": "плит",
+    "uz": "plitatektronikasi",
+    "level": "C1",
+    "category": "геология"
+  },
+  {
+    "en": "polymer",
+    "ru": "полимер",
+    "uz": "polimer",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "polymerase",
+    "ru": "полимераза",
+    "uz": "polimeraza",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "polypeptide",
+    "ru": "полипептид",
+    "uz": "polipeptid",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "positron",
+    "ru": "позитрон",
+    "uz": "pozitron",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "difference",
+    "ru": "потенциалов",
+    "uz": "farqi",
+    "level": "C1",
+    "category": "электротехника"
+  },
+  {
+    "en": "precipitation",
+    "ru": "осадки/осаждение",
+    "uz": "yoğingarçilik/çökma",
+    "level": "C1",
+    "category": "метеорология"
+  },
+  {
+    "en": "predation",
+    "ru": "хищничество",
+    "uz": "yirtqiçlik",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "distribution",
+    "ru": "вероятностей",
+    "uz": "taqsimoti",
+    "level": "C1",
+    "category": "статистика"
+  },
+  {
+    "en": "prokaryote",
+    "ru": "прокариот",
+    "uz": "prokariot",
+    "level": "C1",
+    "category": "микробиология"
+  },
+  {
+    "en": "proton",
+    "ru": "протон",
+    "uz": "proton",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "pulsar",
+    "ru": "пульсар",
+    "uz": "pulsar",
+    "level": "C1",
+    "category": "астрофизика"
+  },
+  {
+    "en": "entanglement",
+    "ru": "запутанность",
+    "uz": "çalkaşligi",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "mechanics",
+    "ru": "механика",
+    "uz": "mexanikasi",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "quark",
+    "ru": "кварк",
+    "uz": "kvark",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "quasar",
+    "ru": "квазар",
+    "uz": "kvazar",
+    "level": "C1",
+    "category": "астрофизика"
+  },
+  {
+    "en": "radioactivity",
+    "ru": "радиоактивность",
+    "uz": "radioaktivlik",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "dating",
+    "ru": "датирование",
+    "uz": "aniqlaş",
+    "level": "C1",
+    "category": "археология"
+  },
+  {
+    "en": "reactant",
+    "ru": "вещество",
+    "uz": "modda",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "dna",
+    "ru": "днк",
+    "uz": "dnk",
+    "level": "C1",
+    "category": "биотехнологии"
+  },
+  {
+    "en": "refraction",
+    "ru": "преломление",
+    "uz": "siniş",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "relativity",
+    "ru": "относительности",
+    "uz": "nazariyasi",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "ribosome",
+    "ru": "рибосома",
+    "uz": "ribosoma",
+    "level": "C1",
+    "category": "цитология"
+  },
+  {
+    "en": "rna",
+    "ru": "рнк",
+    "uz": "rnk",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "satellite",
+    "ru": "спутник",
+    "uz": "yuldoş/yuldoş",
+    "level": "C1",
+    "category": "астрономия"
+  },
+  {
+    "en": "scalar",
+    "ru": "скаляр",
+    "uz": "skalyar",
+    "level": "C1",
+    "category": "математика"
+  },
+  {
+    "en": "semiconductor",
+    "ru": "полупроводник",
+    "uz": "yarimötkazgiç",
+    "level": "C1",
+    "category": "электроника"
+  },
+  {
+    "en": "solubility",
+    "ru": "растворимость",
+    "uz": "eruvçanlik",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "solute",
+    "ru": "вещество",
+    "uz": "modda",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "spectroscopy",
+    "ru": "спектроскопия",
+    "uz": "spektroskopiya",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "deviation",
+    "ru": "отклонение",
+    "uz": "çetlaniş",
+    "level": "C1",
+    "category": "статистика"
+  },
+  {
+    "en": "superconductivity",
+    "ru": "сверхпроводимость",
+    "uz": "ötkazuvçanlik",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "supernova",
+    "ru": "звезда",
+    "uz": "yulduz",
+    "level": "C1",
+    "category": "астрофизика"
+  },
+  {
+    "en": "symbiosis",
+    "ru": "симбиоз",
+    "uz": "simbioz",
+    "level": "C1",
+    "category": "экология"
+  },
+  {
+    "en": "synapse",
+    "ru": "синапс",
+    "uz": "sinaps",
+    "level": "C1",
+    "category": "нейробиология"
+  },
+  {
+    "en": "telomere",
+    "ru": "теломера",
+    "uz": "telomera",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "thermodynamics",
+    "ru": "термодинамика",
+    "uz": "termodinamika",
+    "level": "C1",
+    "category": "термодинамика"
+  },
+  {
+    "en": "titration",
+    "ru": "титрование",
+    "uz": "titrlaş",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "transcription",
+    "ru": "транскрипция",
+    "uz": "transkripsiya",
+    "level": "C1",
+    "category": "генетика"
+  },
+  {
+    "en": "translation",
+    "ru": "белка",
+    "uz": "translyatsiyasi",
+    "level": "C1",
+    "category": "биохимия"
+  },
+  {
+    "en": "transpiration",
+    "ru": "транспирация",
+    "uz": "buğlatiş",
+    "level": "C1",
+    "category": "ботаника"
+  },
+  {
+    "en": "principle",
+    "ru": "неопределённости",
+    "uz": "prinsipi",
+    "level": "C1",
+    "category": "физика"
+  },
+  {
+    "en": "electron",
+    "ru": "электрон",
+    "uz": "elektroni",
+    "level": "C1",
+    "category": "химия"
+  },
+  {
+    "en": "vector",
+    "ru": "угрозы",
+    "uz": "yönalişi",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "virus",
+    "ru": "вирус",
+    "uz": "virus",
+    "level": "C1",
+    "category": "вирусология"
+  },
+  {
+    "en": "viscosity",
+    "ru": "вязкость",
+    "uz": "qovuşqoqlik",
+    "level": "C1",
+    "category": "гидродинамика"
+  },
+  {
+    "en": "wavelength",
+    "ru": "волны",
+    "uz": "uzunligi",
+    "level": "C1",
+    "category": "оптика"
+  },
+  {
+    "en": "dwarf",
+    "ru": "карлик",
+    "uz": "yulduz",
+    "level": "C1",
+    "category": "астрофизика"
+  },
+  {
+    "en": "zygote",
+    "ru": "зигота",
+    "uz": "zigota",
+    "level": "C1",
+    "category": "эмбриология"
+  },
+  {
+    "en": "payable",
+    "ru": "задолженность",
+    "uz": "qarzlari",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "receivable",
+    "ru": "задолженность",
+    "uz": "qarzlari",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "actuary",
+    "ru": "математик",
+    "uz": "hisobçisi",
+    "level": "C1",
+    "category": "страхование"
+  },
+  {
+    "en": "investor",
+    "ru": "инвестор",
+    "uz": "investori",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "antitrust",
+    "ru": "антимонопольный",
+    "uz": "qiluvçi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "arrears",
+    "ru": "задолженность/просрочка",
+    "uz": "tölov",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "allocation",
+    "ru": "активов",
+    "uz": "taqsimlaş",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "assets",
+    "ru": "активы",
+    "uz": "aktivlar",
+    "level": "C1",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "audit",
+    "ru": "аудит/ревизия",
+    "uz": "audit/tekşiruv",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "entry",
+    "ru": "рынок",
+    "uz": "tösiği",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "barter",
+    "ru": "товарообмен",
+    "uz": "almaştiriş",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "beneficiary",
+    "ru": "бенефициар/выгодоприобретатель",
+    "uz": "oluvçi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "bidding",
+    "ru": "заявок",
+    "uz": "kiritiş",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "lading",
+    "ru": "коносамент/накладная",
+    "uz": "xati",
+    "level": "C1",
+    "category": "логистика"
+  },
+  {
+    "en": "blue-chip",
+    "ru": "первоклассный/надёжный",
+    "uz": "darajali/işonçli",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "bookkeeping",
+    "ru": "учёта",
+    "uz": "hisobi",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "bottleneck",
+    "ru": "системы",
+    "uz": "joyi",
+    "level": "B2",
+    "category": "обеспечение"
+  },
+  {
+    "en": "boycott",
+    "ru": "покупки",
+    "uz": "etiş",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "loyalty",
+    "ru": "бренду",
+    "uz": "sodiqlik",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "breakeven",
+    "ru": "безубыточности",
+    "uz": "nuqtasi",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "brokerage",
+    "ru": "комиссия/деятельность",
+    "uz": "xizmati/komissiyasi",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "rate",
+    "ru": "данных",
+    "uz": "tezligi/bitreyt",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "angel",
+    "ru": "инвестор",
+    "uz": "investor",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "persona",
+    "ru": "покупателя",
+    "uz": "portreti",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "utilization",
+    "ru": "мощностей",
+    "uz": "darajasi",
+    "level": "C1",
+    "category": "производство"
+  },
+  {
+    "en": "gain",
+    "ru": "капитала",
+    "uz": "foydasi",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "cartel",
+    "ru": "картель",
+    "uz": "kelişuv",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "flow",
+    "ru": "поток",
+    "uz": "oqimi",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "clawback",
+    "ru": "средств",
+    "uz": "qaytariş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "calling",
+    "ru": "звонки",
+    "uz": "qönğiroqlar",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "bargaining",
+    "ru": "переговоры",
+    "uz": "muzokaralar",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "commission",
+    "ru": "вознаграждение",
+    "uz": "haqi",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "commodity",
+    "ru": "товар",
+    "uz": "tovari/mahsulot",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "compliance",
+    "ru": "требованиям/комплаенс",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "interest",
+    "ru": "проценты",
+    "uz": "foizlar",
+    "level": "B2",
+    "category": "банкинг"
+  },
+  {
+    "en": "index",
+    "ru": "цен",
+    "uz": "indeksi",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "plan",
+    "ru": "обстоятельств",
+    "uz": "reja",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "competency",
+    "ru": "компетенция",
+    "uz": "kompetensiya",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "governance",
+    "ru": "управление",
+    "uz": "boşqaruvi",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "rating",
+    "ru": "рейтинг",
+    "uz": "reytingi",
+    "level": "B2",
+    "category": "банкинг"
+  },
+  {
+    "en": "creditor",
+    "ru": "кредитор",
+    "uz": "beruvçi",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "crowdfunding",
+    "ru": "финансирование",
+    "uz": "moliyalaştiriş",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "loss",
+    "ru": "благосостояния",
+    "uz": "yöqotişi",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "deflation",
+    "ru": "дефляция",
+    "uz": "deflatsiya",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "diversification",
+    "ru": "диверсификация",
+    "uz": "diversifikatsiya/xilma-xillaştiriş",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "payment",
+    "ru": "взнос",
+    "uz": "tölov",
+    "level": "B2",
+    "category": "банкинг"
+  },
+  {
+    "en": "downsizing",
+    "ru": "штата",
+    "uz": "qisqartiriş",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "diligence",
+    "ru": "проверка/дью-дилидженс",
+    "uz": "tekşiruv",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "dumping",
+    "ru": "ценам",
+    "uz": "sotuv",
+    "level": "C1",
+    "category": "торговля"
+  },
+  {
+    "en": "adopter",
+    "ru": "последователь",
+    "uz": "qiluvçi",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "share",
+    "ru": "акцию",
+    "uz": "foyda",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "ebitda",
+    "ru": "налогов/ebitda",
+    "uz": "foyda",
+    "level": "C1",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "elasticity",
+    "ru": "цены",
+    "uz": "egiluvçanligi",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "endorsement",
+    "ru": "поддержка",
+    "uz": "etiş",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "financing",
+    "ru": "финансирование",
+    "uz": "moliyalaştiriş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "escrow",
+    "ru": "депонирование/эскроу",
+    "uz": "saqlov",
+    "level": "C1",
+    "category": "банкинг"
+  },
+  {
+    "en": "duty",
+    "ru": "сбор",
+    "uz": "soliği",
+    "level": "B2",
+    "category": "налоги"
+  },
+  {
+    "en": "study",
+    "ru": "обоснование",
+    "uz": "asoslaş",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "policy",
+    "ru": "политика",
+    "uz": "siyosati",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "costs",
+    "ru": "расходы",
+    "uz": "xarajatlar",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "flotation",
+    "ru": "биржу",
+    "uz": "çiqiş",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "foreclosure",
+    "ru": "выкупа",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "franchise",
+    "ru": "право",
+    "uz": "huquqi",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "freemium",
+    "ru": "модель",
+    "uz": "model",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "benefits",
+    "ru": "льготы/соцпакет",
+    "uz": "imtiyozlar",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "futures",
+    "ru": "контракты",
+    "uz": "bitimlar",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "gdp",
+    "ru": "продукт",
+    "uz": "mahsulot/yim",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "globalization",
+    "ru": "глобализация",
+    "uz": "globallaşuv",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "glut",
+    "ru": "переизбыток/затоваривание",
+    "uz": "tölib-toşişi",
+    "level": "C1",
+    "category": "торговля"
+  },
+  {
+    "en": "parachute",
+    "ru": "топ-менеджеру",
+    "uz": "puli",
+    "level": "C1",
+    "category": "кадры"
+  },
+  {
+    "en": "goodwill",
+    "ru": "репутация/гудвилл",
+    "uz": "obrösi/gudvill",
+    "level": "C1",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "greenwashing",
+    "ru": "позиционирование/гринвошинг",
+    "uz": "tarğibot",
+    "level": "C1",
+    "category": "маркетинг"
+  },
+  {
+    "en": "margin",
+    "ru": "маржа",
+    "uz": "marja",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "guarantor",
+    "ru": "гарант/поручитель",
+    "uz": "beruvçi",
+    "level": "B2",
+    "category": "банкинг"
+  },
+  {
+    "en": "currency",
+    "ru": "валюта",
+    "uz": "valyutasi",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "headhunting",
+    "ru": "топ-менеджеров/хедхантинг",
+    "uz": "qiliş",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "fund",
+    "ru": "благосостояния",
+    "uz": "jamğarma",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "hedging",
+    "ru": "рисков",
+    "uz": "suğurtalaş",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "integration",
+    "ru": "интеграция",
+    "uz": "integratsiya",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "takeover",
+    "ru": "поглощение",
+    "uz": "oliş",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "incentive",
+    "ru": "стимул/поощрение",
+    "uz": "rağbat/motivatsiya",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "statement",
+    "ru": "убытках",
+    "uz": "hisobot",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "offering",
+    "ru": "размещение/ipo",
+    "uz": "savdosi/ipo",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "trading",
+    "ru": "торговля",
+    "uz": "savdosi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "property",
+    "ru": "собственность",
+    "uz": "mulk",
+    "level": "B2",
+    "category": "право_суд_B2"
+  },
+  {
+    "en": "return",
+    "ru": "доходности",
+    "uz": "darajasi",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "turnover",
+    "ru": "кадров",
+    "uz": "almaşinuvi",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "invoice",
+    "ru": "счёт-фактура/инвойс",
+    "uz": "hisob-faktura/invoys",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "venture",
+    "ru": "предприятие",
+    "uz": "korxona",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "indicator",
+    "ru": "эффективности",
+    "uz": "körsatkiçi/kpi",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "kickback",
+    "ru": "откат/взятка",
+    "uz": "uluş/pora",
+    "level": "B2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "laissez-faire",
+    "ru": "невмешательства",
+    "uz": "tamoyili",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "layoff",
+    "ru": "штата/увольнение",
+    "uz": "qisqartiriş",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "manufacturing",
+    "ru": "производство",
+    "uz": "çiqariş",
+    "level": "C1",
+    "category": "производство"
+  },
+  {
+    "en": "leasehold",
+    "ru": "владение",
+    "uz": "mulki",
+    "level": "C1",
+    "category": "недвижимость"
+  },
+  {
+    "en": "ledger",
+    "ru": "книга",
+    "uz": "kitobi",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "credit",
+    "ru": "аккредитив",
+    "uz": "akkreditiv",
+    "level": "C1",
+    "category": "банкинг"
+  },
+  {
+    "en": "leverage",
+    "ru": "плечо",
+    "uz": "yelkasi",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "liability",
+    "ru": "ответственность",
+    "uz": "javobgarlik",
+    "level": "B2",
+    "category": "право_суд_B2"
+  },
+  {
+    "en": "licensing",
+    "ru": "лицензирование",
+    "uz": "litsenziyalaş",
+    "level": "B2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "liquidation",
+    "ru": "компании",
+    "uz": "tugatiş",
+    "level": "B2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "trap",
+    "ru": "ловушка",
+    "uz": "qopqoği",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "lobbying",
+    "ru": "лоббирование",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "logistics",
+    "ru": "логистика",
+    "uz": "logistika",
+    "level": "B2",
+    "category": "логистика"
+  },
+  {
+    "en": "leader",
+    "ru": "большинства",
+    "uz": "yetakçisi",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "macroeconomics",
+    "ru": "макроэкономика",
+    "uz": "makroiqtisodiyot",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "call",
+    "ru": "залога/маржин-колл",
+    "uz": "talabi",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "capitalization",
+    "ru": "капитализация",
+    "uz": "kapitallaşuvi",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "penetration",
+    "ru": "рынок",
+    "uz": "boriş",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "saturation",
+    "ru": "рынка",
+    "uz": "töyinişi",
+    "level": "C1",
+    "category": "маркетинг"
+  },
+  {
+    "en": "segmentation",
+    "ru": "рынка",
+    "uz": "tabaqalaştiriş",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "microcredit",
+    "ru": "микрокредит",
+    "uz": "mikrokredit",
+    "level": "B2",
+    "category": "банкинг"
+  },
+  {
+    "en": "microeconomics",
+    "ru": "микроэкономика",
+    "uz": "mikroiqtisodiyot",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "middleman",
+    "ru": "посредник",
+    "uz": "vositaçi/dallol",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "wage",
+    "ru": "труда",
+    "uz": "haqi",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "moonlighting",
+    "ru": "подработка/совместительство",
+    "uz": "iş",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "profit",
+    "ru": "прибыль",
+    "uz": "foyda",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "worth",
+    "ru": "активов",
+    "uz": "qiymati",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "obsolescence",
+    "ru": "устаревание",
+    "uz": "çiqiş",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "offshoring",
+    "ru": "рубеж",
+    "uz": "köçiriş",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "onboarding",
+    "ru": "сотрудников",
+    "uz": "moslaştiriş",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "cost",
+    "ru": "издержки",
+    "uz": "qiymati",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "outsourcing",
+    "ru": "аутсорсинг",
+    "uz": "foydalaniş",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "overdraft",
+    "ru": "овердрафт",
+    "uz": "yeçiş",
+    "level": "B2",
+    "category": "банкинг"
+  },
+  {
+    "en": "overhead",
+    "ru": "расходы",
+    "uz": "xarajatlar",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "payout",
+    "ru": "средств",
+    "uz": "tölaş",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "payroll",
+    "ru": "труда",
+    "uz": "vedomosti",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "capita",
+    "ru": "населения",
+    "uz": "boşiga",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "pipeline",
+    "ru": "обработки",
+    "uz": "zanjiri/quvur",
+    "level": "B2",
+    "category": "devops"
+  },
+  {
+    "en": "portfolio",
+    "ru": "портфель",
+    "uz": "portfeli",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "pricing",
+    "ru": "ценообразование",
+    "uz": "belgilaş",
+    "level": "C1",
+    "category": "торговля"
+  },
+  {
+    "en": "premium",
+    "ru": "взнос",
+    "uz": "badali",
+    "level": "B2",
+    "category": "страхование"
+  },
+  {
+    "en": "skimming",
+    "ru": "сливок",
+    "uz": "strategiyasi",
+    "level": "C1",
+    "category": "маркетинг"
+  },
+  {
+    "en": "principal",
+    "ru": "долга",
+    "uz": "qismi",
+    "level": "B2",
+    "category": "банкинг"
+  },
+  {
+    "en": "probation",
+    "ru": "осуждение",
+    "uz": "jazo",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "procurement",
+    "ru": "закупки/снабжение",
+    "uz": "xaridlar/ta'minot",
+    "level": "B2",
+    "category": "логистика"
+  },
+  {
+    "en": "placement",
+    "ru": "медиа",
+    "uz": "reklama",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "productivity",
+    "ru": "производительность",
+    "uz": "unumdorlik/samaradorlik",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "note",
+    "ru": "вексель",
+    "uz": "veksel",
+    "level": "C1",
+    "category": "банкинг"
+  },
+  {
+    "en": "prospectus",
+    "ru": "эмиссии",
+    "uz": "prospekti",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "proxy",
+    "ru": "представитель",
+    "uz": "işonçnoma/vakil",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "power",
+    "ru": "способность",
+    "uz": "qobiliyati",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "quota",
+    "ru": "квота/доля",
+    "uz": "uluş",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "estate",
+    "ru": "недвижимость",
+    "uz": "mulk",
+    "level": "B2",
+    "category": "недвижимость"
+  },
+  {
+    "en": "reimbursement",
+    "ru": "расходов",
+    "uz": "qoplaş",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "renegotiation",
+    "ru": "договора",
+    "uz": "köriş",
+    "level": "B2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "profits",
+    "ru": "прибыли",
+    "uz": "qaytariş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "retail",
+    "ru": "торговля",
+    "uz": "savdo",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "earnings",
+    "ru": "прибыль",
+    "uz": "foyda",
+    "level": "C1",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "revenue",
+    "ru": "выручка/доход",
+    "uz": "daromad",
+    "level": "B2",
+    "category": "экономика_рынки_B2"
+  },
+  {
+    "en": "royalty",
+    "ru": "вознаграждение",
+    "uz": "haqi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "scarcity",
+    "ru": "ресурсов",
+    "uz": "taqçillik/çeklanganlik",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "securities",
+    "ru": "бумаги",
+    "uz": "qoğozlar",
+    "level": "B2",
+    "category": "инвестиции"
+  },
+  {
+    "en": "capital",
+    "ru": "капитал",
+    "uz": "mablağ",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "pay",
+    "ru": "пособие",
+    "uz": "nafaqasi",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "selling",
+    "ru": "продажа",
+    "uz": "sotuv",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "slump",
+    "ru": "спад",
+    "uz": "pasayiş",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "spin-off",
+    "ru": "компании",
+    "uz": "çiqariş",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "stakeholder",
+    "ru": "сторона/стейкхолдер",
+    "uz": "tomon",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "exchange",
+    "ru": "биржа",
+    "uz": "birjasi",
+    "level": "B2",
+    "category": "экономика_рынки_B2"
+  },
+  {
+    "en": "subsidiary",
+    "ru": "компания",
+    "uz": "korxona",
+    "level": "B2",
+    "category": "менеджмент"
+  },
+  {
+    "en": "surcharge",
+    "ru": "сбор/наценка",
+    "uz": "tölov/ustama",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "deduction",
+    "ru": "частному",
+    "uz": "xulosa",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "evasion",
+    "ru": "налогов",
+    "uz": "tovlaş",
+    "level": "B2",
+    "category": "налоги"
+  },
+  {
+    "en": "haven",
+    "ru": "убежище/офшор",
+    "uz": "hudud",
+    "level": "B2",
+    "category": "налоги"
+  },
+  {
+    "en": "tender",
+    "ru": "торги",
+    "uz": "savdolari",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "top-line",
+    "ru": "компании",
+    "uz": "daromadi",
+    "level": "B2",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "ownership",
+    "ru": "владения",
+    "uz": "qiymati",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "barrier",
+    "ru": "барьер",
+    "uz": "tösiği",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "trademark",
+    "ru": "марка",
+    "uz": "belgisi",
+    "level": "B2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "treasury",
+    "ru": "казначейство",
+    "uz": "ğaznaçilik",
+    "level": "B2",
+    "category": "финансы"
+  },
+  {
+    "en": "underemployment",
+    "ru": "занятость",
+    "uz": "bandlik",
+    "level": "B2",
+    "category": "экономика"
+  },
+  {
+    "en": "underwriting",
+    "ru": "размещении",
+    "uz": "anderrayting/kafolatlaş",
+    "level": "C1",
+    "category": "инвестиции"
+  },
+  {
+    "en": "competition",
+    "ru": "конкуренция",
+    "uz": "raqobat",
+    "level": "B2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "union",
+    "ru": "профсоюз",
+    "uz": "uyuşmasi",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "vesting",
+    "ru": "правами",
+    "uz": "kiritiş",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "marketing",
+    "ru": "маркетинг",
+    "uz": "marketing",
+    "level": "B2",
+    "category": "маркетинг"
+  },
+  {
+    "en": "warehousing",
+    "ru": "хранение",
+    "uz": "xizmati",
+    "level": "B2",
+    "category": "логистика"
+  },
+  {
+    "en": "whistleblower",
+    "ru": "осведомитель/разоблачитель",
+    "uz": "qiluvçi",
+    "level": "C1",
+    "category": "менеджмент"
+  },
+  {
+    "en": "white-collar",
+    "ru": "воротничок",
+    "uz": "yoqali",
+    "level": "B2",
+    "category": "кадры"
+  },
+  {
+    "en": "wholesale",
+    "ru": "торговля",
+    "uz": "savdo",
+    "level": "B2",
+    "category": "торговля"
+  },
+  {
+    "en": "dressing",
+    "ru": "баланса/витрина",
+    "uz": "bezaş",
+    "level": "C1",
+    "category": "бухгалтерия"
+  },
+  {
+    "en": "budgeting",
+    "ru": "базы",
+    "uz": "byudjetlaştiriş",
+    "level": "C1",
+    "category": "финансы"
+  },
+  {
+    "en": "game",
+    "ru": "суммой",
+    "uz": "öyin",
+    "level": "C1",
+    "category": "экономика"
+  },
+  {
+    "en": "abstraction",
+    "ru": "абстракция",
+    "uz": "mavhumlik/abstraksiya",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "alias",
+    "ru": "псевдоним/алиас",
+    "uz": "taxallus/alias",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "gateway",
+    "ru": "шлюз",
+    "uz": "şlyuzi",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "cryptography",
+    "ru": "криптография",
+    "uz": "kriptografiya",
+    "level": "B2",
+    "category": "криптография"
+  },
+  {
+    "en": "programming",
+    "ru": "программирование",
+    "uz": "dasturlaş",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "authentication",
+    "ru": "аутентификация",
+    "uz": "autentifikatsiya",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "authorization",
+    "ru": "доступа",
+    "uz": "tekşiriş",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "auto-scaling",
+    "ru": "масштабирование",
+    "uz": "miqyoslaş",
+    "level": "C1",
+    "category": "технологии"
+  },
+  {
+    "en": "backend",
+    "ru": "часть/бэкенд",
+    "uz": "qismi/bekend",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "backpropagation",
+    "ru": "ошибки",
+    "uz": "usuli",
+    "level": "C1",
+    "category": "интеллект"
+  },
+  {
+    "en": "bandwidth",
+    "ru": "сети",
+    "uz": "ötqazuvçanligi",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "test",
+    "ru": "производительности/бенчмарк",
+    "uz": "sinovi/bençmark",
+    "level": "B2",
+    "category": "тестирование"
+  },
+  {
+    "en": "data",
+    "ru": "данные",
+    "uz": "ma'lumotlar",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "en": "bios",
+    "ru": "ввода-вывода/биос",
+    "uz": "tizimi/bios",
+    "level": "B2",
+    "category": "обеспечение"
+  },
+  {
+    "en": "operation",
+    "ru": "операция",
+    "uz": "amal",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "blockchain",
+    "ru": "блокчейн",
+    "uz": "blokçeyn",
+    "level": "B2",
+    "category": "криптография"
+  },
+  {
+    "en": "logic",
+    "ru": "логика",
+    "uz": "mantiqi",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "bootloader",
+    "ru": "системы",
+    "uz": "yuklovçisi/butlouder",
+    "level": "C1",
+    "category": "системы"
+  },
+  {
+    "en": "attack",
+    "ru": "атака",
+    "uz": "hujumi/injeksiya",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "overflow",
+    "ru": "буфера",
+    "uz": "tölib-toşişi",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "bounty",
+    "ru": "ошибки",
+    "uz": "dasturi",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "memory",
+    "ru": "память",
+    "uz": "xotira",
+    "level": "C1",
+    "category": "обеспечение"
+  },
+  {
+    "en": "stack",
+    "ru": "вызовов",
+    "uz": "steki",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "planning",
+    "ru": "мощностей",
+    "uz": "rejalaştiriş",
+    "level": "C1",
+    "category": "администрирование"
+  },
+  {
+    "en": "authority",
+    "ru": "сертификации",
+    "uz": "markazi",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "cipher",
+    "ru": "шифр",
+    "uz": "şifr",
+    "level": "C1",
+    "category": "криптография"
+  },
+  {
+    "en": "architecture",
+    "ru": "архитектура",
+    "uz": "arxitektura",
+    "level": "B2",
+    "category": "по"
+  },
+  {
+    "en": "computing",
+    "ru": "вычисления",
+    "uz": "hisoblaşlari",
+    "level": "C1",
+    "category": "обеспечение"
+  },
+  {
+    "en": "cluster",
+    "ru": "кластер",
+    "uz": "klaster",
+    "level": "B2",
+    "category": "серверы"
+  },
+  {
+    "en": "refactoring",
+    "ru": "кода",
+    "uz": "işlaş/refaktoring",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "storage",
+    "ru": "данных",
+    "uz": "ombori",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "interface",
+    "ru": "интерфейс/ui",
+    "uz": "interfeysi/ui",
+    "level": "B2",
+    "category": "интерфейсов"
+  },
+  {
+    "en": "compiler",
+    "ru": "компилятор",
+    "uz": "kompilyator",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "concurrency",
+    "ru": "параллелизм/конкурентность",
+    "uz": "işlaş/konkurrentlik",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "containerization",
+    "ru": "контейнеризация",
+    "uz": "konteynerlaş",
+    "level": "C1",
+    "category": "devops"
+  },
+  {
+    "en": "cors",
+    "ru": "ресурсами/cors",
+    "uz": "almaşinuvi/cors",
+    "level": "C1",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "cross-platform",
+    "ru": "кроссплатформенный",
+    "uz": "krossplatformali",
+    "level": "B2",
+    "category": "по"
+  },
+  {
+    "en": "cyberspace",
+    "ru": "киберпространство",
+    "uz": "kiberfazo",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "web",
+    "ru": "паутина",
+    "uz": "veb",
+    "level": "C1",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "breach",
+    "ru": "данных",
+    "uz": "çiqişi",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "mining",
+    "ru": "данных",
+    "uz": "qiliş",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "en": "structure",
+    "ru": "данных",
+    "uz": "tuzilmasi",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "indexing",
+    "ru": "индексирование",
+    "uz": "indekslaş",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "deadlock",
+    "ru": "блокировка/дедлок",
+    "uz": "qulflaniş/dedlok",
+    "level": "C1",
+    "category": "системы"
+  },
+  {
+    "en": "debugger",
+    "ru": "отладчик",
+    "uz": "qidiruvçi/debagger",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "decryption",
+    "ru": "расшифровка/дешифрование",
+    "uz": "yeçiş",
+    "level": "B2",
+    "category": "криптография"
+  },
+  {
+    "en": "learning",
+    "ru": "обучение",
+    "uz": "örganiş",
+    "level": "B2",
+    "category": "интеллект"
+  },
+  {
+    "en": "injection",
+    "ru": "sql-кода/sql-инъекция",
+    "uz": "inyeksiyasi",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "deployment",
+    "ru": "развёртывание/деплой",
+    "uz": "joylaştiriş/deplay",
+    "level": "B2",
+    "category": "devops"
+  },
+  {
+    "en": "deprecated",
+    "ru": "использованию",
+    "uz": "eskirgan/qöllanilmaydigan",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "system",
+    "ru": "система",
+    "uz": "tizimi",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "encryption",
+    "ru": "шифрование",
+    "uz": "şifrlaş",
+    "level": "C1",
+    "category": "криптография"
+  },
+  {
+    "en": "endpoint",
+    "ru": "api",
+    "uz": "nuqta/endpoint",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "diagram",
+    "ru": "сущность-связь",
+    "uz": "diagrammasi",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "ethernet",
+    "ru": "сеть/эзернет",
+    "uz": "tarmoq/ethernet",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "handling",
+    "ru": "исключений",
+    "uz": "işlaş",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "exploit",
+    "ru": "коде",
+    "uz": "dasturi",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "firewall",
+    "ru": "экран/файрвол",
+    "uz": "qalqon/fayrvol",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "firmware",
+    "ru": "по",
+    "uz": "dastur/proşivka",
+    "level": "B2",
+    "category": "обеспечение"
+  },
+  {
+    "en": "framework",
+    "ru": "понятий",
+    "uz": "tizimi",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "frontend",
+    "ru": "интерфейс/фронтенд",
+    "uz": "qismi/frontend",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "full-stack",
+    "ru": "полностековый/фулстек",
+    "uz": "stakli/full-stack",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "collection",
+    "ru": "памяти",
+    "uz": "tozalaş",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "out",
+    "ru": "земли",
+    "uz": "qilmoq",
+    "level": "B2",
+    "category": "конфликт"
+  },
+  {
+    "en": "ai",
+    "ru": "интеллект",
+    "uz": "intellekt",
+    "level": "B2",
+    "category": "интеллект"
+  },
+  {
+    "en": "repository",
+    "ru": "кода",
+    "uz": "ombori/repozitoriy",
+    "level": "B2",
+    "category": "по"
+  },
+  {
+    "en": "descent",
+    "ru": "спуск",
+    "uz": "tuşiş",
+    "level": "C1",
+    "category": "интеллект"
+  },
+  {
+    "en": "graphql",
+    "ru": "graphql",
+    "uz": "tili",
+    "level": "C1",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "function",
+    "ru": "хэш-функция",
+    "uz": "xeş-funksiya",
+    "level": "B2",
+    "category": "криптография"
+  },
+  {
+    "en": "honeypot",
+    "ru": "злоумышленников/ханипот",
+    "uz": "tuzoq/honeypot",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "hosting",
+    "ru": "хостинг",
+    "uz": "xosting",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "hyperlink",
+    "ru": "гиперссылка",
+    "uz": "giperhavola",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "hypervisor",
+    "ru": "гипервизор",
+    "uz": "gipervizor",
+    "level": "C1",
+    "category": "технологии"
+  },
+  {
+    "en": "idempotent",
+    "ru": "идемпотентный",
+    "uz": "özgarmas",
+    "level": "C1",
+    "category": "по"
+  },
+  {
+    "en": "inheritance",
+    "ru": "наследование",
+    "uz": "oliş",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "things",
+    "ru": "вещей",
+    "uz": "interneti",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "interoperability",
+    "ru": "совместимость",
+    "uz": "qobiliyati",
+    "level": "C1",
+    "category": "по"
+  },
+  {
+    "en": "interpreter",
+    "ru": "интерпретатор",
+    "uz": "interpretator",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "iteration",
+    "ru": "итерация/повторение",
+    "uz": "takrorlaniş/iteratsiya",
+    "level": "B2",
+    "category": "алгоритмы"
+  },
+  {
+    "en": "parsing",
+    "ru": "json",
+    "uz": "tahlili",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "kernel",
+    "ru": "системы",
+    "uz": "yadrosi",
+    "level": "C1",
+    "category": "системы"
+  },
+  {
+    "en": "latency",
+    "ru": "сети/пинг",
+    "uz": "keçikişi/ping",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "code",
+    "ru": "код",
+    "uz": "kod",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "balancing",
+    "ru": "нагрузки",
+    "uz": "taqsimlaş",
+    "level": "C1",
+    "category": "сети"
+  },
+  {
+    "en": "malware",
+    "ru": "обеспечение",
+    "uz": "ta'minot",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "microkernel",
+    "ru": "микроядро",
+    "uz": "mikroyadro",
+    "level": "C1",
+    "category": "системы"
+  },
+  {
+    "en": "microservices",
+    "ru": "микросервисы",
+    "uz": "mikroservislar",
+    "level": "C1",
+    "category": "по"
+  },
+  {
+    "en": "middleware",
+    "ru": "обеспечение",
+    "uz": "ta'minot",
+    "level": "C1",
+    "category": "по"
+  },
+  {
+    "en": "mitigation",
+    "ru": "рисков",
+    "uz": "yumşatiş",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "multi-threading",
+    "ru": "многопоточность",
+    "uz": "oqimlilik",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "namespace",
+    "ru": "имён",
+    "uz": "fazosi",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "node",
+    "ru": "узел/нода",
+    "uz": "tuguni/noda",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "normalization",
+    "ru": "данных",
+    "uz": "normallaştiriş",
+    "level": "C1",
+    "category": "данных"
+  },
+  {
+    "en": "recognition",
+    "ru": "символов",
+    "uz": "aniqlaş",
+    "level": "B2",
+    "category": "интеллект"
+  },
+  {
+    "en": "over-provisioning",
+    "ru": "ресурсов",
+    "uz": "ajratiş",
+    "level": "C1",
+    "category": "технологии"
+  },
+  {
+    "en": "sniffing",
+    "ru": "пакетов",
+    "uz": "oliş/sniffing",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "pagination",
+    "ru": "вывод/пагинация",
+    "uz": "sahifalaş/paginatsiya",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "parameter",
+    "ru": "параметр/аргумент",
+    "uz": "parametr/dalil",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "bit",
+    "ru": "чётности",
+    "uz": "biti",
+    "level": "C1",
+    "category": "обеспечение"
+  },
+  {
+    "en": "payload",
+    "ru": "код",
+    "uz": "kod",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "peer-to-peer",
+    "ru": "сеть/p2p",
+    "uz": "tarmoq/p2p",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "testing",
+    "ru": "тестирование/юнит-тестирование",
+    "uz": "testlaş",
+    "level": "B2",
+    "category": "тестирование"
+  },
+  {
+    "en": "phishing",
+    "ru": "фишинг/интернет-мошенничество",
+    "uz": "fişing/qalloblik",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "pixel",
+    "ru": "пиксель",
+    "uz": "piksel",
+    "level": "B2",
+    "category": "интерфейсов"
+  },
+  {
+    "en": "polymorphism",
+    "ru": "полиморфизм",
+    "uz": "polimorfizm",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "forwarding",
+    "ru": "портов",
+    "uz": "yönaltiriş",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "server",
+    "ru": "веб-сервер",
+    "uz": "veb-server",
+    "level": "B2",
+    "category": "серверы"
+  },
+  {
+    "en": "request",
+    "ru": "кода/пулл-реквест",
+    "uz": "sörovi/pull-rekvest",
+    "level": "B2",
+    "category": "по"
+  },
+  {
+    "en": "optimization",
+    "ru": "запросов",
+    "uz": "maqbullaştiriş",
+    "level": "C1",
+    "category": "данных"
+  },
+  {
+    "en": "ransomware",
+    "ru": "программа-вымогатель",
+    "uz": "dastur",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "limiting",
+    "ru": "запросов",
+    "uz": "çeklaş",
+    "level": "C1",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "recursion",
+    "ru": "рекурсия",
+    "uz": "rekursiya",
+    "level": "B2",
+    "category": "алгоритмы"
+  },
+  {
+    "en": "redundancy",
+    "ru": "избыточность/резервирование",
+    "uz": "zaxiralaş/ortiqçalik",
+    "level": "C1",
+    "category": "по"
+  },
+  {
+    "en": "design",
+    "ru": "дизайн",
+    "uz": "dizayn",
+    "level": "B2",
+    "category": "интерфейсов"
+  },
+  {
+    "en": "engineering",
+    "ru": "разработка/реверс-инжиниринг",
+    "uz": "muhandislik",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "rollback",
+    "ru": "изменений",
+    "uz": "qaytariş",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "access",
+    "ru": "суперпользователя",
+    "uz": "ruxsati",
+    "level": "B2",
+    "category": "системы"
+  },
+  {
+    "en": "router",
+    "ru": "маршрутизатор/роутер",
+    "uz": "yönaltirgiç/marşrutizator",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "scalability",
+    "ru": "масштабируемость",
+    "uz": "miqyoslanuvçanlik",
+    "level": "B2",
+    "category": "по"
+  },
+  {
+    "en": "schema",
+    "ru": "данных",
+    "uz": "sxemasi",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "scraping",
+    "ru": "данных",
+    "uz": "yiğiş/skreyping",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "script",
+    "ru": "сценарий/скрипт",
+    "uz": "stsenariy",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "serialization",
+    "ru": "данных",
+    "uz": "ketma-ketlaştiriş",
+    "level": "C1",
+    "category": "программирование"
+  },
+  {
+    "en": "serverless",
+    "ru": "вычисления",
+    "uz": "texnologiya",
+    "level": "C1",
+    "category": "технологии"
+  },
+  {
+    "en": "singleton",
+    "ru": "синглтон",
+    "uz": "qolipi",
+    "level": "C1",
+    "category": "по"
+  },
+  {
+    "en": "service",
+    "ru": "услуга/saas",
+    "uz": "ta'minot/saas",
+    "level": "B2",
+    "category": "технологии"
+  },
+  {
+    "en": "filter",
+    "ru": "спам-фильтр",
+    "uz": "filtri",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "spyware",
+    "ru": "обеспечение",
+    "uz": "dastur",
+    "level": "B2",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "trace",
+    "ru": "трассировка",
+    "uz": "kuzatuv/izlaş",
+    "level": "B2",
+    "category": "тестирование"
+  },
+  {
+    "en": "subnet",
+    "ru": "подсеть",
+    "uz": "tarmoq",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "supercomputer",
+    "ru": "суперкомпьютер",
+    "uz": "superkompyuter",
+    "level": "B2",
+    "category": "обеспечение"
+  },
+  {
+    "en": "synchronization",
+    "ru": "синхронизация",
+    "uz": "moslaştiriş/sinxronlaş",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "error",
+    "ru": "ошибка",
+    "uz": "xato",
+    "level": "B2",
+    "category": "программирование"
+  },
+  {
+    "en": "telemetry",
+    "ru": "метрик",
+    "uz": "yiğiş",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "en": "terminal",
+    "ru": "терминал",
+    "uz": "terminal",
+    "level": "B2",
+    "category": "системы"
+  },
+  {
+    "en": "throughput",
+    "ru": "способность",
+    "uz": "qobiliyati",
+    "level": "C1",
+    "category": "сети"
+  },
+  {
+    "en": "tokenization",
+    "ru": "данных",
+    "uz": "ajratiş",
+    "level": "C1",
+    "category": "science"
+  },
+  {
+    "en": "topology",
+    "ru": "топология",
+    "uz": "topologiyasi",
+    "level": "B2",
+    "category": "сети"
+  },
+  {
+    "en": "tuple",
+    "ru": "кортеж",
+    "uz": "kortej",
+    "level": "B2",
+    "category": "данных"
+  },
+  {
+    "en": "usability",
+    "ru": "использования/юзабилити",
+    "uz": "qulayligi/yuzabiliti",
+    "level": "B2",
+    "category": "интерфейсов"
+  },
+  {
+    "en": "validation",
+    "ru": "корректности",
+    "uz": "tekşiriş/tekşiruv",
+    "level": "B2",
+    "category": "по"
+  },
+  {
+    "en": "control",
+    "ru": "версий",
+    "uz": "boşqariş",
+    "level": "B2",
+    "category": "по"
+  },
+  {
+    "en": "machine",
+    "ru": "машина",
+    "uz": "maşina",
+    "level": "B2",
+    "category": "технологии"
+  },
+  {
+    "en": "virtualization",
+    "ru": "виртуализация",
+    "uz": "virtuallaştiriş",
+    "level": "C1",
+    "category": "технологии"
+  },
+  {
+    "en": "vulnerability",
+    "ru": "дня",
+    "uz": "zaiflik",
+    "level": "C1",
+    "category": "кибербезопасность"
+  },
+  {
+    "en": "crawler",
+    "ru": "робот/краулер",
+    "uz": "roboti/krouler",
+    "level": "B2",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "webhook",
+    "ru": "вебхук",
+    "uz": "vebhuk",
+    "level": "C1",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "websocket",
+    "ru": "веб-сокет",
+    "uz": "vebsoket",
+    "level": "C1",
+    "category": "веб-разработка"
+  },
+  {
+    "en": "wireframe",
+    "ru": "интерфейса/вайрфрейм",
+    "uz": "çizmasi/vayerfreym",
+    "level": "B2",
+    "category": "интерфейсов"
+  },
+  {
+    "en": "abolitionism",
+    "ru": "аболиционизм",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "absenteeism",
+    "ru": "избирателей",
+    "uz": "qatnaşmaslik",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "acquittal",
+    "ru": "приговор",
+    "uz": "hukmi",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "adjudication",
+    "ru": "решения",
+    "uz": "çiqariş",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "allegiance",
+    "ru": "государству",
+    "uz": "sadoqat/vafodorlik",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "anarchism",
+    "ru": "анархизм",
+    "uz": "anarxizm",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "apartheid",
+    "ru": "сегрегация",
+    "uz": "ayirmaçilik",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "appropriation",
+    "ru": "апроприация/присвоение",
+    "uz": "özlaştiriş",
+    "level": "C2",
+    "category": "культурология"
+  },
+  {
+    "en": "aristocracy",
+    "ru": "аристократия/знать",
+    "uz": "aristokratiya/zodagonlik",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "authoritarianism",
+    "ru": "авторитаризм",
+    "uz": "avtoritarizm",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "autocracy",
+    "ru": "автократия/самодержавие",
+    "uz": "hokimlik",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "ballot",
+    "ru": "бюллетень/голосование",
+    "uz": "beriş",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "bicameralism",
+    "ru": "система",
+    "uz": "tizimi",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "bipartisan",
+    "ru": "двухпартийный",
+    "uz": "partiyaviy",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "bourgeoisie",
+    "ru": "буржуазия",
+    "uz": "burjuaziya",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "caucus",
+    "ru": "фракции",
+    "uz": "yiğilişi",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "ceasefire",
+    "ru": "огня",
+    "uz": "töxtatiş",
+    "level": "C1",
+    "category": "безопасность"
+  },
+  {
+    "en": "engagement",
+    "ru": "активность",
+    "uz": "faolligi",
+    "level": "C1",
+    "category": "общество"
+  },
+  {
+    "en": "disobedience",
+    "ru": "неповиновение",
+    "uz": "böysunmasligi",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "liberties",
+    "ru": "свободы",
+    "uz": "erkinliklari",
+    "level": "C1",
+    "category": "человека"
+  },
+  {
+    "en": "clemency",
+    "ru": "суда",
+    "uz": "afv/rahmdillik",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "coercion",
+    "ru": "принуждение/насилие",
+    "uz": "majburlaş/zöravonlik",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "colonialism",
+    "ru": "колониализм",
+    "uz": "mustamlakaçilik/kolonializm",
+    "level": "C1",
+    "category": "история"
+  },
+  {
+    "en": "communitarianism",
+    "ru": "коммунитаризм",
+    "uz": "kommunitarizm",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "concession",
+    "ru": "уступка/концессия",
+    "uz": "beriş/imtiyoz",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "confederation",
+    "ru": "конфедерация",
+    "uz": "konfederatsiya",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "constituency",
+    "ru": "округ",
+    "uz": "okrugi",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "constitutionality",
+    "ru": "конституционность",
+    "uz": "konstitutsiyaviylik",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "corporatism",
+    "ru": "корпоративизм",
+    "uz": "korporativizm",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "counterinsurgency",
+    "ru": "повстанцами",
+    "uz": "kuraş",
+    "level": "C2",
+    "category": "безопасность"
+  },
+  {
+    "en": "d'etat",
+    "ru": "переворот",
+    "uz": "töntarişi",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "humanity",
+    "ru": "человечности",
+    "uz": "jinoyatlar",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "criminology",
+    "ru": "криминология",
+    "uz": "kriminologiya",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "cross-examination",
+    "ru": "допрос",
+    "uz": "söroq",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "demilitarization",
+    "ru": "демилитаризация/разоружение",
+    "uz": "qurolsizlantiriş",
+    "level": "C1",
+    "category": "отношения"
+  },
+  {
+    "en": "democracy",
+    "ru": "демократия",
+    "uz": "hokimiyati",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "democratization",
+    "ru": "демократизация",
+    "uz": "demokratlaştiriş",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "demography",
+    "ru": "демография",
+    "uz": "demografiya",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "deportation",
+    "ru": "депортация/высылка",
+    "uz": "yuboriş",
+    "level": "C1",
+    "category": "миграция"
+  },
+  {
+    "en": "deregulation",
+    "ru": "ограничений",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "despotism",
+    "ru": "деспотизм/произвол",
+    "uz": "despotizm/zulmkorlik",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "dictatorship",
+    "ru": "диктатура",
+    "uz": "diktatura",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "disenfranchisement",
+    "ru": "прав",
+    "uz": "qiliş",
+    "level": "C2",
+    "category": "выборы"
+  },
+  {
+    "en": "dissident",
+    "ru": "диссидент/инокомыслящий",
+    "uz": "fikrlovçi",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "doctrine",
+    "ru": "доктрина/учение",
+    "uz": "doktrina/ta'limot",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "process",
+    "ru": "процедура",
+    "uz": "jarayoni",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "egalitarianism",
+    "ru": "равноправие",
+    "uz": "nazariyasi/egalitarizm",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "roll",
+    "ru": "избирателей",
+    "uz": "röyxati",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "emancipation",
+    "ru": "эмансипация/освобождение",
+    "uz": "böliş",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "enactment",
+    "ru": "закона",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "законодательство"
+  },
+  {
+    "en": "enfranchisement",
+    "ru": "прав",
+    "uz": "beriş",
+    "level": "C2",
+    "category": "выборы"
+  },
+  {
+    "en": "ethnicity",
+    "ru": "принадлежность",
+    "uz": "mansublik",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "ethnocentrism",
+    "ru": "этноцентризм",
+    "uz": "etnosentrizm",
+    "level": "C2",
+    "category": "культурология"
+  },
+  {
+    "en": "exile",
+    "ru": "ссылка",
+    "uz": "surgun/quvğin",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "faction",
+    "ru": "фракция/группировка",
+    "uz": "fraksiya/guruhbozlik",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "fascism",
+    "ru": "фашизм",
+    "uz": "faşizm",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "federalism",
+    "ru": "федерализм",
+    "uz": "federalizm",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "fundamentalism",
+    "ru": "фундаментализм",
+    "uz": "fundamentalizm",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "genocide",
+    "ru": "народа",
+    "uz": "genotsid/qirğin",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "gerrymandering",
+    "ru": "округов",
+    "uz": "böliş",
+    "level": "C2",
+    "category": "выборы"
+  },
+  {
+    "en": "rights",
+    "ru": "права",
+    "uz": "huquqlar",
+    "level": "C2",
+    "category": "человека"
+  },
+  {
+    "en": "aid",
+    "ru": "помощь",
+    "uz": "yordami",
+    "level": "C1",
+    "category": "отношения"
+  },
+  {
+    "en": "politics",
+    "ru": "идентичности",
+    "uz": "siyosati",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "ideology",
+    "ru": "идеология",
+    "uz": "mafkura/ideologiya",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "impeachment",
+    "ru": "должности",
+    "uz": "çetlatiş",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "imperialism",
+    "ru": "империализм",
+    "uz": "imperializm",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "incarceration",
+    "ru": "заключение",
+    "uz": "oliş",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "indictment",
+    "ru": "акт",
+    "uz": "xulosasi",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "peoples",
+    "ru": "народы",
+    "uz": "xalqlar",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "indoctrination",
+    "ru": "обработка",
+    "uz": "singdiriş",
+    "level": "C2",
+    "category": "идеология"
+  },
+  {
+    "en": "infringement",
+    "ru": "права/посягательство",
+    "uz": "buzilişi",
+    "level": "C1",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "inquest",
+    "ru": "расследование/дознание",
+    "uz": "tergovi/suruştüruv",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "internment",
+    "ru": "задержание",
+    "uz": "saqlaş",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "judiciary",
+    "ru": "власть",
+    "uz": "hokimiyati",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "juror",
+    "ru": "заседатель",
+    "uz": "sudya",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "jury",
+    "ru": "присяжных",
+    "uz": "hay'ati",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "kleptocracy",
+    "ru": "воров",
+    "uz": "hokimiyati",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "legislature",
+    "ru": "орган",
+    "uz": "organ",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "legitimacy",
+    "ru": "власти",
+    "uz": "qonuniylik/legitimlik",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "libel",
+    "ru": "печати",
+    "uz": "tuhmat",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "liberalism",
+    "ru": "либерализм",
+    "uz": "liberalizm",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "libertarianism",
+    "ru": "либертарианство",
+    "uz": "libertarianizm",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "lobbyist",
+    "ru": "лоббист",
+    "uz": "lobbist",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "magistrate",
+    "ru": "судья/магистрат",
+    "uz": "sudyasi/magistrat",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "malfeasance",
+    "ru": "преступление",
+    "uz": "qiliş",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "mandate",
+    "ru": "полномочие",
+    "uz": "mandat/vakolat",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "manslaughter",
+    "ru": "убийство",
+    "uz": "qotillik",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "marxism",
+    "ru": "марксизм",
+    "uz": "marksizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "mediator",
+    "ru": "посредник",
+    "uz": "vositaçi/mediator",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "meritocracy",
+    "ru": "достойных",
+    "uz": "hokimiyati",
+    "level": "C2",
+    "category": "социология"
+  },
+  {
+    "en": "militarism",
+    "ru": "милитаризм",
+    "uz": "militarizm",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "misdemeanor",
+    "ru": "правонарушение",
+    "uz": "huquqbuzarlik",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "rule",
+    "ru": "толпы",
+    "uz": "hokimiyati/oxlokratiya",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "multiculturalism",
+    "ru": "мультикультурализм",
+    "uz": "madaniyatlilik/multikulturalizm",
+    "level": "C1",
+    "category": "культурология"
+  },
+  {
+    "en": "nation-state",
+    "ru": "государство",
+    "uz": "davlat",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "nationalism",
+    "ru": "национализм",
+    "uz": "millatçilik",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "naturalization",
+    "ru": "гражданство",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "миграция"
+  },
+  {
+    "en": "nepotism",
+    "ru": "непотизм/кумовство",
+    "uz": "qarindoş-uruğçilik/nepotizm",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "nihilism",
+    "ru": "авторитетов",
+    "uz": "etiş",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "nobility",
+    "ru": "дворянство/знать",
+    "uz": "zodagonlar",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "organization",
+    "ru": "организация/нпо",
+    "uz": "taşkiloti/nnt",
+    "level": "C1",
+    "category": "общество"
+  },
+  {
+    "en": "non-violence",
+    "ru": "протест",
+    "uz": "zöravonliksizlik",
+    "level": "C1",
+    "category": "общество"
+  },
+  {
+    "en": "nullification",
+    "ru": "недействительным",
+    "uz": "topiş",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "oligarchy",
+    "ru": "олигархия",
+    "uz": "oligarxiya",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "ombudsman",
+    "ru": "человека",
+    "uz": "vakili",
+    "level": "C1",
+    "category": "человека"
+  },
+  {
+    "en": "ordinance",
+    "ru": "постановление",
+    "uz": "qaror/farmoyiş",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "pacifism",
+    "ru": "мир",
+    "uz": "pasifizm/tinçliksevarlik",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "parliament",
+    "ru": "парламент",
+    "uz": "majlis",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "republic",
+    "ru": "республика",
+    "uz": "respublika",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "parole",
+    "ru": "освобождение",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "partisan",
+    "ru": "партии/пристрастный",
+    "uz": "tarafkaş",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "patriarchy",
+    "ru": "патриархат",
+    "uz": "ustunligi",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "patronage",
+    "ru": "покровительство",
+    "uz": "homiylik/rahnamolik",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "pluralism",
+    "ru": "подходов",
+    "uz": "plyuralizm/xilma-xillik",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "polarization",
+    "ru": "общества",
+    "uz": "qutblanişi",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "populism",
+    "ru": "популизм",
+    "uz": "niqobi",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "prerogative",
+    "ru": "право/прерогатива",
+    "uz": "huquq/prerogativa",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "representation",
+    "ru": "система",
+    "uz": "tizimi",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "reactionary",
+    "ru": "реформ",
+    "uz": "qarşi",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "reapportionment",
+    "ru": "мандатов",
+    "uz": "taqsimlaş",
+    "level": "C2",
+    "category": "парламент"
+  },
+  {
+    "en": "rebellion",
+    "ru": "восстание/бунт",
+    "uz": "isyon/qözğolon",
+    "level": "C1",
+    "category": "безопасность"
+  },
+  {
+    "en": "referendum",
+    "ru": "референдум",
+    "uz": "ovozi",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "refugee",
+    "ru": "беженец",
+    "uz": "qoçqin",
+    "level": "C1",
+    "category": "миграция"
+  },
+  {
+    "en": "reparation",
+    "ru": "ущерба",
+    "uz": "qoplaş",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "repeal",
+    "ru": "закона/аннулирование",
+    "uz": "qiliş",
+    "level": "C1",
+    "category": "законодательство"
+  },
+  {
+    "en": "republicanism",
+    "ru": "республиканизм",
+    "uz": "respublikaçilik",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "resolution",
+    "ru": "резолюция/постановление",
+    "uz": "rezolyutsiya/qaror",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "schism",
+    "ru": "раскол/схизма",
+    "uz": "ixtilof/böliniş",
+    "level": "C2",
+    "category": "культурология"
+  },
+  {
+    "en": "secession",
+    "ru": "территории",
+    "uz": "çiqiş/sesessiya",
+    "level": "C2",
+    "category": "политология"
+  },
+  {
+    "en": "secularism",
+    "ru": "секуляризм/светскость",
+    "uz": "dunyoviylik/sekulyarizm",
+    "level": "C1",
+    "category": "общество"
+  },
+  {
+    "en": "sedition",
+    "ru": "мятежу",
+    "uz": "qiliş",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "segregation",
+    "ru": "групп",
+    "uz": "ajratiş/segregatsiya",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "powers",
+    "ru": "властей",
+    "uz": "bölinişi",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "settlement",
+    "ru": "урегулирование",
+    "uz": "kelişuv",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "cabinet",
+    "ru": "министров",
+    "uz": "kabineti",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "mobility",
+    "ru": "мобильность",
+    "uz": "harakatçanlik",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "socialism",
+    "ru": "социализм",
+    "uz": "sotsializm",
+    "level": "C1",
+    "category": "идеология"
+  },
+  {
+    "en": "committee",
+    "ru": "парламента",
+    "uz": "qömita",
+    "level": "C1",
+    "category": "парламент"
+  },
+  {
+    "en": "decisis",
+    "ru": "прецедентов",
+    "uz": "qoidasi",
+    "level": "C2",
+    "category": "юриспруденция"
+  },
+  {
+    "en": "suffrage",
+    "ru": "право",
+    "uz": "huquqi",
+    "level": "C1",
+    "category": "выборы"
+  },
+  {
+    "en": "summons",
+    "ru": "ответчику",
+    "uz": "xabarnomasi",
+    "level": "C1",
+    "category": "суд"
+  },
+  {
+    "en": "supranational",
+    "ru": "наднациональный",
+    "uz": "ega",
+    "level": "C2",
+    "category": "отношения"
+  },
+  {
+    "en": "surveillance",
+    "ru": "наблюдение/слежка",
+    "uz": "nazorat",
+    "level": "C1",
+    "category": "безопасность"
+  },
+  {
+    "en": "theocracy",
+    "ru": "духовенства",
+    "uz": "davlat",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "totalitarianism",
+    "ru": "тоталитаризм",
+    "uz": "totalitarizm",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "treason",
+    "ru": "измена",
+    "uz": "xiyonat",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "tyranny",
+    "ru": "тирания/деспотия",
+    "uz": "tiraniya/zulmkorlik",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "ultimatum",
+    "ru": "ультиматум",
+    "uz": "talab",
+    "level": "C1",
+    "category": "дипломатия"
+  },
+  {
+    "en": "unanimous",
+    "ru": "единогласный",
+    "uz": "qilingan",
+    "level": "C1",
+    "category": "политология"
+  },
+  {
+    "en": "urbanization",
+    "ru": "урбанизация",
+    "uz": "şaharlaşuv/urbanizatsiya",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "veto",
+    "ru": "запрета",
+    "uz": "huquqi",
+    "level": "C1",
+    "category": "управление"
+  },
+  {
+    "en": "vigilantism",
+    "ru": "самосуд",
+    "uz": "jazolaş",
+    "level": "C2",
+    "category": "право"
+  },
+  {
+    "en": "warrant",
+    "ru": "обыск",
+    "uz": "orderi/ruxsatnoma",
+    "level": "C1",
+    "category": "право"
+  },
+  {
+    "en": "writ",
+    "ru": "приказ/предписание",
+    "uz": "buyruği",
+    "level": "C2",
+    "category": "суд"
+  },
+  {
+    "en": "xenophobia",
+    "ru": "иностранцам",
+    "uz": "köriş",
+    "level": "C1",
+    "category": "социология"
+  },
+  {
+    "en": "disguise",
+    "ru": "благом",
+    "uz": "yaxşilik",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
+  },
+  {
+    "en": "ocean",
+    "ru": "море",
+    "uz": "miqdor",
+    "level": "B2",
+    "category": "идиомы"
+  },
+  {
+    "en": "words",
+    "ru": "слов",
+    "uz": "afzal",
+    "level": "B2",
+    "category": "идиомы"
+  },
+  {
+    "en": "chew",
+    "ru": "ношу",
+    "uz": "oliş",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "bullet",
+    "ru": "шаг",
+    "uz": "çidamoq",
+    "level": "C1",
+    "category": "решений"
+  },
+  {
+    "en": "contention",
+    "ru": "спора",
+    "uz": "manbayi",
+    "level": "C1",
+    "category": "конфликт"
+  },
+  {
+    "en": "ice",
+    "ru": "льду/рисковать",
+    "uz": "yurmoq",
+    "level": "B2",
+    "category": "решений"
+  },
+  {
+    "en": "about",
+    "ru": "чему-либо/вызывать",
+    "uz": "çiqarmoq",
+    "level": "B2",
+    "category": "причинность"
+  },
+  {
+    "en": "bridges",
+    "ru": "мосты",
+    "uz": "qoldirmaslik",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
+  },
+  {
+    "en": "hatchet",
+    "ru": "войны/помириться",
+    "uz": "unutmoq/yaraşmoq",
+    "level": "B2",
+    "category": "конфликт"
+  },
+  {
+    "en": "off",
+    "ru": "лекарства/угасать",
+    "uz": "yöqolmoq/kamaymoq",
+    "level": "B2",
+    "category": "здоровье"
+  },
+  {
+    "en": "shots",
+    "ru": "тон",
+    "uz": "bermoq",
+    "level": "C1",
+    "category": "общение"
+  },
+  {
+    "en": "red-handed",
+    "ru": "поличным",
+    "uz": "uşlamoq",
+    "level": "B2",
+    "category": "право"
+  },
+  {
+    "en": "line",
+    "ru": "дозволенного",
+    "uz": "belgilamoq",
+    "level": "B2",
+    "category": "решений"
+  },
+  {
+    "en": "corners",
+    "ru": "качеству",
+    "uz": "qilmoq",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "chase",
+    "ru": "сути",
+    "uz": "köçmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "advocate",
+    "ru": "дискуссии",
+    "uz": "çiquvçi",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
+  },
+  {
+    "en": "music",
+    "ru": "ответ",
+    "uz": "bermoq",
+    "level": "B2",
+    "category": "ответственность"
+  },
+  {
+    "en": "ground",
+    "ru": "соприкосновения",
+    "uz": "topmoq/kelişmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "fiddle",
+    "ru": "огурчик",
+    "uz": "mustahkam",
+    "level": "B2",
+    "category": "здоровье"
+  },
+  {
+    "en": "grip",
+    "ru": "руки",
+    "uz": "yiğmoq",
+    "level": "B2",
+    "category": "эмоции"
+  },
+  {
+    "en": "business",
+    "ru": "делу",
+    "uz": "ötmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "doubt",
+    "ru": "доказательств",
+    "uz": "işonmoq",
+    "level": "C1",
+    "category": "доверие"
+  },
+  {
+    "en": "flames",
+    "ru": "провалиться",
+    "uz": "bölmoq",
+    "level": "C1",
+    "category": "неудача"
+  },
+  {
+    "en": "mile",
+    "ru": "усилия",
+    "uz": "qilmoq",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "straws",
+    "ru": "соломинку",
+    "uz": "yopişmoq",
+    "level": "C1",
+    "category": "эмоции"
+  },
+  {
+    "en": "feeling",
+    "ru": "ощущать",
+    "uz": "qilmoq/sezmoq",
+    "level": "B2",
+    "category": "интуиция"
+  },
+  {
+    "en": "feelings",
+    "ru": "чувства",
+    "uz": "bölmoq",
+    "level": "B2",
+    "category": "эмоции"
+  },
+  {
+    "en": "grapevine",
+    "ru": "молвой",
+    "uz": "eşitmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "bottom",
+    "ru": "дно",
+    "uz": "tuşkunlik",
+    "level": "C1",
+    "category": "эмоции"
+  },
+  {
+    "en": "horses",
+    "ru": "спеши",
+    "uz": "şoşilma/sabrlaş",
+    "level": "B2",
+    "category": "речь"
+  },
+  {
+    "en": "nutshell",
+    "ru": "говоря",
+    "uz": "aytganda/xullas",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "bandwagon",
+    "ru": "большинству",
+    "uz": "ergaşmoq",
+    "level": "B2",
+    "category": "общество"
+  },
+  {
+    "en": "gun",
+    "ru": "преждевременно",
+    "uz": "qöymoq",
+    "level": "B2",
+    "category": "решений"
+  },
+  {
+    "en": "example",
+    "ru": "пример",
+    "uz": "qilmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "unturned",
+    "ru": "всё",
+    "uz": "qoldirmaslik",
+    "level": "C1",
+    "category": "работа"
+  },
+  {
+    "en": "bygones",
+    "ru": "вон",
+    "uz": "unutmoq",
+    "level": "B2",
+    "category": "отношения"
+  },
+  {
+    "en": "steam",
+    "ru": "напряжение",
+    "uz": "bosmoq",
+    "level": "B2",
+    "category": "эмоции"
+  },
+  {
+    "en": "meet",
+    "ru": "концами",
+    "uz": "qilmoq",
+    "level": "B2",
+    "category": "деньги"
+  },
+  {
+    "en": "bud",
+    "ru": "корню",
+    "uz": "töxtatmoq",
+    "level": "C1",
+    "category": "решений"
+  },
+  {
+    "en": "no-brainer",
+    "ru": "задача",
+    "uz": "yeçim",
+    "level": "B2",
+    "category": "речь"
+  },
+  {
+    "en": "cuff",
+    "ru": "подготовки/экспромтом",
+    "uz": "tösatdan",
+    "level": "C1",
+    "category": "общение"
+  },
+  {
+    "en": "record",
+    "ru": "конфиденциально",
+    "uz": "bilan/norasmiy",
+    "level": "C1",
+    "category": "общение"
+  },
+  {
+    "en": "way",
+    "ru": "предпосылки",
+    "uz": "yaratmoq",
+    "level": "B2",
+    "category": "успех"
+  },
+  {
+    "en": "strings",
+    "ru": "ниточки",
+    "uz": "foydalanmoq",
+    "level": "C1",
+    "category": "работа"
+  },
+  {
+    "en": "basket",
+    "ru": "карту",
+    "uz": "tikmoq",
+    "level": "B2",
+    "category": "решений"
+  },
+  {
+    "en": "bar",
+    "ru": "стандарты",
+    "uz": "kötarmoq",
+    "level": "B2",
+    "category": "работа"
+  },
+  {
+    "en": "lines",
+    "ru": "строк",
+    "uz": "tuşunmoq",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
+  },
+  {
+    "en": "of",
+    "ru": "запасы/заканчиваться",
+    "uz": "qolmoq/qolmaslik",
+    "level": "B2",
+    "category": "ресурсы"
+  },
+  {
+    "en": "lining",
+    "ru": "беды",
+    "uz": "yaxşilik",
+    "level": "B2",
+    "category": "эмоции"
+  },
+  {
+    "en": "guns",
+    "ru": "позиций",
+    "uz": "turmoq",
+    "level": "C1",
+    "category": "конфликт"
+  },
+  {
+    "en": "upon",
+    "ru": "натыкаться/обнаруживать",
+    "uz": "olmoq",
+    "level": "B2",
+    "category": "исследование"
+  },
+  {
+    "en": "aback",
+    "ru": "врасплох/ошеломить",
+    "uz": "qoldirmoq/esankiratmoq",
+    "level": "C1",
+    "category": "эмоции"
+  },
+  {
+    "en": "after",
+    "ru": "похожим",
+    "uz": "tortmoq/öxşamoq",
+    "level": "B2",
+    "category": "семья"
+  },
+  {
+    "en": "granted",
+    "ru": "должное",
+    "uz": "bilmoq",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
+  },
+  {
+    "en": "worlds",
+    "ru": "сторон",
+    "uz": "yutuq",
+    "level": "B2",
+    "category": "идиомы"
+  },
+  {
+    "en": "iceberg",
+    "ru": "айсберга",
+    "uz": "qismi",
+    "level": "B2",
+    "category": "мышление"
+  },
+  {
+    "en": "knot",
+    "ru": "брака/жениться",
+    "uz": "boğlamoq",
+    "level": "B2",
+    "category": "отношения"
+  },
+  {
+    "en": "base",
+    "ru": "часов",
+    "uz": "olmoq",
+    "level": "B2",
+    "category": "общение"
+  },
+  {
+    "en": "agnosticism",
+    "ru": "агностицизм",
+    "uz": "etiş",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "analogy",
+    "ru": "аналогия/сходство",
+    "uz": "öxşaşlik/qiyos",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "anachronism",
+    "ru": "несоответствие",
+    "uz": "kelmaslik",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "anthropocentric",
+    "ru": "антропоцентрический",
+    "uz": "markazli",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "anthropomorphism",
+    "ru": "антропоморфизм/очеловечивание",
+    "uz": "antropomorfizm/insoniylaştiriş",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "antinomy",
+    "ru": "законе",
+    "uz": "ziddiyati",
+    "level": "C2",
+    "category": "логика"
+  },
+  {
+    "en": "aporia",
+    "ru": "тупик",
+    "uz": "muammo",
+    "level": "C2",
+    "category": "логика"
+  },
+  {
+    "en": "apologist",
+    "ru": "учения",
+    "uz": "himoyaçi/apologet",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "asceticism",
+    "ru": "аскетизм/самоотречение",
+    "uz": "zohidlik/askatizm",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "assertion",
+    "ru": "утверждение/суждение",
+    "uz": "fikr",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "opposition",
+    "ru": "оппозиция",
+    "uz": "qarama-qarşilik",
+    "level": "C2",
+    "category": "лингвистика"
+  },
+  {
+    "en": "canonical",
+    "ru": "канонический/общепринятый",
+    "uz": "kanonik/me'yoriy",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "imperative",
+    "ru": "требование/императив",
+    "uz": "talab/imperativ",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "causality",
+    "ru": "связь/каузальность",
+    "uz": "boğliqligi",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "coherence",
+    "ru": "связность/согласованность",
+    "uz": "izçillik/uyğunlik",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "commensurable",
+    "ru": "соизмеримый",
+    "uz": "böladiğan",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "conjecture",
+    "ru": "догадка/гипотеза",
+    "uz": "taxmin/faraz",
+    "level": "C1",
+    "category": "эпистемология"
+  },
+  {
+    "en": "connotation",
+    "ru": "значение",
+    "uz": "ma'no/konnotatsiya",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "constructivism",
+    "ru": "конструктивизм",
+    "uz": "konstruktivizm",
+    "level": "C2",
+    "category": "познания"
+  },
+  {
+    "en": "contextualize",
+    "ru": "контекст",
+    "uz": "tüşuntirmoq",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "contingent",
+    "ru": "обстоятельств",
+    "uz": "boğliq",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "corollary",
+    "ru": "вывод",
+    "uz": "xulosa/oqibat",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "cosmogony",
+    "ru": "мира",
+    "uz": "çiqişi",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "deconstruct",
+    "ru": "концепт",
+    "uz": "yoritmoq",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "deontology",
+    "ru": "долга",
+    "uz": "axloqi",
+    "level": "C2",
+    "category": "этика"
+  },
+  {
+    "en": "dialectic",
+    "ru": "диалектика",
+    "uz": "rivojlaniş",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "discourse",
+    "ru": "дискурс/рассуждение",
+    "uz": "maydoni",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "disposition",
+    "ru": "склонность/предрасположенность",
+    "uz": "intiliş",
+    "level": "C1",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "dogma",
+    "ru": "убеждение",
+    "uz": "aqida/dogma",
+    "level": "C1",
+    "category": "эпистемология"
+  },
+  {
+    "en": "dualism",
+    "ru": "дуализм/двойственность",
+    "uz": "asoslilik",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "essentialism",
+    "ru": "сущности",
+    "uz": "ustuvorligi",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "ethics",
+    "ru": "этика/нравственность",
+    "uz": "axloqşunoslik/etika",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "ethos",
+    "ru": "облик/этос",
+    "uz": "asoslari/etos",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "existentialism",
+    "ru": "экзистенциализм",
+    "uz": "falsafasi",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "fatalism",
+    "ru": "предопределение",
+    "uz": "beriş",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "historicism",
+    "ru": "историцизм",
+    "uz": "tamoyili",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "humanism",
+    "ru": "гуманизм/человеколюбие",
+    "uz": "insonparvarlik/gumanizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "hyperbole",
+    "ru": "гипербола/преувеличение",
+    "uz": "mubolağa/börttiriş",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "idealism",
+    "ru": "идеализм",
+    "uz": "idealizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "immanent",
+    "ru": "присущий",
+    "uz": "xos/ajralmas",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "reasoning",
+    "ru": "рассуждение",
+    "uz": "muşohada",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "inference",
+    "ru": "вывод/заключение",
+    "uz": "natija",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "inherent",
+    "ru": "присущий/неотъемлемый",
+    "uz": "xususiyat",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "instrumentalism",
+    "ru": "инструментализм",
+    "uz": "tamoyili",
+    "level": "C2",
+    "category": "эпистемология"
+  },
+  {
+    "en": "intellectualism",
+    "ru": "интеллектуализм",
+    "uz": "intellektualizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "intersubjectivity",
+    "ru": "интерсубъективность",
+    "uz": "muştaraklik",
+    "level": "C2",
+    "category": "познания"
+  },
+  {
+    "en": "intuitionism",
+    "ru": "интуитивизм",
+    "uz": "falsafasi",
+    "level": "C2",
+    "category": "эпистемология"
+  },
+  {
+    "en": "irony",
+    "ru": "насмешка",
+    "uz": "kinoya/pistehza",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "positivism",
+    "ru": "позитивизм",
+    "uz": "pozitivizm",
+    "level": "C1",
+    "category": "эпистемология"
+  },
+  {
+    "en": "materialism",
+    "ru": "материализм",
+    "uz": "moddiyunçilik/materializm",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "maxim",
+    "ru": "правило",
+    "uz": "qoida/hikmat",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "metaphysics",
+    "ru": "метафизика",
+    "uz": "mohiyati",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "methodology",
+    "ru": "методология",
+    "uz": "usullari",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "monism",
+    "ru": "начале",
+    "uz": "ta'limoti",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "relativism",
+    "ru": "знаний",
+    "uz": "tamoyili",
+    "level": "C1",
+    "category": "эпистемология"
+  },
+  {
+    "en": "mysticism",
+    "ru": "мистицизм",
+    "uz": "falsafasi",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "narrative",
+    "ru": "повествование",
+    "uz": "ğoya",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "naturalism",
+    "ru": "натурализм",
+    "uz": "naturalizm",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "nominalism",
+    "ru": "номинализм",
+    "uz": "nominalizm",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "normative",
+    "ru": "нормы",
+    "uz": "beruvçi",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "objectivity",
+    "ru": "объективность",
+    "uz": "xolislik/ob'yektivlik",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "ontology",
+    "ru": "бытии",
+    "uz": "ta'limot",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "orthodox",
+    "ru": "ортодоксальный/традиционный",
+    "uz": "an'anaviy/sobitqadam",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "paradox",
+    "ru": "противоречие",
+    "uz": "ziddiyat",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "pedantic",
+    "ru": "дотошный",
+    "uz": "maydakaş/pedantik",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "phenomenology",
+    "ru": "феноменология",
+    "uz": "tahlili",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "skepticism",
+    "ru": "скептицизм/сомнение",
+    "uz": "qaraş",
+    "level": "C1",
+    "category": "мышление"
+  },
+  {
+    "en": "plausibility",
+    "ru": "правдоподобие",
+    "uz": "yaqinlik",
+    "level": "C1",
+    "category": "мышление"
+  },
+  {
+    "en": "polemic",
+    "ru": "спор",
+    "uz": "bahs/munozara",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "postmodernism",
+    "ru": "постмодернизм",
+    "uz": "postmodernizm",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "postulate",
+    "ru": "положение",
+    "uz": "qoida",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "premise",
+    "ru": "суждение",
+    "uz": "fikr",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "presupposition",
+    "ru": "предпосылка/пресуппозиция",
+    "uz": "taxmin",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "probability",
+    "ru": "вероятность",
+    "uz": "ehtimollik",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "proof",
+    "ru": "доказательств",
+    "uz": "yetarliligi",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "proposition",
+    "ru": "суждение/тезис",
+    "uz": "tasdiq/mulohaza",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "proselytize",
+    "ru": "взгляды",
+    "uz": "qilmoq",
+    "level": "C2",
+    "category": "этика"
+  },
+  {
+    "en": "qualitative",
+    "ru": "качественный",
+    "uz": "oid",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "quantitative",
+    "ru": "количественный",
+    "uz": "miqdoriy",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "quintessence",
+    "ru": "суть",
+    "uz": "qism",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "rationalism",
+    "ru": "разум",
+    "uz": "tayaniş",
+    "level": "C1",
+    "category": "эпистемология"
+  },
+  {
+    "en": "realism",
+    "ru": "реализм",
+    "uz": "muvofiqlik",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "reductionism",
+    "ru": "простому",
+    "uz": "reduksionizm/soddalaştiriş",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "rigor",
+    "ru": "метода/точность",
+    "uz": "talab",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "scholasticism",
+    "ru": "схоластика",
+    "uz": "aqidaparastlik",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "semantics",
+    "ru": "сторона",
+    "uz": "qatlami",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "semiotics",
+    "ru": "знаках",
+    "uz": "tizimi",
+    "level": "C2",
+    "category": "лингвистика"
+  },
+  {
+    "en": "solipsism",
+    "ru": "солипсизм",
+    "uz": "mavjudligi",
+    "level": "C2",
+    "category": "эпистемология"
+  },
+  {
+    "en": "sophistry",
+    "ru": "рассуждение",
+    "uz": "mantiq",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "speculative",
+    "ru": "умозрительный/спекулятивный",
+    "uz": "asoslangan",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "stoicism",
+    "ru": "духа",
+    "uz": "falsafasi",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "subjectivity",
+    "ru": "субъективность",
+    "uz": "yondaşuv",
+    "level": "C1",
+    "category": "познания"
+  },
+  {
+    "en": "substantiate",
+    "ru": "доказательствами",
+    "uz": "bermoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "syllogism",
+    "ru": "силлогизм/умозаключение",
+    "uz": "qolipi",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "ideas",
+    "ru": "взглядов",
+    "uz": "muştarakligi",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "tautology",
+    "ru": "же",
+    "uz": "takror",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "tenet",
+    "ru": "учения",
+    "uz": "tamoyili/aqida",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "thesis",
+    "ru": "положение",
+    "uz": "ğoya",
+    "level": "C1",
+    "category": "логика"
+  },
+  {
+    "en": "transcendental",
+    "ru": "трансцендентный/запредельный",
+    "uz": "taşqari/transsendent",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "truism",
+    "ru": "истина/трюизм",
+    "uz": "gap",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "utilitarianism",
+    "ru": "пользы",
+    "uz": "axloqi",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "veracity",
+    "ru": "правдивость/достоверность",
+    "uz": "haqqoniylik/rostlik",
+    "level": "C1",
+    "category": "мышление"
+  },
+  {
+    "en": "verification",
+    "ru": "истинности",
+    "uz": "tekşiriş/tekşiruv",
+    "level": "C1",
+    "category": "эпистемология"
+  },
+  {
+    "en": "voluntarism",
+    "ru": "волюнтаризм",
+    "uz": "ustuvorligi",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "worldview",
+    "ru": "мировоззрение",
+    "uz": "dunyoqaraş",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "zeitgeist",
+    "ru": "времени",
+    "uz": "ruhi",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "absolutism",
+    "ru": "абсолютизм",
+    "uz": "mutlaqlik/absolyutizm",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "acculturation",
+    "ru": "культуры",
+    "uz": "moslaşiş",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "affective",
+    "ru": "эмоциональный/аффективный",
+    "uz": "hissiy/affektiv",
+    "level": "C1",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "alienation",
+    "ru": "отчуждение",
+    "uz": "begonalaşuv/yotlaşuv",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "allegory",
+    "ru": "аллегория/иносказание",
+    "uz": "timsol/allegoriya",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "anomie",
+    "ru": "аномия/беззаконие",
+    "uz": "holati",
+    "level": "C2",
+    "category": "этика"
+  },
+  {
+    "en": "apperception",
+    "ru": "восприятие",
+    "uz": "etiş",
+    "level": "C2",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "choice",
+    "ru": "выбора",
+    "uz": "aksiomasi",
+    "level": "C2",
+    "category": "логика"
+  },
+  {
+    "en": "belie",
+    "ru": "изобличать/противоречить",
+    "uz": "kelmoq",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "casuistry",
+    "ru": "споре",
+    "uz": "töqiş",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "cognition",
+    "ru": "познание/мышление",
+    "uz": "jarayoni",
+    "level": "C1",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "conflate",
+    "ru": "воедино",
+    "uz": "çalkaştirmoq",
+    "level": "C2",
+    "category": "логика"
+  },
+  {
+    "en": "contemplation",
+    "ru": "размышление",
+    "uz": "çömiş",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "counterintuitive",
+    "ru": "интуиции",
+    "uz": "tuyuluvçi",
+    "level": "C1",
+    "category": "мышление"
+  },
+  {
+    "en": "re",
+    "ru": "предмета",
+    "uz": "köra",
+    "level": "C2",
+    "category": "логика"
+  },
+  {
+    "en": "dicto",
+    "ru": "высказывания",
+    "uz": "köra",
+    "level": "C2",
+    "category": "логика"
+  },
+  {
+    "en": "dénouement",
+    "ru": "рассуждения",
+    "uz": "yeçim/natija",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "disenchantment",
+    "ru": "мира/разочарование",
+    "uz": "bölişi",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "eidetic",
+    "ru": "эйдетический/образный",
+    "uz": "xotira",
+    "level": "C2",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "elucidate",
+    "ru": "мысль",
+    "uz": "kiritmoq/izohlamoq",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "erudition",
+    "ru": "учёность",
+    "uz": "bilimdonlik/eruditsiya",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "fallibility",
+    "ru": "ошибкам",
+    "uz": "moyillik",
+    "level": "C1",
+    "category": "эпистемология"
+  },
+  {
+    "en": "falsifiability",
+    "ru": "фальсифицируемость/опровержимость",
+    "uz": "xususiyati",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "fatalistic",
+    "ru": "фаталистический",
+    "uz": "beruvçi",
+    "level": "C1",
+    "category": "философия"
+  },
+  {
+    "en": "holism",
+    "ru": "подход",
+    "uz": "ta'limoti/xolizm",
+    "level": "C1",
+    "category": "онтология"
+  },
+  {
+    "en": "economicus",
+    "ru": "рациональный",
+    "uz": "modeli",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "hypostatize",
+    "ru": "абстракцию",
+    "uz": "moddiylaştirmoq",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "illocutionary",
+    "ru": "намерение",
+    "uz": "harakat",
+    "level": "C2",
+    "category": "лингвистика"
+  },
+  {
+    "en": "indubitability",
+    "ru": "несомненность/бесспорность",
+    "uz": "şubhasizlik/aniqlik",
+    "level": "C2",
+    "category": "эпистемология"
+  },
+  {
+    "en": "ineluctable",
+    "ru": "неизбежный/неотвратимый",
+    "uz": "bölmas",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "point",
+    "ru": "момент",
+    "uz": "nuqtasi",
+    "level": "C1",
+    "category": "мышление"
+  },
+  {
+    "en": "interpellation",
+    "ru": "интерпелляция/обращение",
+    "uz": "qaraş/sörov",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "intersubjective",
+    "ru": "интерсубъективный",
+    "uz": "muştarak",
+    "level": "C2",
+    "category": "познания"
+  },
+  {
+    "en": "dixit",
+    "ru": "сказал",
+    "uz": "gap",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "kitsch",
+    "ru": "китч/дешёвка",
+    "uz": "namunasi/kitsç",
+    "level": "C1",
+    "category": "эстетика"
+  },
+  {
+    "en": "lucidity",
+    "ru": "мысли",
+    "uz": "fikrlaş",
+    "level": "C1",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "ludic",
+    "ru": "игре",
+    "uz": "ega",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "mendacity",
+    "ru": "лживость/недостоверность",
+    "uz": "yolğonçilik/munofiqlik",
+    "level": "C2",
+    "category": "этика"
+  },
+  {
+    "en": "metatheory",
+    "ru": "теорий",
+    "uz": "metanazariya",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "mimetic",
+    "ru": "миметический/подражательный",
+    "uz": "taqlidiy/öxşatuvçi",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "monad",
+    "ru": "сущность",
+    "uz": "asos",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "mores",
+    "ru": "сообщества",
+    "uz": "me'yorlari",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "neologism",
+    "ru": "слово",
+    "uz": "söz/neologizm",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "noumenon",
+    "ru": "себе",
+    "uz": "mohiyat",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "panentheism",
+    "ru": "панентеизм",
+    "uz": "panenteizm",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "palingenesis",
+    "ru": "палингенез/возрождение",
+    "uz": "tuğiliş",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "pathos",
+    "ru": "пафос/воодушевление",
+    "uz": "ehtiros/jöşqinlik",
+    "level": "C1",
+    "category": "риторика"
+  },
+  {
+    "en": "pejorative",
+    "ru": "уничижительный/бранный",
+    "uz": "ma'noli",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "perspicacity",
+    "ru": "ума",
+    "uz": "aql",
+    "level": "C2",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "principii",
+    "ru": "доказательстве",
+    "uz": "xatosi",
+    "level": "C2",
+    "category": "логика"
+  },
+  {
+    "en": "philistine",
+    "ru": "обыватель/мещанин",
+    "uz": "odam",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "mind",
+    "ru": "мышления",
+    "uz": "moslaşuvçanligi",
+    "level": "C1",
+    "category": "когнитивистика"
+  },
+  {
+    "en": "polysemy",
+    "ru": "слов",
+    "uz": "ma'nolilik",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "competence",
+    "ru": "компетенция",
+    "uz": "layoqati",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "prescriptive",
+    "ru": "нормы",
+    "uz": "belgilovçi",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "prolegomenon",
+    "ru": "учение",
+    "uz": "sözi/muqaddima",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "propaedeutic",
+    "ru": "пропедевтический/вводный",
+    "uz": "fani/boşlanğiç",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "prosody",
+    "ru": "строй",
+    "uz": "ohangi",
+    "level": "C1",
+    "category": "лингвистика"
+  },
+  {
+    "en": "puerile",
+    "ru": "инфантильный/незрелый",
+    "uz": "bölmagan",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "qualia",
+    "ru": "чувств",
+    "uz": "tajribasi",
+    "level": "C2",
+    "category": "познания"
+  },
+  {
+    "en": "quandary",
+    "ru": "положение/дилемма",
+    "uz": "tanlov",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "quiddity",
+    "ru": "вещи",
+    "uz": "mohiyati",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "reification",
+    "ru": "отношений",
+    "uz": "buyumlaştiriş",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "cogitans",
+    "ru": "мыслящая",
+    "uz": "borliq",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "extensa",
+    "ru": "протяжённая/материя",
+    "uz": "borliq",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "sagacity",
+    "ru": "мудрость/прозорливость",
+    "uz": "donişmandlik/ziyraklik",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "sciolism",
+    "ru": "знание/дилетантизм",
+    "uz": "bilimlilik/yuzakilik",
+    "level": "C2",
+    "category": "мышление"
+  },
+  {
+    "en": "simulacrum",
+    "ru": "оригинала",
+    "uz": "timsol/simulyakr",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "solipsistic",
+    "ru": "солипсический",
+    "uz": "biluvçi",
+    "level": "C2",
+    "category": "эпистемология"
+  },
+  {
+    "en": "specious",
+    "ru": "благовидный",
+    "uz": "köringan",
+    "level": "C2",
+    "category": "риторика"
+  },
+  {
+    "en": "sublation",
+    "ru": "снятие",
+    "uz": "etiş",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "sublime",
+    "ru": "искусстве",
+    "uz": "çöqqisi",
+    "level": "C2",
+    "category": "эстетика"
+  },
+  {
+    "en": "supervenience",
+    "ru": "супервентность",
+    "uz": "keliş",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "teleological",
+    "ru": "телеологический/целевой",
+    "uz": "yönaltirilgan",
+    "level": "C2",
+    "category": "онтология"
+  },
+  {
+    "en": "theodicy",
+    "ru": "бога",
+    "uz": "falsafasi",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "construct",
+    "ru": "конструкт",
+    "uz": "tuşunça/model",
+    "level": "C1",
+    "category": "методология"
+  },
+  {
+    "en": "transvaluation",
+    "ru": "ценностей",
+    "uz": "baholaş",
+    "level": "C2",
+    "category": "этика"
+  },
+  {
+    "en": "trivium",
+    "ru": "логика",
+    "uz": "fan/trivium",
+    "level": "C2",
+    "category": "методология"
+  },
+  {
+    "en": "umbra",
+    "ru": "область",
+    "uz": "qism",
+    "level": "C2",
+    "category": "эпистемология"
+  },
+  {
+    "en": "univocal",
+    "ru": "сомнений",
+    "uz": "ma'noli/aniq",
+    "level": "C2",
+    "category": "лингвистика"
+  },
+  {
+    "en": "vacuous",
+    "ru": "пустой/бессодержательный",
+    "uz": "mazmunsiz/böş",
+    "level": "C1",
+    "category": "мышление"
+  },
+  {
+    "en": "verisimilitude",
+    "ru": "правду",
+    "uz": "öxşaşlik",
+    "level": "C2",
+    "category": "лингвистика"
+  },
+  {
+    "en": "volition",
+    "ru": "воли",
+    "uz": "qat'iyati",
+    "level": "C1",
+    "category": "этика"
+  },
+  {
+    "en": "weltanschauung",
+    "ru": "мировоззрение",
+    "uz": "dunyoqaraş",
+    "level": "C2",
+    "category": "философия"
+  },
+  {
+    "en": "view",
+    "ru": "зрения",
+    "uz": "nazar",
+    "level": "B1",
+    "category": "дискуссия_B1"
+  },
+  {
+    "en": "discuss",
+    "ru": "обсуждать/дискутировать",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "дискуссия_B1"
+  },
+  {
+    "en": "emphasize",
+    "ru": "подчёркивать/акцентировать",
+    "uz": "ta'kidlamoq",
+    "level": "B1",
+    "category": "дискуссия_B1"
+  },
+  {
+    "en": "prove",
+    "ru": "доказывать",
+    "uz": "isbotlamoq",
+    "level": "B1",
+    "category": "дискуссия_B1"
+  },
+  {
+    "en": "claim",
+    "ru": "утверждать/заявлять",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "дискуссия_B1"
+  },
+  {
+    "en": "assume",
+    "ru": "предполагать/допускать",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "дискуссия_B1"
+  },
+  {
+    "en": "prospect",
+    "ru": "будущее",
+    "uz": "istiqbol",
+    "level": "B1",
+    "category": "абстрактное_B1"
+  },
+  {
+    "en": "cooperate",
+    "ru": "сотрудничать",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "бизнес_этикет_B1"
+  },
+  {
+    "en": "delegate",
+    "ru": "полномочия",
+    "uz": "topşirmoq",
+    "level": "B1",
+    "category": "бизнес_этикет_B1"
+  },
+  {
+    "en": "postpone",
+    "ru": "срок",
+    "uz": "keçiktirmoq",
+    "level": "B1",
+    "category": "бизнес_этикет_B1"
+  },
+  {
+    "en": "addition",
+    "ru": "дополнение",
+    "uz": "ravişda",
+    "level": "B1",
+    "category": "связующие_слова_B1"
+  },
+  {
+    "en": "result",
+    "ru": "результате",
+    "uz": "natijada",
+    "level": "B1",
+    "category": "связующие_слова_B1"
+  },
+  {
+    "en": "instance",
+    "ru": "примеру/например",
+    "uz": "masalan",
+    "level": "B1",
+    "category": "связующие_слова_B1"
+  },
+  {
+    "en": "fact",
+    "ru": "деле/фактически",
+    "uz": "aslida",
+    "level": "B1",
+    "category": "связующие_слова_B1"
+  },
+  {
+    "en": "news",
+    "ru": "новости",
+    "uz": "xabarlar",
+    "level": "B1",
+    "category": "сми_новости_B1"
+  },
+  {
+    "en": "media",
+    "ru": "информации",
+    "uz": "vositalari",
+    "level": "B1",
+    "category": "сми_новости_B1"
+  },
+  {
+    "en": "publish",
+    "ru": "публиковать/печатать",
+    "uz": "etmoq",
+    "level": "B1",
+    "category": "сми_новости_B1"
+  },
+  {
+    "en": "report",
+    "ru": "репортаж",
+    "uz": "bermoq",
+    "level": "B1",
+    "category": "сми_новости_B1"
+  },
+  {
+    "en": "intelligence",
+    "ru": "интеллект",
+    "uz": "intellekt",
+    "level": "B1",
+    "category": "технологии_B1"
+  },
+  {
+    "en": "security",
+    "ru": "данных",
+    "uz": "xavfsizligi",
+    "level": "B1",
+    "category": "технологии_B1"
+  },
+  {
+    "en": "reality",
+    "ru": "реальность",
+    "uz": "borliq",
+    "level": "B1",
+    "category": "технологии_B1"
+  },
+  {
+    "en": "device",
+    "ru": "устройство",
+    "uz": "qurilma",
+    "level": "B1",
+    "category": "технологии_B1"
+  },
+  {
+    "en": "install",
+    "ru": "программу",
+    "uz": "örnatmoq",
+    "level": "B1",
+    "category": "технологии_B1"
+  },
+  {
+    "en": "scan",
+    "ru": "сканировать",
+    "uz": "skanerlamoq",
+    "level": "B1",
+    "category": "технологии_B1"
+  },
+  {
+    "en": "hack",
+    "ru": "систему",
+    "uz": "kirmoq",
+    "level": "B1",
+    "category": "технологии_B1"
+  },
+  {
+    "en": "violate",
+    "ru": "правило)",
+    "uz": "buzmoq",
+    "level": "B1",
+    "category": "закон_право_B1"
+  },
+  {
+    "en": "obey",
+    "ru": "подчиняться/соблюдать",
+    "uz": "böysunmoq",
+    "level": "B1",
+    "category": "закон_право_B1"
+  },
+  {
+    "en": "dismiss",
+    "ru": "сотрудника",
+    "uz": "böşatmoq",
+    "level": "B1",
+    "category": "карьера_труд_B1"
+  },
+  {
+    "en": "job",
+    "ru": "работу",
+    "uz": "topşirmoq",
+    "level": "B1",
+    "category": "карьера_труд_B1"
+  },
+  {
+    "en": "conditions",
+    "ru": "труда",
+    "uz": "şaroitlari",
+    "level": "B1",
+    "category": "карьера_труд_B1"
+  },
+  {
+    "en": "consider",
+    "ru": "рассматривать/обдумывать",
+    "uz": "çiqmoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "evaluate",
+    "ru": "оценку",
+    "uz": "baholamoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "predict",
+    "ru": "предсказывать/прогнозировать",
+    "uz": "aytmoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "determine",
+    "ru": "определять/устанавливать",
+    "uz": "aniqlamoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "recognize",
+    "ru": "признавать/узнавать",
+    "uz": "olmoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "distinguish",
+    "ru": "отличать/различать",
+    "uz": "farqlamoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "intend",
+    "ru": "намереваться/планировать",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "hesitate",
+    "ru": "колебаться/сомневаться",
+    "uz": "ikkilanmoq",
+    "level": "B1",
+    "category": "мышление_B1"
+  },
+  {
+    "en": "health",
+    "ru": "здоровье",
+    "uz": "salomatlik",
+    "level": "B1",
+    "category": "медицина_психология_B1"
+  },
+  {
+    "en": "management",
+    "ru": "стрессом",
+    "uz": "boşqariş",
+    "level": "B1",
+    "category": "медицина_психология_B1"
+  },
+  {
+    "en": "application",
+    "ru": "визу",
+    "uz": "arizasi",
+    "level": "B1",
+    "category": "путешествия_визы_B1"
+  },
+  {
+    "en": "cancellation",
+    "ru": "рейса",
+    "uz": "qilinişi",
+    "level": "B1",
+    "category": "путешествия_визы_B1"
+  },
+  {
+    "en": "found",
+    "ru": "находок",
+    "uz": "byurosi",
+    "level": "B1",
+    "category": "путешествия_визы_B1"
+  },
+  {
+    "en": "declaration",
+    "ru": "декларация",
+    "uz": "deklaratsiyasi",
+    "level": "B1",
+    "category": "путешествия_визы_B1"
+  },
+  {
+    "en": "invest",
+    "ru": "инвестировать",
+    "uz": "kiritmoq",
+    "level": "B1",
+    "category": "финансы_экономика_B1"
+  },
+  {
+    "en": "anticipate",
+    "ru": "предвидеть/предвосхищать",
+    "uz": "sezmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "allocate",
+    "ru": "(ресурсы/бюджет)",
+    "uz": "taqsimlamoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "clarify",
+    "ru": "ясность/прояснять",
+    "uz": "oydinlaştirmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "facilitate",
+    "ru": "облегчать/содействовать",
+    "uz": "yengillaştirmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "diminish",
+    "ru": "уменьшать/ослабевать",
+    "uz": "kamaytirmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "enhance",
+    "ru": "качество",
+    "uz": "yaxşilamoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "integrate",
+    "ru": "интегрировать/объединять",
+    "uz": "birlaştirmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "manipulate",
+    "ru": "(людьми/данными)",
+    "uz": "işlatmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "perceive",
+    "ru": "воспринимать/осознавать",
+    "uz": "etmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "provoke",
+    "ru": "реакцию",
+    "uz": "qözğatmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "undergo",
+    "ru": "через",
+    "uz": "keçirmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "reinforce",
+    "ru": "укреплять/подкреплять",
+    "uz": "mustahkamlamoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "neglect",
+    "ru": "пренебрегать/запускать",
+    "uz": "qoldirmoq",
+    "level": "B2",
+    "category": "глаголы_B2"
+  },
+  {
+    "en": "large",
+    "ru": "целом",
+    "uz": "olganda",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
+  },
+  {
+    "en": "concerned",
+    "ru": "взгляд",
+    "uz": "menimça",
+    "level": "B2",
+    "category": "идиомы_фразы_B2"
+  },
+  {
+    "en": "footprint",
+    "ru": "след",
+    "uz": "izi",
+    "level": "B2",
+    "category": "экология_B2"
+  },
+  {
+    "en": "depletion",
+    "ru": "ресурсов",
+    "uz": "qolişi",
+    "level": "B2",
+    "category": "экология_B2"
+  },
+  {
+    "en": "fuels",
+    "ru": "топливо",
+    "uz": "yoqilği",
+    "level": "B2",
+    "category": "экология_B2"
+  },
+  {
+    "en": "acknowledge",
+    "ru": "факт",
+    "uz": "olmoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "articulate",
+    "ru": "мысль",
+    "uz": "ifodalamoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "assess",
+    "ru": "оценку",
+    "uz": "baholamoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "cite",
+    "ru": "труд",
+    "uz": "keltirmoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "deduce",
+    "ru": "вывод",
+    "uz": "çiqarmoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "derive",
+    "ru": "от/извлекать",
+    "uz": "çiqmoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "dispute",
+    "ru": "несогласие",
+    "uz": "bildirmoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "incorporate",
+    "ru": "структуру",
+    "uz": "kiritmoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "prioritize",
+    "ru": "приоритеты",
+    "uz": "belgilamoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "restrict",
+    "ru": "рамки",
+    "uz": "çeklamoq",
+    "level": "B2",
+    "category": "академические_глаголы_B2"
+  },
+  {
+    "en": "much",
+    "ru": "сколько",
+    "uz": "qança",
+    "level": "A1",
+    "category": "вопросительные"
+  },
+  {
+    "en": "lot",
+    "ru": "автостоянка",
+    "uz": "avtoturargoh",
+    "level": "A1",
+    "category": "транспорт"
+  },
+  {
+    "en": "little",
+    "ru": "мало",
+    "uz": "oz",
+    "level": "A1",
+    "category": "наречия"
+  },
+  {
+    "en": "hurt",
+    "ru": "болеть",
+    "uz": "oğrimoq",
+    "level": "A1",
+    "category": "здоровье"
+  },
+  {
+    "en": "recover",
+    "ru": "выздоравливать",
+    "uz": "tuzalmoq",
+    "level": "A1",
+    "category": "здоровье"
+  },
+  {
+    "en": "officer",
+    "ru": "полицейский",
+    "uz": "xodimi",
+    "level": "A1",
+    "category": "государство"
+  },
+  {
+    "en": "guard",
+    "ru": "охранник",
+    "uz": "qöriqçi",
+    "level": "A1",
+    "category": "профессии_доп2"
+  },
+  {
+    "en": "pan",
+    "ru": "сковорода",
+    "uz": "tova",
+    "level": "A1",
+    "category": "еда_доп2"
+  },
+  {
+    "en": "wear",
+    "ru": "носить",
+    "uz": "yurmoq",
+    "level": "A1",
+    "category": "одежда_доп"
+  },
+  {
+    "en": "license",
+    "ru": "права",
+    "uz": "guvohnomasi",
+    "level": "A1",
+    "category": "транспорт_доп"
+  },
+  {
+    "en": "wash",
+    "ru": "умываться/мыть",
+    "uz": "yuvmoq",
+    "level": "A1",
+    "category": "действия_физические"
+  },
+  {
+    "en": "dressed",
+    "ru": "одеваться",
+    "uz": "kiyinmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "rest",
+    "ru": "отдыхать",
+    "uz": "olmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "travel",
+    "ru": "путешествовать",
+    "uz": "qilmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "send",
+    "ru": "отправлять",
+    "uz": "yubormoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "receive",
+    "ru": "получать",
+    "uz": "qilmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "find",
+    "ru": "находить",
+    "uz": "topmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "lose",
+    "ru": "терять/проигрывать",
+    "uz": "yötqazmoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "start",
+    "ru": "начинать",
+    "uz": "boşlamoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "finish",
+    "ru": "заканчивать",
+    "uz": "tugatmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "choose",
+    "ru": "выбирать",
+    "uz": "tanlamoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "try",
+    "ru": "пытаться",
+    "uz": "urinmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "move",
+    "ru": "переезжать",
+    "uz": "köçmoq",
+    "level": "A2",
+    "category": "жильё_A2"
+  },
+  {
+    "en": "continue",
+    "ru": "продолжать",
+    "uz": "etmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "happen",
+    "ru": "случаться",
+    "uz": "bölmoq",
+    "level": "A1",
+    "category": "повседневные_действия"
+  },
+  {
+    "en": "feel",
+    "ru": "чувствовать",
+    "uz": "qilmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "smile",
+    "ru": "улыбаться",
+    "uz": "jilmaymoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "cry",
+    "ru": "плакать",
+    "uz": "yiğlamoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "laugh",
+    "ru": "смеяться",
+    "uz": "kulmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "afraid",
+    "ru": "бояться",
+    "uz": "qörqmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "angry",
+    "ru": "злиться",
+    "uz": "çiqmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "surprised",
+    "ru": "удивиться",
+    "uz": "qolmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "bored",
+    "ru": "скучать",
+    "uz": "zerikmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "interested",
+    "ru": "интересоваться",
+    "uz": "qiziqmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "glad",
+    "ru": "радоваться",
+    "uz": "bölmoq",
+    "level": "A1",
+    "category": "ощущения"
+  },
+  {
+    "en": "fall",
+    "ru": "падать",
+    "uz": "yiqilmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "rise",
+    "ru": "подниматься",
+    "uz": "kötarilmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "throw",
+    "ru": "бросать",
+    "uz": "taşlamoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "catch",
+    "ru": "ловить",
+    "uz": "tutmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "hold",
+    "ru": "держать",
+    "uz": "uşlamoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "carry",
+    "ru": "нести",
+    "uz": "yurmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "put",
+    "ru": "класть",
+    "uz": "qöymoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "break",
+    "ru": "ломать",
+    "uz": "sindirmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "build",
+    "ru": "строить",
+    "uz": "qurmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "sing",
+    "ru": "петь",
+    "uz": "aytmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "dance",
+    "ru": "танцевать",
+    "uz": "tuşmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "swim",
+    "ru": "плавать",
+    "uz": "suzmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "drive",
+    "ru": "диск",
+    "uz": "disk",
+    "level": "B1",
+    "category": "IT"
+  },
+  {
+    "en": "ride",
+    "ru": "велосипеде)",
+    "uz": "minmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "climb",
+    "ru": "взбираться",
+    "uz": "çiqmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "jump",
+    "ru": "прыгать",
+    "uz": "sakramoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "turn",
+    "ru": "поворачивать",
+    "uz": "burilmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "cross",
+    "ru": "переходить",
+    "uz": "ötmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "enter",
+    "ru": "входить",
+    "uz": "kirmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "exit",
+    "ru": "выход",
+    "uz": "joyi",
+    "level": "A2",
+    "category": "ЧС"
+  },
+  {
+    "en": "arrive",
+    "ru": "прибывать",
+    "uz": "kelmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "leave",
+    "ru": "отпуск",
+    "uz": "ta’tili",
+    "level": "B1",
+    "category": "офис"
+  },
+  {
+    "en": "stay",
+    "ru": "оставаться",
+    "uz": "qolmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "live",
+    "ru": "жить",
+    "uz": "yaşamoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "die",
+    "ru": "умирать",
+    "uz": "ölmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "at",
+    "ru": "насмехаться",
+    "uz": "qilmoq",
+    "level": "A1",
+    "category": "глаголы_доп"
+  },
+  {
+    "en": "English?",
+    "ru": "по-английски?",
+    "uz": "gapirasizmi?",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "Uzbek",
+    "ru": "по-узбекски",
+    "uz": "gapirmayman",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "toilet?",
+    "ru": "туалет?",
+    "uz": "qayerda?",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "it?",
+    "ru": "стоит?",
+    "uz": "turadi?",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "lost",
+    "ru": "заблудился",
+    "uz": "adaşdim",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "problem",
+    "ru": "проблем",
+    "uz": "yöq",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "course",
+    "ru": "конечно",
+    "uz": "albatta",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "luck",
+    "ru": "удачи",
+    "uz": "omad",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "you?",
+    "ru": "дела?",
+    "uz": "qandaysiz?",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "name?",
+    "ru": "зовут?",
+    "uz": "nima?",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "is...",
+    "ru": "зовут...",
+    "uz": "ismim...",
+    "level": "A1",
+    "category": "фразы_выживания"
+  },
+  {
+    "en": "residence",
+    "ru": "жительства",
+    "uz": "joyi",
+    "level": "B1",
+    "category": "демография_анкета"
+  },
+  {
+    "en": "resident",
+    "ru": "житель/резидент",
+    "uz": "yaşovçi",
+    "level": "B2",
+    "category": "демография_анкета"
+  },
+  {
+    "en": "guardian",
+    "ru": "опекун",
+    "uz": "vasiy",
+    "level": "B2",
+    "category": "право_статус"
+  },
+  {
+    "en": "kin",
+    "ru": "родственник",
+    "uz": "qarindoş",
+    "level": "B2",
+    "category": "семья_статус"
+  },
+  {
+    "en": "bulb",
+    "ru": "лампочка",
+    "uz": "lampoçka",
+    "level": "A2",
+    "category": "дом"
+  },
+  {
+    "en": "murmur",
+    "ru": "бормотать/роптать",
+    "uz": "gönğirlamoq",
+    "level": "B2",
+    "category": "речь_общение"
+  },
+  {
+    "en": "brag",
+    "ru": "хвастаться",
+    "uz": "maqtanmoq",
+    "level": "B1",
+    "category": "речь_общение"
+  },
+  {
+    "en": "beg",
+    "ru": "милостыню",
+    "uz": "yolvormoq",
+    "level": "B1",
+    "category": "речь_общение"
+  },
+  {
+    "en": "pinch",
+    "ru": "щипать",
+    "uz": "çimçilamoq",
+    "level": "B1",
+    "category": "действия_тело"
+  },
+  {
+    "en": "slip",
+    "ru": "поскользнуться",
+    "uz": "ketmoq",
+    "level": "A2",
+    "category": "действия_тело"
+  },
+  {
+    "en": "trip",
+    "ru": "командировка",
+    "uz": "safari",
+    "level": "A2",
+    "category": "работа"
+  },
+  {
+    "en": "tremble",
+    "ru": "страха/холода)",
+    "uz": "qaltiramoq",
+    "level": "B1",
+    "category": "действия_тело"
+  },
+  {
+    "en": "nod",
+    "ru": "головой",
+    "uz": "irğamoq",
+    "level": "A2",
+    "category": "действия_тело"
+  },
+  {
+    "en": "stare",
+    "ru": "смотреть",
+    "uz": "qaramoq",
+    "level": "B1",
+    "category": "действия_тело"
+  },
+  {
+    "en": "glance",
+    "ru": "взгляд",
+    "uz": "yugurtirmoq",
+    "level": "B1",
+    "category": "действия_тело"
+  },
+  {
+    "en": "dig",
+    "ru": "копать/рыть",
+    "uz": "qazimoq",
+    "level": "A2",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "lead",
+    "ru": "собой/руководить",
+    "uz": "yetaklamoq",
+    "level": "B1",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "shine",
+    "ru": "светить/сиять",
+    "uz": "porlamoq",
+    "level": "A2",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "shoot",
+    "ru": "стрелять",
+    "uz": "otmoq",
+    "level": "A2",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "slide",
+    "ru": "скользить",
+    "uz": "sirpanmoq",
+    "level": "A2",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "spoil",
+    "ru": "портить/портиться",
+    "uz": "buzmoq",
+    "level": "B1",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "spread",
+    "ru": "распространять/намазывать",
+    "uz": "yoymoq",
+    "level": "B1",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "stick",
+    "ru": "клей-карандаш",
+    "uz": "yelim",
+    "level": "A2",
+    "category": "Канцелярия"
+  },
+  {
+    "en": "weave",
+    "ru": "ткать/плести",
+    "uz": "töqimoq",
+    "level": "B2",
+    "category": "физические_процессы"
+  },
+  {
+    "en": "servant",
+    "ru": "госслужащий",
+    "uz": "xizmatçisi",
+    "level": "B2",
+    "category": "профессии_должности"
+  },
+  {
+    "en": "pressure",
+    "ru": "давление",
+    "uz": "bosimi",
+    "level": "B1",
+    "category": "здоровье"
+  },
+  {
+    "en": "site",
+    "ru": "площадка",
+    "uz": "maydoni",
+    "level": "B1",
+    "category": "здания_город"
+  },
+  {
+    "en": "compete",
+    "ru": "соревноваться/состязаться",
+    "uz": "musobaqalaşmoq",
+    "level": "B1",
+    "category": "спорт_активность"
+  },
+  {
+    "en": "score",
+    "ru": "гол/очко",
+    "uz": "urmoq",
+    "level": "A2",
+    "category": "спорт_активность"
+  },
+  {
+    "en": "arts",
+    "ru": "искусства",
+    "uz": "san'ati",
+    "level": "B1",
+    "category": "спорт_активность"
+  },
+  {
+    "en": "sweep",
+    "ru": "подметать",
+    "uz": "supurmoq",
+    "level": "A2",
+    "category": "быт_дом"
+  },
+  {
+    "en": "disassemble",
+    "ru": "части",
+    "uz": "ajratmoq",
+    "level": "B1",
+    "category": "быт_дом"
+  },
+  {
+    "en": "consolidate",
+    "ru": "позиции",
+    "uz": "mustahkamlamoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "relinquish",
+    "ru": "прав",
+    "uz": "keçmoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "decipher",
+    "ru": "тайну",
+    "uz": "yeçmoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "undermine",
+    "ru": "авторитет/устои",
+    "uz": "tökmoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "deviate",
+    "ru": "нормы",
+    "uz": "çiqmoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "emulate",
+    "ru": "превзойти",
+    "uz": "olmoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "hamper",
+    "ru": "развитию",
+    "uz": "qilmoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "jeopardize",
+    "ru": "опасности",
+    "uz": "qöymoq",
+    "level": "C1",
+    "category": "глаголы_C1"
+  },
+  {
+    "en": "bin",
+    "ru": "столе)",
+    "uz": "savat",
+    "level": "A2",
+    "category": "IT"
+  },
+  {
+    "en": "make",
+    "ru": "руками",
+    "uz": "yasamoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "do",
+    "ru": "действие",
+    "uz": "qilmoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "say",
+    "ru": "сказать/произнести",
+    "uz": "aytmoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "tell",
+    "ru": "кому-то",
+    "uz": "bermoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "look",
+    "ru": "смотреть/взглянуть",
+    "uz": "qaramoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "hear",
+    "ru": "слышать",
+    "uz": "eşitmoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "touch",
+    "ru": "общаться",
+    "uz": "bölmoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "bring",
+    "ru": "приносить/приводить",
+    "uz": "keltirmoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "show",
+    "ru": "показывать",
+    "uz": "körsatmoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "keep",
+    "ru": "хранить/сохранять",
+    "uz": "saqlamoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "win",
+    "ru": "побеждать/выигрывать",
+    "uz": "yutmoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "smell",
+    "ru": "нюхать/пахнуть",
+    "uz": "hidlamoq",
+    "level": "A1",
+    "category": "глаголы_базовое"
+  },
+  {
+    "en": "handle",
+    "ru": "ручка",
+    "uz": "dastasini",
+    "level": "A1",
+    "category": "дом_детали"
+  },
+  {
+    "en": "breathe",
+    "ru": "дышать",
+    "uz": "olmoq",
+    "level": "A1",
+    "category": "действия_физические"
+  },
+  {
+    "en": "blow",
+    "ru": "дуть",
+    "uz": "puflamoq",
+    "level": "A1",
+    "category": "действия_физические"
+  },
+  {
+    "en": "kick",
+    "ru": "удар",
+    "uz": "töpi",
+    "level": "A2",
+    "category": "досуг"
+  },
+  {
+    "en": "hit",
+    "ru": "ударять/бить",
+    "uz": "urmoq",
+    "level": "A1",
+    "category": "действия_физические"
+  },
+  {
+    "en": "knock",
+    "ru": "дверь)",
+    "uz": "taqillatmoq",
+    "level": "A1",
+    "category": "действия_физические"
+  },
+  {
+    "en": "drip",
+    "ru": "воде)",
+    "uz": "tommoq",
+    "level": "A2",
+    "category": "действия_базовое"
+  },
+  {
+    "en": "sew",
+    "ru": "шить",
+    "uz": "tikmoq",
+    "level": "A1",
+    "category": "действия_базовое"
+  },
+  {
+    "en": "knit",
+    "ru": "вязать",
+    "uz": "töqimoq",
+    "level": "A2",
+    "category": "действия_базовое"
+  },
+  {
+    "en": "mend",
+    "ru": "(одежду)",
+    "uz": "yamaq",
+    "level": "A2",
+    "category": "действия_базовое"
+  },
+  {
+    "en": "unlock",
+    "ru": "замок",
+    "uz": "oçmoq",
+    "level": "A1",
+    "category": "действия_базовое"
+  },
+  {
+    "en": "crawl",
+    "ru": "ползать",
+    "uz": "emaklamoq",
+    "level": "A2",
+    "category": "действия_базовое"
+  },
+  {
+    "en": "float",
+    "ru": "воде",
+    "uz": "yurmoq",
+    "level": "A2",
+    "category": "действия_базовое"
+  },
+  {
+    "en": "store",
+    "ru": "магазин",
+    "uz": "dökoni",
+    "level": "A1",
+    "category": "город_места"
+  },
+  {
+    "en": "clap",
+    "ru": "ладоши",
+    "uz": "çalmoq",
+    "level": "A1",
+    "category": "действия_жесты"
+  },
+  {
+    "en": "hug",
+    "ru": "обнимать/обниматься",
+    "uz": "quçoqlamoq",
+    "level": "A1",
+    "category": "действия_жесты"
+  },
+  {
+    "en": "kiss",
+    "ru": "целовать",
+    "uz": "öpmoq",
+    "level": "A1",
+    "category": "действия_жесты"
+  },
+  {
+    "en": "splash",
+    "ru": "брызгать/плескаться",
+    "uz": "saçratmoq",
+    "level": "A2",
+    "category": "действия_жесты"
+  },
+  {
+    "en": "step",
+    "ru": "шаг",
+    "uz": "bosmoq",
+    "level": "A1",
+    "category": "действия_жесты"
+  },
+  {
+    "en": "punch",
+    "ru": "дырокол",
+    "uz": "teskiç",
+    "level": "A2",
+    "category": "Канцелярия"
+  },
+  {
+    "en": "swab",
+    "ru": "палочка",
+    "uz": "tayoqça",
+    "level": "A2",
+    "category": "аптека"
+  },
+  {
+    "en": "pad",
+    "ru": "мыши",
+    "uz": "gilamçasi",
+    "level": "A2",
+    "category": "IT"
+  },
+  {
+    "en": "softener",
+    "ru": "белья",
+    "uz": "yumşatgiç",
+    "level": "B1",
+    "category": "уборка"
+  },
+  {
+    "en": "remover",
+    "ru": "пятновыводитель",
+    "uz": "ketkizgiç",
+    "level": "B1",
+    "category": "уборка"
+  },
+  {
+    "en": "tag",
+    "ru": "ценник",
+    "uz": "yorliği",
+    "level": "A2",
+    "category": "деньги"
+  },
+  {
+    "en": "cart",
+    "ru": "покупок",
+    "uz": "aravaçasi",
+    "level": "A1",
+    "category": "деньги"
+  },
+  {
+    "en": "formula",
+    "ru": "смесь",
+    "uz": "aralaşmasi",
+    "level": "B1",
+    "category": "уход"
+  },
+  {
+    "en": "meter",
+    "ru": "воды",
+    "uz": "hisoblagiçi",
+    "level": "A2",
+    "category": "дом"
+  },
+  {
+    "en": "polish",
+    "ru": "обуви",
+    "uz": "kremi",
+    "level": "A2",
+    "category": "уход"
+  },
+  {
+    "en": "cord",
+    "ru": "(электрический)",
+    "uz": "uzaytirgiç",
+    "level": "A2",
+    "category": "свет"
+  },
+  {
+    "en": "outage",
+    "ru": "электричества",
+    "uz": "öçişi",
+    "level": "A2",
+    "category": "свет"
+  },
+  {
+    "en": "end",
+    "ru": "тупик",
+    "uz": "köça",
+    "level": "A2",
+    "category": "транспорт"
+  },
+  {
+    "en": "bump",
+    "ru": "неровность",
+    "uz": "tösigi",
+    "level": "A2",
+    "category": "транспорт"
+  },
+  {
+    "en": "truck",
+    "ru": "машина",
+    "uz": "maşinasi",
+    "level": "A2",
+    "category": "ЧС"
+  },
+  {
+    "en": "opener",
+    "ru": "нож",
+    "uz": "oçgiç",
+    "level": "A2",
+    "category": "приборы"
+  },
+  {
+    "en": "form",
+    "ru": "формуляр",
+    "uz": "blanka",
+    "level": "A2",
+    "category": "анкеты"
+  },
+  {
+    "en": "ID",
+    "ru": "налогоплательщика",
+    "uz": "raqami",
+    "level": "B1",
+    "category": "анкеты"
+  },
+  {
+    "en": "extinguisher",
+    "ru": "огнетушитель",
+    "uz": "öçirgiç",
+    "level": "A2",
+    "category": "ЧС"
+  },
+  {
+    "en": "kit",
+    "ru": "помощи",
+    "uz": "qutisi",
+    "level": "A2",
+    "category": "ЧС"
+  },
+  {
+    "en": "circuit",
+    "ru": "замыкание",
+    "uz": "tutaşuv",
+    "level": "B1",
+    "category": "ЧС"
+  },
+  {
+    "en": "roller",
+    "ru": "валик",
+    "uz": "valigi",
+    "level": "A2",
+    "category": "дом"
+  },
+  {
+    "en": "measure",
+    "ru": "рулетка",
+    "uz": "lentasi",
+    "level": "A2",
+    "category": "дом"
+  },
+  {
+    "en": "transfer",
+    "ru": "перевод",
+    "uz": "ötkazmasi",
+    "level": "A2",
+    "category": "жильё"
+  },
+  {
+    "en": "reading",
+    "ru": "счётчика",
+    "uz": "körsatkiçi",
+    "level": "A2",
+    "category": "жильё"
+  },
+  {
+    "en": "pass",
+    "ru": "талон",
+    "uz": "taloni",
+    "level": "A2",
+    "category": "путешествия"
+  },
+  {
+    "en": "lounge",
+    "ru": "вылета",
+    "uz": "zali",
+    "level": "A2",
+    "category": "поездки"
+  },
+  {
+    "en": "attendant",
+    "ru": "стюардесса",
+    "uz": "bortkuzatuvçi",
+    "level": "A2",
+    "category": "поездки"
+  },
+  {
+    "en": "compartment",
+    "ru": "поезде",
+    "uz": "kupesi",
+    "level": "A2",
+    "category": "поездки"
+  },
+  {
+    "en": "locker",
+    "ru": "багажа",
+    "uz": "xonasi",
+    "level": "A2",
+    "category": "поездки"
+  },
+  {
+    "en": "detector",
+    "ru": "контроля",
+    "uz": "qidirgiç",
+    "level": "A2",
+    "category": "поездки"
+  },
+  {
+    "en": "check",
+    "ru": "безопасности",
+    "uz": "tekşiruvi",
+    "level": "A2",
+    "category": "поездки"
+  },
+  {
+    "en": "classes",
+    "ru": "пары",
+    "uz": "qoldirmoq",
+    "level": "A2",
+    "category": "учёба"
+  },
+  {
+    "en": "notes",
+    "ru": "лекций",
+    "uz": "daftari",
+    "level": "A2",
+    "category": "учёба"
+  },
+  {
+    "en": "case",
+    "ru": "пенал",
+    "uz": "qalamdon",
+    "level": "A1",
+    "category": "учёба"
+  },
+  {
+    "en": "sharpener",
+    "ru": "карандашей",
+    "uz": "qalamyönğiç",
+    "level": "A1",
+    "category": "учёба"
+  },
+  {
+    "en": "tab",
+    "ru": "браузере",
+    "uz": "varaği",
+    "level": "A2",
+    "category": "IT"
+  },
+  {
+    "en": "mode",
+    "ru": "режим",
+    "uz": "rejim",
+    "level": "A2",
+    "category": "IT"
+  },
+  {
+    "en": "app",
+    "ru": "приложение",
+    "uz": "ilova",
+    "level": "A1",
+    "category": "IT"
+  },
+  {
+    "en": "capacity",
+    "ru": "хранилище",
+    "uz": "hajmi",
+    "level": "A2",
+    "category": "IT"
+  },
+  {
+    "en": "rules",
+    "ru": "игры",
+    "uz": "qoidalari",
+    "level": "A1",
+    "category": "досуг"
+  },
+  {
+    "en": "cards",
+    "ru": "карт",
+    "uz": "dastasi",
+    "level": "A2",
+    "category": "досуг"
+  },
+  {
+    "en": "pieces",
+    "ru": "фигуры",
+    "uz": "donalari",
+    "level": "A2",
+    "category": "досуг"
+  },
+  {
+    "en": "rod",
+    "ru": "спиннинг",
+    "uz": "qarmoq",
+    "level": "A2",
+    "category": "досуг"
+  },
+  {
+    "en": "hook",
+    "ru": "крючок",
+    "uz": "ilgagi",
+    "level": "B1",
+    "category": "досуг"
+  },
+  {
+    "en": "repellent",
+    "ru": "репеллент",
+    "uz": "vosita",
+    "level": "A2",
+    "category": "досуг"
+  },
+  {
+    "en": "permit",
+    "ru": "ВНЖ",
+    "uz": "guvohnomasi",
+    "level": "B1",
+    "category": "государство"
+  },
+  {
+    "en": "effort",
+    "ru": "усилие",
+    "uz": "sarflamoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "excuse",
+    "ru": "отговорку",
+    "uz": "topmoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "progress",
+    "ru": "вперёд",
+    "uz": "ilgarilamoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "research",
+    "ru": "исследование",
+    "uz": "bormoq",
+    "level": "B2",
+    "category": "Коллокации"
+  },
+  {
+    "en": "best",
+    "ru": "возможное",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "favor",
+    "ru": "одолжение",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "risk",
+    "ru": "рисковать",
+    "uz": "qilmoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "attention",
+    "ru": "слушать",
+    "uz": "bermoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "compliment",
+    "ru": "комплимент",
+    "uz": "aytmoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "visit",
+    "ru": "проведать",
+    "uz": "buyurmoq",
+    "level": "B1",
+    "category": "Коллокации"
+  },
+  {
+    "en": "promise",
+    "ru": "обещать",
+    "uz": "bermoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "thoughts",
+    "ru": "передумать",
+    "uz": "qaytmoq",
+    "level": "B2",
+    "category": "Коллокации"
+  },
+  {
+    "en": "temper",
+    "ru": "разозлиться",
+    "uz": "olmaslik",
+    "level": "B2",
+    "category": "Коллокации"
+  },
+  {
+    "en": "contrary",
+    "ru": "напротив",
+    "uz": "aksinça",
+    "level": "B2",
+    "category": "речи"
+  },
+  {
+    "en": "summary",
+    "ru": "итог",
+    "uz": "aytganda",
+    "level": "B2",
+    "category": "речи"
+  },
+  {
+    "en": "vitae",
+    "ru": "автобиография",
+    "uz": "ma’lumotnoma",
+    "level": "B1",
+    "category": "офис"
+  },
+  {
+    "en": "offer",
+    "ru": "оффер",
+    "uz": "taklifi",
+    "level": "B1",
+    "category": "офис"
+  },
+  {
+    "en": "appraisal",
+    "ru": "эффективности",
+    "uz": "attestatsiya",
+    "level": "B2",
+    "category": "офис"
+  },
+  {
+    "en": "care",
+    "ru": "терапия",
+    "uz": "reanimatsiya",
+    "level": "B2",
+    "category": "здоровье"
+  },
+  {
+    "en": "poll",
+    "ru": "опрос",
+    "uz": "sörovi",
+    "level": "B2",
+    "category": "информация"
+  },
+  {
+    "en": "speech",
+    "ru": "слова",
+    "uz": "erkinligi",
+    "level": "B2",
+    "category": "информация"
+  },
+  {
+    "en": "conference",
+    "ru": "пресс-конференция",
+    "uz": "anjumani",
+    "level": "B1",
+    "category": "информация"
+  },
+  {
+    "en": "journalism",
+    "ru": "расследование",
+    "uz": "jurnalistikasi",
+    "level": "B2",
+    "category": "информация"
+  },
+  {
+    "en": "warming",
+    "ru": "потепление",
+    "uz": "isiş",
+    "level": "B1",
+    "category": "общество"
+  },
+  {
+    "en": "disaster",
+    "ru": "катаклизм",
+    "uz": "ofat",
+    "level": "B1",
+    "category": "общество"
+  },
+  {
+    "en": "welfare",
+    "ru": "пособия",
+    "uz": "ta’minot",
+    "level": "B2",
+    "category": "общество"
+  },
+  {
+    "en": "swings",
+    "ru": "настроения",
+    "uz": "özgarişi",
+    "level": "B2",
+    "category": "личность"
+  },
+  {
+    "en": "desk",
+    "ru": "справочная",
+    "uz": "bölimi",
+    "level": "A2",
+    "category": "путешествия"
+  },
+  {
+    "en": "pack",
+    "ru": "вещи",
+    "uz": "yiğmoq",
+    "level": "A2",
+    "category": "путешествия"
+  },
+  {
+    "en": "explain",
+    "ru": "объяснять",
+    "uz": "tuşuntirmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "describe",
+    "ru": "описывать",
+    "uz": "tasvirlamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "decide",
+    "ru": "решение)",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "invite",
+    "ru": "приглашать",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "believe",
+    "ru": "верить/доверять",
+    "uz": "işonmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "hope",
+    "ru": "надеяться",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "notice",
+    "ru": "замечать",
+    "uz": "payqamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "hide",
+    "ru": "прятать/прятаться",
+    "uz": "yaşirmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "solve",
+    "ru": "(проблему)",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "prefer",
+    "ru": "предпочитать",
+    "uz": "körmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "improve",
+    "ru": "улучшать",
+    "uz": "yaxşilamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "protect",
+    "ru": "защищать",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "damage",
+    "ru": "повреждать",
+    "uz": "yetkazmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "repair",
+    "ru": "ремонтировать",
+    "uz": "ta'mirlamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "celebrate",
+    "ru": "праздновать",
+    "uz": "nişonlamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "compare",
+    "ru": "сравнивать",
+    "uz": "taqqoslamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "depend",
+    "ru": "зависеть",
+    "uz": "bölmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "spend",
+    "ru": "тратить",
+    "uz": "sarflamoq",
+    "level": "A2",
+    "category": "покупки_A2"
+  },
+  {
+    "en": "afford",
+    "ru": "деньгам)",
+    "uz": "yetmoq",
+    "level": "A2",
+    "category": "покупки_A2"
+  },
+  {
+    "en": "conditioner",
+    "ru": "кондиционер",
+    "uz": "konditsioner",
+    "level": "A2",
+    "category": "жильё_A2"
+  },
+  {
+    "en": "supply",
+    "ru": "водопровод",
+    "uz": "ta'minoti",
+    "level": "A2",
+    "category": "жильё_A2"
+  },
+  {
+    "en": "worry",
+    "ru": "беспокоиться",
+    "uz": "olmoq",
+    "level": "A2",
+    "category": "чувства_A2"
+  },
+  {
+    "en": "allow",
+    "ru": "разрешать",
+    "uz": "bermoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "cancel",
+    "ru": "отменять",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "confirm",
+    "ru": "подтверждать",
+    "uz": "tasdiqlamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "avoid",
+    "ru": "избегать",
+    "uz": "qaçmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "attend",
+    "ru": "посещать/присутствовать",
+    "uz": "qatnaşmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "achieve",
+    "ru": "достигать",
+    "uz": "erişmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "belong",
+    "ru": "принадлежать",
+    "uz": "bölmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "contain",
+    "ru": "себе",
+    "uz": "olmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "discover",
+    "ru": "обнаруживать/открывать",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "fit",
+    "ru": "размеру",
+    "uz": "kelmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "join",
+    "ru": "присоединяться",
+    "uz": "qöşilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "remind",
+    "ru": "напоминать",
+    "uz": "eslatmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "steal",
+    "ru": "красть/воровать",
+    "uz": "öğirlamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "trust",
+    "ru": "доверять",
+    "uz": "işonmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "imagine",
+    "ru": "представлять/воображать",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "express",
+    "ru": "выражать",
+    "uz": "ifodalamoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "create",
+    "ru": "создавать",
+    "uz": "yaratmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "destroy",
+    "ru": "разрушать",
+    "uz": "qilmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "succeed",
+    "ru": "успеха",
+    "uz": "qozonmoq",
+    "level": "A2",
+    "category": "глаголы_A2"
+  },
+  {
+    "en": "charge",
+    "ru": "заряжать",
+    "uz": "quvvatlamoq",
+    "level": "A2",
+    "category": "гаджеты_интернет"
+  },
+  {
+    "en": "fry",
+    "ru": "жарить",
+    "uz": "qovurmoq",
+    "level": "A2",
+    "category": "кулинария"
+  },
+  {
+    "en": "slices",
+    "ru": "ломтиками",
+    "uz": "tilimlamoq",
+    "level": "A2",
+    "category": "кулинария"
+  },
+  {
+    "en": "mix",
+    "ru": "смешивать",
+    "uz": "aralaştirmoq",
+    "level": "A2",
+    "category": "кулинария"
+  },
+  {
+    "en": "recycle",
+    "ru": "перерабатывать",
+    "uz": "işlamoq",
+    "level": "A2",
+    "category": "экология"
+  },
+  {
+    "en": "away",
+    "ru": "выбрасывать",
+    "uz": "yubormoq",
+    "level": "A2",
+    "category": "фразовые_глаголы"
   }
 ];
