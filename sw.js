@@ -1,4 +1,4 @@
-const C='lingua-master-v40',AC='lingua-audio-v3',A=['./','./index.html','./app.js','./situations-data.js','./data-lessons.js','./data-words.js','./style.css','./manifest.webmanifest','./icon.svg'];
+const C='lingua-master-v42',AC='lingua-audio-v4',A=['./','./index.html','./app.js','./situations-data.js','./data-lessons.js','./data-words.js','./style.css','./manifest.webmanifest','./icon.svg'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(C).then(c=>c.addAll(A)));
@@ -12,8 +12,6 @@ self.addEventListener('activate',e=>{
 
 self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET')return;
-
-  // 1. Перехват и кэширование живой озвучки (Google TTS)
   if(e.request.url.includes('translate_tts')){
     e.respondWith(
       caches.open(AC).then(c=>c.match(e.request).then(r=>r||fetch(e.request).then(res=>{
@@ -22,8 +20,6 @@ self.addEventListener('fetch',e=>{
       }).catch(()=>new Response('',{status:408})))));
     return;
   }
-
-  // 2. Локальные файлы приложения
   if(new URL(e.request.url).origin!==location.origin)return;
   e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));
 });
