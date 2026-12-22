@@ -1056,21 +1056,33 @@ window.setDictLevel = function(lvl) {
 };
 
 // --- 🔁 ПОВТОР (REVIEW / SRS) ---
+// Вспомогательная функция для вставки буквы в инпут
+window.insertCharSrs = function(char) {
+  const input = document.getElementById('srsInput');
+  if (!input) return;
+  const start = input.selectionStart || input.value.length;
+  const end = input.selectionEnd || input.value.length;
+  const val = input.value;
+  input.value = val.substring(0, start) + char + val.substring(end);
+  input.selectionStart = input.selectionEnd = start + char.length;
+  input.focus();
+};
+
 function renderReview(container) {
   const words = loadWords();
   if (words.length === 0) {
     container.innerHTML = `<div class="card" style="text-align:center; padding:2rem;">Словарь пуст.</div>`;
     return;
   }
-
   if (!srsCurrentCard) {
     srsCurrentCard = words[Math.floor(Math.random() * words.length)];
   }
-
   const isUzMode = currentTargetLang === 'uz';
   const cardPrompt = isUzMode ? toUzbek2026(srsCurrentCard.uz) : srsCurrentCard.en;
   const audioText = isUzMode ? srsCurrentCard.uz : srsCurrentCard.en;
   const audioLang = isUzMode ? 'uz-UZ' : 'en-US';
+  
+  const uzLetters = ['ö', 'ğ', 'ş', 'ç', 'Ö', 'Ğ', 'Ş', 'Ç'];
 
   container.innerHTML = `
     <div style="max-width:560px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
@@ -1079,22 +1091,27 @@ function renderReview(container) {
           <span class="lesson-badge">${escapeHtml(srsCurrentCard.level || 'A1')}</span>
           <span style="font-size:0.85rem; color:var(--text-muted);">${escapeHtml(srsCurrentCard.category || 'общее')}</span>
         </div>
-
         <div style="text-align:center; margin:1.5rem 0;">
           <div style="font-size:1.8rem; font-weight:700;">${escapeHtml(cardPrompt)}</div>
           <button class="btn" style="margin-top:0.5rem; padding:0.25rem 0.6rem; font-size:0.85rem;" 
                   onclick="speak('${escapeHtml(audioText.replace(/'/g, "\\'"))}', '${audioLang}')">🔊 Слушать</button>
         </div>
-
         <form onsubmit="handleReviewSubmit(event)">
           <label style="font-size:0.85rem; color:var(--text-muted); display:block; margin-bottom:0.4rem;">
             ${isUzMode ? 'Введите перевод на русский или английский:' : 'Введите перевод на русский или узбекский:'}
           </label>
           <input type="text" id="srsInput" class="input-text" autocomplete="off" autofocus 
-                 placeholder="Введите перевод..." style="width:100%; box-sizing:border-box; margin-bottom:1rem;" />
+                 placeholder="Введите перевод..." style="width:100%; box-sizing:border-box; margin-bottom:0.5rem;" />
+          
+          <!-- Панель букв реформы 2026 для удобного ввода на мобильных и ПК -->
+          <div style="display:flex; gap:4px; justify-content:center; flex-wrap:wrap; margin-bottom:1rem;">
+            ${uzLetters.map(ch => `
+              <button type="button" class="btn" style="padding:4px 10px; font-weight:700; font-size:1rem; border-radius:6px;" 
+                      onclick="insertCharSrs('${ch}')">${ch}</button>
+            `).join('')}
+          </div>
 
           <div id="srsResult" style="display:none; padding:0.75rem; border-radius:0.5rem; margin-bottom:1rem; font-size:0.88rem;"></div>
-
           <div style="display:flex; justify-content:space-between; align-items:center;">
             <button type="button" class="btn" onclick="nextReviewCard()">Пропустить ↷</button>
             <button type="submit" class="btn btn-primary" id="srsSubmitBtn">Проверить ✓</button>
