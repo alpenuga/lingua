@@ -39461,7 +39461,7 @@ window.LINGUA_STARTER_WORDS = [
   },
   {
     "en": "mutual",
-    "ru": "взаимный/обоюдный",
+    "ru": "взаимный/обообоюдный",
     "uz": "özaro/ikki tomonlama",
     "level": "B2",
     "category": "переговоры"
