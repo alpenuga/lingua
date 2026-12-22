@@ -159,7 +159,7 @@ function getBestVoiceFor(langCode) {
   return { voice: v || null, lang: 'en-US', mode: 'native' };
 }
 
-// ==================== ОЗВУЧКА (ФИКС "SUV" И ЯЗЫКОВ) ====================
+// ==================== ОЗВУЧКА (ФИКС "BARQAROR" И "SUV") ====================
 
 function uzbekToCyrillic(text) {
   if (!text) return '';
@@ -167,13 +167,16 @@ function uzbekToCyrillic(text) {
   if (s === 'suv' || s === 'suv.') return 'сув';
   if (s === 'it' || s === 'it.') return 'ит';
 
+  // ВАЖНО: Используем ТОЛЬКО стандартный русский алфавит (буквы А-Я)!
+  // Буква 'q' строго заменяется на русскую 'к', а 'h' на 'х'.
+  // Никаких специальных 'қ' и 'ҳ', иначе синтезатор их выбрасывает и получается "барарор".
   const map = {
     'sh': 'ш', 'ch': 'ч', 'yo': 'ё', 'yu': 'ю', 'ya': 'я', 'ye': 'е',
-    'oʻ': 'ў', 'o‘': 'ў', 'o\'': 'ў', 'gʻ': 'ғ', 'g‘': 'ғ', 'g\'': 'ғ',
-    'ş': 'ш', 'ç': 'ч', 'ö': 'ў', 'ğ': 'ғ',
+    'oʻ': 'о', 'o‘': 'о', 'o\'': 'о', 'gʻ': 'г', 'g‘': 'г', 'g\'': 'г',
+    'ş': 'ш', 'ç': 'ч', 'ö': 'о', 'ğ': 'г',
     'a': 'а', 'b': 'б', 'd': 'д', 'e': 'э', 'f': 'ф', 'g': 'г',
-    'h': 'ҳ', 'i': 'и', 'j': 'ж', 'k': 'к', 'l': 'л', 'm': 'м',
-    'n': 'н', 'o': 'о', 'p': 'п', 'q': 'қ', 'r': 'р', 's': 'с',
+    'h': 'х', 'i': 'и', 'j': 'ж', 'k': 'к', 'l': 'л', 'm': 'м',
+    'n': 'н', 'o': 'о', 'p': 'п', 'q': 'к', 'r': 'р', 's': 'с',
     't': 'т', 'u': 'у', 'v': 'в', 'x': 'х', 'y': 'й', 'z': 'з'
   };
 
@@ -184,35 +187,10 @@ function uzbekToCyrillic(text) {
 
 function getUzbekAudioUrl(word) {
   let clean = String(word).split('/')[0].split('(')[0].trim();
-  const lower = clean.toLowerCase().replace(/[.,!?;:]/g, '');
-
-  // Словарь исключений: слова, где турецкий движок глотает буквы (barqaror -> барарор)
-  // или читает как английскую аббревиатуру (suv -> эс-ю-ви).
-  // Их отправляем русскому диктору в кириллице: идеальная чёткость всех согласных!
-  const ruFixes = {
-    'suv': 'сув',
-    'it': 'ит',
-    'barqaror': 'баркарор',
-    'barqarorlik': 'баркарорлик',
-    'nobarqaror': 'нобаркарор',
-    'orqali': 'оркали',
-    'taraqqiyot': 'тараккиёт',
-    'iqtisodiyot': 'иктисодиёт'
-  };
-
-  if (ruFixes[lower]) {
-    return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent(ruFixes[lower]);
-  }
-
-  // Для остальных узбекских слов — тюркская фонетика
-  let trClean = clean
-    .replace(/\bsuv\b/gi, 'сув')
-    .replace(/\bit\b/gi, 'ит')
-    .replace(/\bbarqaror\b/gi, 'баркарор')
-    .replace(/q/gi, m => m === 'Q' ? 'K' : 'k')
-    .replace(/x/gi, m => m === 'X' ? 'H' : 'h');
-
-  return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=tr&client=tw-ob&q=' + encodeURIComponent(trClean);
+  // Переводим слово в чистую русскую кириллицу (barqaror -> баркарор)
+  const cyr = uzbekToCyrillic(clean);
+  // Русский движок Google читает чистую кириллицу со 100% точностью и без пропуска букв
+  return 'https://translate.google.com/translate_tts?ie=UTF-8&tl=ru&client=tw-ob&q=' + encodeURIComponent(cyr);
 }
 
 function speakOfflineFallback(text, langCode = 'uz', rate = 0.9) {
@@ -220,27 +198,18 @@ function speakOfflineFallback(text, langCode = 'uz', rate = 0.9) {
   try {
     window.speechSynthesis.cancel();
     let clean = String(text).split('/')[0].split('(')[0].trim();
-    const lower = clean.toLowerCase();
 
     const voices = window.speechSynthesis.getVoices() || [];
-    const uzVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('uz'));
     const ruVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ru'));
 
     const u = new SpeechSynthesisUtterance();
     u.rate = rate || 0.88;
 
     if (langCode === 'uz') {
-      // Если слово "suv", "it" или в системе нет узбекского голоса —
-      // читаем русским голосом по кириллице (на Android русский голос всегда есть)
-      if (lower === 'suv' || lower === 'it' || !uzVoice) {
-        u.text = uzbekToCyrillic(clean);
-        if (ruVoice) u.voice = ruVoice;
-        u.lang = 'ru-RU';
-      } else {
-        u.voice = uzVoice;
-        u.lang = uzVoice.lang;
-        u.text = clean;
-      }
+      // Озвучиваем русский голос чистым кириллическим текстом (баркарор)
+      u.text = uzbekToCyrillic(clean);
+      if (ruVoice) u.voice = ruVoice;
+      u.lang = 'ru-RU';
     } else if (langCode === 'ru') {
       if (ruVoice) u.voice = ruVoice;
       u.lang = 'ru-RU';
@@ -263,7 +232,7 @@ function speak(text, lang = 'uz', rate = 0.9) {
   const rawLang = String(lang || 'uz').toLowerCase();
   const isRu = rawLang.startsWith('ru');
   const isEn = rawLang.startsWith('en');
-  const isUz = !isRu && !isEn; // Если язык не русский и не английский — считаем узбекским!
+  const isUz = !isRu && !isEn;
 
   if (isUz) {
     const clean = String(text).split('/')[0].split('(')[0].trim();
@@ -292,7 +261,6 @@ function speak(text, lang = 'uz', rate = 0.9) {
     return;
   }
 
-  // Для английского и русского языков
   speakOfflineFallback(text, isRu ? 'ru' : 'en', rate);
 }
 
