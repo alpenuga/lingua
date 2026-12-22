@@ -1,4 +1,4 @@
-const C='lingua-master-v43',AC='lingua-audio-v5',A=['./','./index.html','./app.js','./situations-data.js','./data-lessons.js','./data-words.js','./style.css','./manifest.webmanifest','./icon.svg'];
+const C='lingua-master-v44',AC='lingua-audio-v6',A=['./','./index.html','./app.js','./situations-data.js','./data-lessons.js','./data-words.js','./style.css','./manifest.webmanifest','./icon.svg'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(C).then(c=>c.addAll(A)));
